@@ -1,18 +1,36 @@
-import { useEffect } from "react";
+import React from 'react';
+import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
+import { COLORS } from '../theme/colors';
 
-export default function ProtectedRoute({ children, loading, setPage, user }) {
-  useEffect(() => {
-    if (!loading && !user) setPage("login");
-  }, [loading, setPage, user]);
-
+export default function ProtectedRoute({ children, loading, user, fallback = null }) {
   if (loading) {
     return (
-      <main style={{ minHeight: "calc(100vh - 64px)", display: "grid", placeItems: "center", padding: 24 }}>
-        <div style={{ color: "#5F5E5A", fontWeight: 700 }}>Restoring secure session...</div>
-      </main>
+      <View style={styles.centerBox}>
+        <ActivityIndicator size="large" color={COLORS.teal} />
+        <Text style={styles.loadingText}>Restoring secure session...</Text>
+      </View>
     );
   }
 
-  if (!user) return null;
-  return children;
+  if (!user) {
+    return <>{fallback}</>;
+  }
+
+  return <>{children}</>;
 }
+
+const styles = StyleSheet.create({
+  centerBox: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 24,
+    backgroundColor: COLORS.gray50,
+    gap: 12,
+  },
+  loadingText: {
+    color: COLORS.gray600,
+    fontWeight: '700',
+    fontSize: 15,
+  },
+});

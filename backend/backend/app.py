@@ -96,13 +96,21 @@ app = Flask(__name__)
 
 # Strict Origin Whitelist (Eliminates Wildcard *)
 allowed_origins = [o.strip() for o in os.getenv("CORS_ALLOWED_ORIGINS", "").split(",") if o.strip()]
-for origin in ["http://localhost:5173", "http://localhost:3000", "http://localhost"]:
+for origin in [
+    "http://localhost:5173",
+    "http://localhost:3000",
+    "http://localhost:8081",
+    "http://127.0.0.1:8081",
+    "http://localhost:19006",
+    "http://localhost",
+    "http://127.0.0.1",
+]:
     if origin not in allowed_origins:
         allowed_origins.append(origin)
 
 CORS(
     app,
-    resources={r"/api/*": {"origins": allowed_origins}},
+    resources={r"/api/*": {"origins": [*allowed_origins, re.compile(r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$")]}},
     supports_credentials=True,
     allow_headers=["Content-Type", "Authorization", "X-Requested-With"],
     methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"]
@@ -1329,20 +1337,23 @@ def auth_google_supabase():
 
     email = None
     claims = {}
-    supabase_url = os.getenv("SUPABASE_URL", "").strip()
+    supabase_url = os.getenv("SUPABASE_URL", "https://rueqocfsletjyyvfzfdg.supabase.co").strip()
     supabase_jwt_secret = os.getenv("SUPABASE_JWT_SECRET", "").strip()
 
     if supabase_url:
         try:
             headers = {"Authorization": f"Bearer {token}"}
-            anon_key = os.getenv("SUPABASE_ANON_KEY", "").strip()
+            anon_key = os.getenv(
+                "SUPABASE_ANON_KEY",
+                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ1ZXFvY2ZzbGV0anl5dmZ6ZmRnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE2ODY1NDksImV4cCI6MjA5NzI2MjU0OX0.6GC5vJuc7OEaKHpB0ZGvkLgOHYvyZQNEh9r3CjOkGHg",
+            ).strip()
             if anon_key:
                 headers["apikey"] = anon_key
             resp = http.get(f"{supabase_url.rstrip('/')}/auth/v1/user", headers=headers, timeout=5)
             if resp.ok:
                 user_info = resp.json()
                 email = user_info.get("email", "").lower().strip()
-                claims = user_info.get("user_metadata", {})
+                claims = user_info.get("user_metadata", {}) or {}
         except Exception:
             pass
 
@@ -1358,7 +1369,7 @@ def auth_google_supabase():
     if not email:
         return err("Invalid or unverified Supabase authentication token", 401)
 
-    full_name = claims.get("full_name") or d.get("full_name", "").strip()
+    full_name = claims.get("full_name") or claims.get("name") or d.get("full_name", "").strip()
     parts = full_name.split(None, 1) if full_name else []
     first_name = parts[0] if parts else "Supabase"
     last_name = parts[1] if len(parts) > 1 else "User"

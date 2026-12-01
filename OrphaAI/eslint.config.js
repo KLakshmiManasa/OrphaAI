@@ -1,21 +1,43 @@
-import js from '@eslint/js'
-import globals from 'globals'
-import reactHooks from 'eslint-plugin-react-hooks'
-import reactRefresh from 'eslint-plugin-react-refresh'
-import { defineConfig, globalIgnores } from 'eslint/config'
+const { defineConfig } = require('eslint/config');
+const globals = require('globals');
+const coreConfig = require('eslint-config-expo/flat/utils/core.js');
+const reactConfig = require('eslint-config-expo/flat/utils/react.js');
+const expoConfig = require('eslint-config-expo/flat/utils/expo.js');
 
-export default defineConfig([
-  globalIgnores(['dist']),
+module.exports = defineConfig([
+  ...coreConfig,
+  ...reactConfig,
+  ...expoConfig,
   {
-    files: ['**/*.{js,jsx}'],
-    extends: [
-      js.configs.recommended,
-      reactHooks.configs.flat.recommended,
-      reactRefresh.configs.vite,
-    ],
+    settings: {
+      'import/extensions': ['.js', '.jsx'],
+      'import/resolver': {
+        node: { extensions: ['.js', '.jsx'] },
+      },
+    },
     languageOptions: {
-      globals: globals.browser,
-      parserOptions: { ecmaFeatures: { jsx: true } },
+      globals: {
+        ...globals.browser,
+        __DEV__: 'readonly',
+        ErrorUtils: false,
+        FormData: false,
+        XMLHttpRequest: false,
+        alert: false,
+        cancelAnimationFrame: false,
+        cancelIdleCallback: false,
+        clearImmediate: false,
+        fetch: false,
+        navigator: false,
+        process: false,
+        requestAnimationFrame: false,
+        requestIdleCallback: false,
+        setImmediate: false,
+        window: false,
+        'shared-node-browser': true,
+      },
     },
   },
-])
+  {
+    ignores: ['dist/*', 'android/*', 'ios/*', 'node_modules/*', '.expo/*'],
+  },
+]);
