@@ -989,7 +989,7 @@ class MLEngine:
         """
         if not smiles:
             return np.zeros(256)
-        seed = int(hashlib.md5(smiles.encode(), usedforsecurity=False).hexdigest(), 16) % (2**32)
+        seed = int(hashlib.sha256(smiles.encode()).hexdigest(), 16) % (2**32)
         rng  = np.random.default_rng(seed)
         fp   = rng.integers(0, 2, 256).astype(float)
         return fp
@@ -1072,7 +1072,7 @@ class MLEngine:
 
         raw = 0.5 * t_score + 0.5 * compat
         jitter_seed = f"{drug.id}:{disease.id}:{drug.name}:{disease.name}"
-        jitter = (int(hashlib.md5(jitter_seed.encode(), usedforsecurity=False).hexdigest(), 16) % 6001) / 100000 - 0.03
+        jitter = (int(hashlib.sha256(jitter_seed.encode()).hexdigest(), 16) % 6001) / 100000 - 0.03
         return round(float(min(max(raw + jitter, 0.0), 1.0)), 4)
 
     # ── Ensemble ──────────────────────────────────────────────────

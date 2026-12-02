@@ -110,7 +110,7 @@ def compute_transcriptomic_reversal(
             es_up = 0.35
         else:
             seed = f"{disease_name}:{drug_name}:up"
-            h_val = (int(hashlib.md5(seed.encode(), usedforsecurity=False).hexdigest(), 16) % 100) / 100.0
+            h_val = (int(hashlib.sha256(seed.encode()).hexdigest(), 16) % 100) / 100.0
             es_up = -round(0.40 + h_val * 0.45, 2)
 
         # Determine Enrichment Score for Downregulated disease genes (ES_down)
@@ -123,7 +123,7 @@ def compute_transcriptomic_reversal(
             es_down = round(0.65 + (len(up_overlap) * 0.10), 2)
         else:
             seed = f"{disease_name}:{drug_name}:down"
-            h_val = (int(hashlib.md5(seed.encode(), usedforsecurity=False).hexdigest(), 16) % 100) / 100.0
+            h_val = (int(hashlib.sha256(seed.encode()).hexdigest(), 16) % 100) / 100.0
             es_down = round(0.40 + h_val * 0.45, 2)
 
     # Compute Reversal Score = - (ES_up - ES_down) / 2
