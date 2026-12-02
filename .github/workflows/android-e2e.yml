@@ -12,7 +12,7 @@ on:
       api_level:
         description: 'Android Emulator API Level'
         required: false
-        default: '34'
+        default: '31'
       arch:
         description: 'Emulator ABI Architecture'
         required: false
@@ -118,7 +118,16 @@ jobs:
       - name: Stage 3 — Setup Android SDK
         uses: android-actions/setup-android@v4
         with:
-          packages: 'platform-tools platforms;android-36 platforms;android-34 build-tools;36.0.0'
+          packages: 'platform-tools platforms;android-36 platforms;android-31 build-tools;36.0.0'
+
+      - name: Ensure KVM Permissions for Hardware-Accelerated Emulator
+        run: |
+          if [ -e /dev/kvm ]; then
+            sudo chmod 666 /dev/kvm || true
+            ls -la /dev/kvm
+          else
+            echo "Notice: /dev/kvm not exposed on runner; falling back to software QEMU (auto)."
+          fi
 
       - name: Download Built Android APK
         uses: actions/download-artifact@v5
@@ -183,19 +192,22 @@ jobs:
             fi
           fi
 
-      # Stages 6 - 17 executed cleanly inside KVM-enabled Linux Android Emulator runner
+      # Stages 6 - 17 executed cleanly inside Linux Android Emulator runner (fast AOSP default + 4 cores + extended boot timeout)
       - name: Stages 6-17 — Launch Android Emulator, Appium, Execute 510 Tests & Generate Reports
         id: e2e_run
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: ${{ github.event.inputs.api_level || '34' }}
-          target: google_apis
+          api-level: ${{ github.event.inputs.api_level || '31' }}
+          target: default
           arch: ${{ github.event.inputs.arch || 'x86_64' }}
-          profile: pixel_6
-          ram-size: 3072M
+          cores: 4
+          ram-size: 2048M
           heap-size: 512M
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none
           disable-animations: true
+          disable-spellchecker: true
+          enable-hw-keyboard: true
           script: |
             set -e
             mkdir -p "${TEST_RESULTS_DIR}/Excel" "${TEST_RESULTS_DIR}/HTML" "${TEST_RESULTS_DIR}/JSON" "${TEST_RESULTS_DIR}/Screenshots" "${TEST_RESULTS_DIR}/Logs" "${TEST_RESULTS_DIR}/Summary"
