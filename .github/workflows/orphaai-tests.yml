@@ -24,11 +24,11 @@ jobs:
     steps:
       # Step 1: Checkout the repository
       - name: Checkout Code Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       # Step 2: Set up Python Environment with lock/requirements path
       - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -40,11 +40,11 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r backend/backend/requirements.txt pytest openpyxl requests aiohttp
 
-      # Step 4: Set up Node.js Environment using OrphaAI lockfile
-      - name: Set up Node.js 20
-        uses: actions/setup-node@v4
+      # Step 4: Set up Node.js 24 Environment using OrphaAI lockfile
+      - name: Set up Node.js 24
+        uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
           cache-dependency-path: 'OrphaAI/package-lock.json'
 
@@ -100,7 +100,7 @@ jobs:
 
       # Step 7: Upload Core Test Excel Reports to GitHub Actions Artifacts
       - name: Upload Core Test Excel Reports (Downloadable Artifacts)
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         if: always()
         with:
           name: OrphaAI-Core-Testing-Reports

@@ -43,24 +43,26 @@ jobs:
     steps:
       # Stage 1: Checkout Repository
       - name: Stage 1 — Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
-      # Stage 2: Setup Java (JDK 17; Gradle folder is generated during expo prebuild in Stage 4b)
+      # Stage 2: Setup Java 17 (Gradle project is generated during expo prebuild in Stage 4b)
       - name: Stage 2 — Setup Java 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
 
-      # Stage 3: Setup Android SDK
+      # Stage 3: Setup Android SDK (v4 + supported cmdline-tools + Expo SDK 58 Android 36/34 packages)
       - name: Stage 3 — Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      # Stage 4: Setup Node.js & Install Android App Dependencies
-      - name: Stage 4 — Install Node & OrphaAI Dependencies
-        uses: actions/setup-node@v4
+        uses: android-actions/setup-android@v4
         with:
-          node-version: '20'
+          packages: 'platform-tools platforms;android-36 platforms;android-34 build-tools;36.0.0 build-tools;35.0.0'
+
+      # Stage 4: Setup Node.js 24 & Install Android App Dependencies
+      - name: Stage 4 — Install Node & OrphaAI Dependencies
+        uses: actions/setup-node@v6
+        with:
+          node-version: '24'
           cache: npm
           cache-dependency-path: OrphaAI/package-lock.json
 
@@ -92,7 +94,7 @@ jobs:
           echo "APK Version: ${APK_VER}"
 
       - name: Upload Built APK Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: orphaai-android-apk
           path: OrphaAI/android/app/build/outputs/apk/release/app-release.apk
@@ -105,41 +107,43 @@ jobs:
     timeout-minutes: 60
     steps:
       - name: Stage 1 — Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Stage 2 — Setup Java 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
 
       - name: Stage 3 — Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools platforms;android-36 platforms;android-34 build-tools;36.0.0'
 
       - name: Download Built Android APK
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v5
         with:
           name: orphaai-android-apk
           path: ${{ github.workspace }}/OrphaAI/android/app/build/outputs/apk/release
 
-      - name: Setup Node.js 20 & Automation Dependencies
-        uses: actions/setup-node@v4
+      - name: Setup Node.js 24 & Automation Dependencies
+        uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '24'
           cache: npm
           cache-dependency-path: automation/package-lock.json
 
-      - name: Install TypeScript Appium Framework Dependencies & Build
+      - name: Install TypeScript Appium 4 Framework Dependencies & Build
         working-directory: automation
         run: |
           npm ci
           npm run build
           if ! npx appium driver list --installed 2>&1 | grep -q uiautomator2; then
-            npx appium driver install uiautomator2@3.9.6
+            npx appium driver install uiautomator2@10.4.2
           fi
 
-      - name: Setup Python & Start Local Backend API for Emulator (10.0.2.2:5000)
-        uses: actions/setup-python@v5
+      - name: Setup Python & Start Isolated Backend API for Emulator (10.0.2.2:5000)
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
           cache: pip
@@ -151,6 +155,7 @@ jobs:
           SECRET_KEY: ci-ephemeral-secret-key-for-android-e2e-runner-only
           JWT_SECRET_KEY: ci-ephemeral-jwt-key-for-android-e2e-runner-only
           FLASK_ENV: development
+          FLASK_HOST: '0.0.0.0'
           PORT: '5000'
           DATABASE_URL: sqlite:////tmp/orphaai-android-ci.db
         run: |
@@ -173,7 +178,9 @@ jobs:
           mkdir -p "${{ env.GH_PAGES_OUT_DIR }}"
           if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
             git fetch origin gh-pages --depth=1
-            git archive origin/gh-pages | tar -x -C "${{ env.GH_PAGES_OUT_DIR }}" || true
+            if git ls-tree -r --name-only origin/gh-pages | grep -q '^reports/'; then
+              git archive origin/gh-pages -- reports | tar -x -C "${{ env.GH_PAGES_OUT_DIR }}"
+            fi
           fi
 
       # Stages 6 - 17 executed cleanly inside KVM-enabled Linux Android Emulator runner
@@ -239,7 +246,7 @@ jobs:
 
       # Stage 18: Always Upload Artifacts (30 Days Retention)
       - name: Stage 18 — Upload All Test Reports, Screenshots & Logs
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         if: always()
         with:
           name: OrphaAI-Android-E2E-Test-Results-Build-${{ github.run_number }}

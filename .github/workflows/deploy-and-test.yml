@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages & Live Selenium E2E Pipeline
+name: Deploy & Live Selenium E2E Pipeline
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       base_url_override:
-        description: 'Optional live BASE_URL override (defaults to GitHub Pages URL)'
+        description: 'Optional live BASE_URL override (preview or production HTTPS URL)'
         required: false
         default: ''
       workers:
@@ -22,7 +22,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages-live-e2e
+  group: pages-live-e2e-${{ github.ref }}
   cancel-in-progress: false
 
 env:
@@ -30,22 +30,23 @@ env:
   GH_PAGES_OUT_DIR: ${{ github.workspace }}/gh-pages-site
 
 jobs:
-  build-and-deploy:
-    name: Build, Static Analysis & Deploy to GitHub Pages
+  build-and-static-check:
+    name: Build, Static Analysis & Deployment Prep
     runs-on: ubuntu-latest
     outputs:
-      live_base_url: ${{ steps.set_url.outputs.base_url }}
+      target_url: ${{ steps.resolve_url.outputs.target_url }}
+      should_run_live_e2e: ${{ steps.resolve_url.outputs.should_run_live_e2e }}
       build_status: PASS
     steps:
       # Stage 1: Repository Checkout
       - name: Stage 1 — Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       # Stage 2: Dependency Installation via Lockfiles
-      - name: Stage 2 — Setup Node.js 20
-        uses: actions/setup-node@v4
+      - name: Stage 2 — Setup Node.js 24
+        uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '24'
           cache: npm
           cache-dependency-path: OrphaAI/package-lock.json
 
@@ -54,8 +55,8 @@ jobs:
           cd OrphaAI && npm ci --legacy-peer-deps
           cd ../automation && npm ci
 
-      # Stage 3: Build Application (Expo Web SPA with GitHub Pages subpath & .nojekyll)
-      - name: Stage 3 — Build Production Web Application
+      # Stage 3: Build Application & Validate Generated Assets
+      - name: Stage 3 — Build Production Web Bundle & Verify Local Static Assets
         working-directory: OrphaAI
         env:
           GITHUB_PAGES_BASE_PATH: /${{ github.event.repository.name }}
@@ -63,30 +64,46 @@ jobs:
         run: |
           npm run build:gh-pages
           test -f dist/index.html
+          test -f dist/404.html
           test -f dist/.nojekyll
           ls -la dist
 
       # Stage 4: Static Analysis
-      - name: Stage 4 — Static Analysis (Expo Lint & TypeScript Check)
+      - name: Stage 4 — Static Analysis (Expo Lint, TypeScript Check & Catalog Integrity)
         run: |
           cd OrphaAI && npx expo lint
           cd ../automation && npm run typecheck && npm run build && npm run web:validate-catalog
 
-      - name: Compute Dynamic Live Deployment BASE_URL
-        id: set_url
+      # Resolve actual target URL without assuming un-deployed GitHub Pages on PRs
+      - name: Resolve Target Deployment URL (Preview / Production)
+        id: resolve_url
         run: |
+          OVERRIDE="${{ github.event.inputs.base_url_override }}"
+          PREVIEW="${{ vars.PREVIEW_URL }}"
+          PROD="${{ vars.PRODUCTION_URL }}"
           OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
           REPO="${{ github.event.repository.name }}"
-          OVERRIDE="${{ github.event.inputs.base_url_override }}"
-          if [ -n "$OVERRIDE" ]; then
-            URL="$OVERRIDE"
-          else
-            URL="https://${OWNER}.github.io/${REPO}/"
-          fi
-          echo "base_url=${URL}" >> "$GITHUB_OUTPUT"
-          echo "Computed Live BASE_URL: ${URL}"
 
-      # Stage 5: Deploy to GitHub Pages (preserves historical report directories via keep_files: true)
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            TARGET="${OVERRIDE:-$PREVIEW}"
+            if [ -n "$TARGET" ]; then
+              echo "target_url=${TARGET}" >> "$GITHUB_OUTPUT"
+              echo "should_run_live_e2e=true" >> "$GITHUB_OUTPUT"
+              echo "PR using explicit preview URL: ${TARGET}"
+            else
+              echo "target_url=" >> "$GITHUB_OUTPUT"
+              echo "should_run_live_e2e=false" >> "$GITHUB_OUTPUT"
+              echo "PR mode: No PREVIEW_URL configured; skipping live external deployment verification while retaining build and static checks."
+            fi
+          else
+            DEFAULT_PAGES="https://${OWNER}.github.io/${REPO}/"
+            TARGET="${OVERRIDE:-${PROD:-$DEFAULT_PAGES}}"
+            echo "target_url=${TARGET}" >> "$GITHUB_OUTPUT"
+            echo "should_run_live_e2e=true" >> "$GITHUB_OUTPUT"
+            echo "Production target URL: ${TARGET}"
+          fi
+
+      # Stage 5: Deploy to GitHub Pages (only on push to main/master or manual workflow_dispatch)
       - name: Stage 5 — Deploy Web Application to GitHub Pages
         if: github.event_name != 'pull_request'
         uses: peaceiris/actions-gh-pages@v4
@@ -97,24 +114,38 @@ jobs:
           keep_files: true
           commit_message: "deploy(web): GitHub Pages release Build #${{ github.run_number }} (${{ github.sha }})"
 
+      - name: Publish PR Build & Static Validation Summary
+        if: steps.resolve_url.outputs.should_run_live_e2e == 'false'
+        run: |
+          {
+            echo "# PR Web Build & Static Validation Summary"
+            echo "- **Branch:** \`${{ github.head_ref }}\` -> \`${{ github.base_ref }}\`"
+            echo "- **Expo Web Production Export:** PASS (\`dist/index.html\`, \`dist/404.html\`, \`.nojekyll\`)"
+            echo "- **Expo ESLint & TypeScript Check:** PASS"
+            echo "- **Selenium Web Catalog Validation:** PASS (470 executable cases validated)"
+            echo "- **Live Deployment Verification:** Skipped on PR (no \`PREVIEW_URL\` configured; live URL verified on production \`push\` to \`main\`)."
+          } >> "$GITHUB_STEP_SUMMARY"
+
   verify-and-selenium-e2e:
     name: Verify Live Deployment & Execute 470 Selenium E2E Tests
-    needs: build-and-deploy
+    needs: build-and-static-check
+    if: needs.build-and-static-check.outputs.should_run_live_e2e == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      BASE_URL: ${{ needs.build-and-deploy.outputs.live_base_url }}
+      BASE_URL: ${{ needs.build-and-static-check.outputs.target_url }}
+      ALLOW_PREVIEW_URL: ${{ vars.PREVIEW_URL != '' || github.event.inputs.base_url_override != '' }}
       ORPHAAI_API_BASE: ${{ vars.ORPHAAI_API_BASE || 'https://orphaai-backend-nebu.onrender.com/api/v1' }}
       SELENIUM_WORKERS: ${{ github.event.inputs.workers || '4' }}
-      CI_BUILD_STATUS: ${{ needs.build-and-deploy.outputs.build_status }}
+      CI_BUILD_STATUS: ${{ needs.build-and-static-check.outputs.build_status }}
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
-      - name: Setup Node.js 20
-        uses: actions/setup-node@v4
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '24'
           cache: npm
           cache-dependency-path: automation/package-lock.json
 
@@ -127,22 +158,24 @@ jobs:
           npm ci
           npm run build
 
-      - name: Restore Existing Historical Web Reports from gh-pages
+      - name: Restore Historical Web Reports from gh-pages (reports/web)
         run: |
-          mkdir -p "${{ env.GH_PAGES_OUT_DIR }}"
+          mkdir -p "${{ env.GH_PAGES_OUT_DIR }}/reports/web"
           if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
             git fetch origin gh-pages --depth=1
-            git archive origin/gh-pages -- web-reports | tar -x -C "${{ env.GH_PAGES_OUT_DIR }}" || true
+            if git ls-tree -r --name-only origin/gh-pages | grep -q '^reports/web/'; then
+              git archive origin/gh-pages -- reports/web | tar -x -C "${{ env.GH_PAGES_OUT_DIR }}"
+            fi
           fi
 
-      # Stage 6 & Stage 7: Wait for GitHub Pages Propagation & Verify Deployment Health
+      # Stage 6 & Stage 7: Strict Live Deployment Verification (never turns 404 into success)
       - name: Stages 6-7 — Wait for Deployment & Validate HTTP 200 + JS/CSS Assets
         id: verify_deploy
         run: |
           sleep 10
           node automation/dist/utils/deploymentValidator.js
 
-      # Stage 8, 9 & 10: Execute 470 Parallel Headless Chrome Selenium Tests & Generate Excel/HTML/JSON/MD Reports
+      # Stage 8, 9 & 10: Execute 470 Parallel Headless Chrome Selenium Tests & Generate Reports
       - name: Stages 8-10 — Execute Live Selenium E2E Suite & Generate Reports
         id: selenium_e2e
         run: |
@@ -151,7 +184,7 @@ jobs:
 
       # Stage 11: Upload All Artifacts Regardless of Pass/Fail (30 Days Retention)
       - name: Stage 11 — Upload Live E2E Excel, HTML, Screenshot & Log Artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         if: always()
         with:
           name: OrphaAI-Live-Web-Selenium-Results-Build-${{ github.run_number }}
@@ -176,14 +209,16 @@ jobs:
           if [ -f "${{ env.TEST_RESULTS_DIR }}/Summary/summary.md" ]; then
             cat "${{ env.TEST_RESULTS_DIR }}/Summary/summary.md" >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "# Live GitHub Pages E2E Execution Summary" >> "$GITHUB_STEP_SUMMARY"
-            echo "Deployment URL: ${{ env.BASE_URL }}" >> "$GITHUB_STEP_SUMMARY"
-            echo "Deployment Status: FAILED (Check Stages 6-7 Deployment Verification logs)" >> "$GITHUB_STEP_SUMMARY"
+            {
+              echo "# Live GitHub Pages E2E Execution Summary"
+              echo "Deployment URL: ${{ env.BASE_URL }}"
+              echo "Deployment Status: FAILED (Check Stages 6-7 Deployment Verification logs)"
+            } >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      # Stage 13: Store Historical Web E2E Results on gh-pages (Preserving Root App Bundle)
+      # Stage 13: Archive Historical Selenium Reports to gh-pages (reports/web)
       - name: Stage 13 — Archive Historical Selenium Reports to gh-pages
-        if: always() && github.event_name != 'pull_request' && hashFiles('gh-pages-site/web-reports/latest/execution-report.html') != ''
+        if: always() && github.event_name != 'pull_request' && hashFiles('gh-pages-site/reports/web/latest/execution-report.html') != ''
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
