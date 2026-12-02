@@ -421,6 +421,17 @@ function esc(val: unknown): string {
     .replace(/"/g, '&quot;');
 }
 
+function copyDirSafe(src: string, dest: string): void {
+  if (!fs.existsSync(src)) return;
+  fs.mkdirSync(dest, { recursive: true });
+  for (const ent of fs.readdirSync(src, { withFileTypes: true })) {
+    const s = path.join(src, ent.name);
+    const d = path.join(dest, ent.name);
+    if (ent.isDirectory()) copyDirSafe(s, d);
+    else fs.copyFileSync(s, d);
+  }
+}
+
 export function generateSeleniumHtmlJsonSummaryAndHistory(
   report: WebExecutionReport,
   pagesRoot = SELENIUM_CONFIG.paths.pagesOutDir
@@ -435,8 +446,8 @@ export function generateSeleniumHtmlJsonSummaryAndHistory(
   fs.mkdirSync(SELENIUM_CONFIG.paths.jsonDir, { recursive: true });
   fs.mkdirSync(SELENIUM_CONFIG.paths.summaryDir, { recursive: true });
 
-  // Maintain historical records under gh-pages-site/web-reports/history/
-  const webHistoryRoot = path.join(pagesRoot, 'web-reports', 'history');
+  // Maintain historical records under gh-pages-site/reports/web/history/
+  const webHistoryRoot = path.join(pagesRoot, 'reports', 'web', 'history');
   const historyJsonPath = path.join(webHistoryRoot, 'history.json');
   fs.mkdirSync(webHistoryRoot, { recursive: true });
   let history: WebHistoryEntry[] = [];
@@ -571,20 +582,18 @@ export function generateSeleniumHtmlJsonSummaryAndHistory(
   const summaryPath = path.join(SELENIUM_CONFIG.paths.summaryDir, 'summary.md');
   fs.writeFileSync(summaryPath, mdLines.join('\n'), 'utf8');
 
-  // Archive snapshot into gh-pages-site/web-reports/history/build-NNN/
+  // Archive snapshot into gh-pages-site/reports/web/history/build-NNN/ and reports/web/latest/
   const buildDir = path.join(webHistoryRoot, `build-${String(report.buildNumber).padStart(3, '0')}`);
-  fs.mkdirSync(buildDir, { recursive: true });
-  fs.copyFileSync(executionReportPath, path.join(buildDir, 'execution-report.html'));
-  fs.copyFileSync(dashboardPath, path.join(buildDir, 'dashboard.html'));
-  fs.copyFileSync(summaryPath, path.join(buildDir, 'summary.md'));
-  fs.copyFileSync(jsonPath, path.join(buildDir, 'execution-results.json'));
-
-  const webLatestDir = path.join(pagesRoot, 'web-reports', 'latest');
-  fs.mkdirSync(webLatestDir, { recursive: true });
-  fs.copyFileSync(executionReportPath, path.join(webLatestDir, 'execution-report.html'));
-  fs.copyFileSync(dashboardPath, path.join(webLatestDir, 'dashboard.html'));
-  fs.copyFileSync(summaryPath, path.join(webLatestDir, 'summary.md'));
-  fs.copyFileSync(jsonPath, path.join(webLatestDir, 'execution-results.json'));
+  const webLatestDir = path.join(pagesRoot, 'reports', 'web', 'latest');
+  for (const target of [buildDir, webLatestDir]) {
+    fs.mkdirSync(target, { recursive: true });
+    fs.copyFileSync(executionReportPath, path.join(target, 'execution-report.html'));
+    fs.copyFileSync(dashboardPath, path.join(target, 'dashboard.html'));
+    fs.copyFileSync(summaryPath, path.join(target, 'summary.md'));
+    fs.copyFileSync(jsonPath, path.join(target, 'execution-results.json'));
+    copyDirSafe(SELENIUM_CONFIG.paths.screenshotsDir, path.join(target, 'screenshots'));
+    copyDirSafe(SELENIUM_CONFIG.paths.logsDir, path.join(target, 'logs'));
+  }
 
   return {
     executionReportPath,
