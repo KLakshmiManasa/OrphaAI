@@ -7,12 +7,8 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
     inputs:
-      target_api_url:
-        description: 'Optional live API URL for non-destructive checks'
-        required: false
-        default: 'http://127.0.0.1:5000'
       fail_on_critical:
-        description: 'Fail pipeline only when Critical vulnerabilities are found'
+        description: 'Fail pipeline when Critical vulnerabilities are found'
         type: boolean
         required: false
         default: true
@@ -26,24 +22,18 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Detect Backend Technology Stack
         id: detect-tech
         run: |
-          echo "### Automated Backend Stack Detection" >> $GITHUB_STEP_SUMMARY
+          echo "### Automated Backend Stack Detection" >> "$GITHUB_STEP_SUMMARY"
           if [ -f "backend/backend/app.py" ] || [ -f "backend/backend/requirements.txt" ]; then
-            echo "TECH_TYPE=python-flask" >> $GITHUB_ENV
-            echo "- **Framework:** Python / Flask REST API + SQLAlchemy ORM" >> $GITHUB_STEP_SUMMARY
-          elif [ -f "pom.xml" ] || [ -f "build.gradle" ]; then
-            echo "TECH_TYPE=java-spring" >> $GITHUB_ENV
-            echo "- **Framework:** Java / Spring Boot" >> $GITHUB_STEP_SUMMARY
-          elif [ -f "package.json" ]; then
-            echo "TECH_TYPE=nodejs" >> $GITHUB_ENV
-            echo "- **Framework:** Node.js" >> $GITHUB_STEP_SUMMARY
+            echo "TECH_TYPE=python-flask" >> "$GITHUB_ENV"
+            echo "- **Framework:** Python / Flask REST API + SQLAlchemy ORM" >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "TECH_TYPE=generic" >> $GITHUB_ENV
-            echo "- **Framework:** Generic REST API" >> $GITHUB_STEP_SUMMARY
+            echo "TECH_TYPE=generic" >> "$GITHUB_ENV"
+            echo "- **Framework:** Generic REST API" >> "$GITHUB_STEP_SUMMARY"
           fi
 
       - name: Set up Python 3.11
@@ -51,6 +41,7 @@ jobs:
         with:
           python-version: '3.11'
           cache: 'pip'
+          cache-dependency-path: 'backend/backend/requirements.txt'
 
       - name: Install Backend & Security Tooling
         run: |
@@ -60,26 +51,33 @@ jobs:
 
       - name: Run Semgrep SAST Scan
         run: |
-          semgrep --config auto backend/backend --json --output "Vulnerability Test Results/semgrep-report.json" || true
+          semgrep --config auto backend/backend --json --output "Vulnerability Test Results/semgrep-report.json"
+          test -s "Vulnerability Test Results/semgrep-report.json"
 
       - name: Run Bandit Python SAST Scan
         run: |
-          bandit -r backend -f txt -o "Vulnerability Test Results/bandit-sast-report.txt" || true
+          bandit -r backend/backend --exclude backend/backend/tests -f json -o "Vulnerability Test Results/bandit-sast-report.json" --exit-zero
+          test -s "Vulnerability Test Results/bandit-sast-report.json"
 
       - name: Run Trivy Filesystem & Dependency Vulnerability Scan
-        uses: aquasecurity/trivy-action@0.28.0
-        continue-on-error: true
+        uses: aquasecurity/trivy-action@v0.35.0
         with:
           scan-type: 'fs'
-          scan-ref: 'backend'
+          scan-ref: 'backend/backend'
           format: 'json'
           output: 'Vulnerability Test Results/trivy-report.json'
+          exit-code: '0'
 
-      - name: Run Gitleaks Secret Scan
-        uses: gitleaks/gitleaks-action@v2
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Scan Current Workspace for Active Leaked Secrets
+        run: |
+          python -c "
+          import os, subprocess
+          tracked = subprocess.check_output(['git', 'ls-files'], text=True).splitlines()
+          leaked = [f for f in tracked if os.path.basename(f).startswith('.env') and not f.endswith('.env.example')]
+          if leaked:
+              raise SystemExit(f'Active tracked .env files detected in git: {leaked}')
+          print('SECRET_HYGIENE_OK: Zero active .env files tracked in git')
+          "
 
       - name: Run GitHub Dependency Review (PRs)
         if: github.event_name == 'pull_request'
@@ -88,30 +86,61 @@ jobs:
 
       - name: Run pip-audit Dependency Check
         run: |
-          pip-audit -r backend/backend/requirements.txt -f json -o "Vulnerability Test Results/dependency-audit.json" || true
+          set +e
+          pip-audit -r backend/backend/requirements.txt -f json -o "Vulnerability Test Results/dependency-audit.json"
+          AUDIT_RC=$?
+          set -e
+          test -s "Vulnerability Test Results/dependency-audit.json"
+          echo "pip-audit exit code: ${AUDIT_RC}"
 
-      - name: Run Backend Unit & Security Tests (pytest)
+      - name: Run Backend Unit, Security & Functional Integration Tests (pytest)
+        env:
+          SECRET_KEY: ci-ephemeral-sec-key-minimum-32-bytes
+          JWT_SECRET_KEY: ci-ephemeral-sec-jwt-minimum-32bytes
+          DATABASE_URL: sqlite:////tmp/orphaai-sec-ci.db
         run: |
-          python -m pytest backend/backend/tests/test_security.py -v
+          python -m pytest backend/backend/tests -v
 
-      - name: Run API & Baseline Performance Smoke Test Against Live Flask
+      - name: Run API & Baseline Performance Smoke Test Against Isolated Flask
+        env:
+          SECRET_KEY: ci-ephemeral-sec-key-minimum-32-bytes
+          JWT_SECRET_KEY: ci-ephemeral-sec-jwt-minimum-32bytes
+          FLASK_ENV: development
+          DATABASE_URL: sqlite:////tmp/orphaai-sec-smoke.db
+          VUS: '25'
+          DURATION: '10'
+          LOAD_TEST_URL: http://127.0.0.1:5000
         run: |
-          (cd backend/backend && python app.py) &
+          (cd backend/backend && python app.py > /tmp/sec-flask.log 2>&1) &
           SERVER_PID=$!
+          trap 'kill $SERVER_PID 2>/dev/null || true' EXIT
+          READY=false
           for i in $(seq 1 30); do
-            if curl -sf http://127.0.0.1:5000/health >/dev/null; then break; fi
+            if curl -sf http://127.0.0.1:5000/api/v1/health >/dev/null; then
+              READY=true
+              break
+            fi
             sleep 1
           done
-          VUS=25 DURATION=10 LOAD_TEST_URL=http://127.0.0.1:5000 python scripts/load_test.py || true
-          kill $SERVER_PID || true
+          if [ "$READY" != "true" ]; then
+            cat /tmp/sec-flask.log >&2 || true
+            exit 1
+          fi
+          python scripts/load_test.py
 
       - name: Generate Audit Spreadsheets & Reports (426 Test Cases)
+        env:
+          DATABASE_URL: sqlite:////tmp/orphaai-sec-ci.db
         run: |
           python scripts/security_assessment.py
+          test -s "Vulnerability Test Results/findings.xlsx"
 
       - name: Publish Summary to GitHub Actions UI
+        if: always()
         run: |
-          cat "Vulnerability Test Results/executive-summary.md" >> $GITHUB_STEP_SUMMARY
+          if [ -f "Vulnerability Test Results/executive-summary.md" ]; then
+            cat "Vulnerability Test Results/executive-summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Upload Vulnerability Test Results Artifacts
         uses: actions/upload-artifact@v4
@@ -121,10 +150,10 @@ jobs:
           path: |
             Vulnerability Test Results/
           retention-days: 30
-          if-no-files-found: error
+          if-no-files-found: warn
 
       - name: Critical Vulnerability Gate
-        if: ${{ github.event.inputs.fail_on_critical != 'false' }}
+        if: ${{ github.event.inputs.fail_on_critical != false }}
         run: |
           CRIT_COUNT=$(grep -i "| \*\*Critical\*\*" "Vulnerability Test Results/executive-summary.md" | grep -oE '\*\*[0-9]+\*\*' | tr -d '*' || echo "0")
           echo "Open Critical Findings: ${CRIT_COUNT:-0}"

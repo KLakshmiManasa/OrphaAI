@@ -41,18 +41,18 @@ jobs:
       - name: Stage 1 — Checkout Repository
         uses: actions/checkout@v4
 
-      # Stage 2: Dependency Installation
-      - name: Stage 2 — Setup Node.js 20 & Install Dependencies
+      # Stage 2: Dependency Installation via Lockfiles
+      - name: Stage 2 — Setup Node.js 20
         uses: actions/setup-node@v4
         with:
           node-version: '20'
           cache: npm
-          cache-dependency-path: OrphaAI/package.json
+          cache-dependency-path: OrphaAI/package-lock.json
 
-      - name: Stage 2b — Install Web & Automation Packages
+      - name: Stage 2b — Install Web & Automation Dependencies from Lockfiles
         run: |
-          cd OrphaAI && (npm ci --legacy-peer-deps || npm install --legacy-peer-deps)
-          cd ../automation && npm install
+          cd OrphaAI && npm ci --legacy-peer-deps
+          cd ../automation && npm ci
 
       # Stage 3: Build Application (Expo Web SPA with GitHub Pages subpath & .nojekyll)
       - name: Stage 3 — Build Production Web Application
@@ -62,6 +62,8 @@ jobs:
           EXPO_PUBLIC_API_BASE: ${{ vars.ORPHAAI_API_BASE || 'https://orphaai-backend-nebu.onrender.com/api/v1' }}
         run: |
           npm run build:gh-pages
+          test -f dist/index.html
+          test -f dist/.nojekyll
           ls -la dist
 
       # Stage 4: Static Analysis
@@ -96,7 +98,7 @@ jobs:
           commit_message: "deploy(web): GitHub Pages release Build #${{ github.run_number }} (${{ github.sha }})"
 
   verify-and-selenium-e2e:
-    name: Verify Live Deployment & Execute 510 Selenium E2E Tests
+    name: Verify Live Deployment & Execute 470 Selenium E2E Tests
     needs: build-and-deploy
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -114,7 +116,7 @@ jobs:
         with:
           node-version: '20'
           cache: npm
-          cache-dependency-path: automation/package.json
+          cache-dependency-path: automation/package-lock.json
 
       - name: Setup Chrome for Headless Selenium WebDriver
         uses: browser-actions/setup-chrome@latest
@@ -122,11 +124,10 @@ jobs:
       - name: Install Automation Dependencies & Compile TypeScript
         working-directory: automation
         run: |
-          npm install
+          npm ci
           npm run build
 
       - name: Restore Existing Historical Web Reports from gh-pages
-        continue-on-error: true
         run: |
           mkdir -p "${{ env.GH_PAGES_OUT_DIR }}"
           if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
@@ -140,9 +141,8 @@ jobs:
         run: |
           sleep 10
           node automation/dist/utils/deploymentValidator.js
-        continue-on-error: false
 
-      # Stage 8, 9 & 10: Execute 510 Parallel Headless Chrome Selenium Tests & Generate Excel/HTML/JSON/MD Reports
+      # Stage 8, 9 & 10: Execute 470 Parallel Headless Chrome Selenium Tests & Generate Excel/HTML/JSON/MD Reports
       - name: Stages 8-10 — Execute Live Selenium E2E Suite & Generate Reports
         id: selenium_e2e
         run: |

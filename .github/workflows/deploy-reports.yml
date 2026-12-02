@@ -34,12 +34,12 @@ jobs:
         with:
           node-version: '20'
           cache: npm
-          cache-dependency-path: automation/package.json
+          cache-dependency-path: automation/package-lock.json
 
       - name: Install Automation Tooling & Build
         working-directory: automation
         run: |
-          npm install
+          npm ci
           npm run build
 
       - name: Download Latest E2E Test Artifacts
@@ -54,7 +54,6 @@ jobs:
           path: downloaded-results
 
       - name: Restore Previous GitHub Pages History
-        continue-on-error: true
         run: |
           mkdir -p gh-pages-site
           if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then

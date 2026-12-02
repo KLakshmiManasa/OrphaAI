@@ -7,10 +7,14 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
     inputs:
-      api_base_url:
-        description: 'Target API Base URL for Diagnostic Tests'
+      load_test_vus:
+        description: 'Virtual Users for Baseline Smoke Load Test'
         required: false
-        default: 'https://orphaai-backend-nebu.onrender.com/api/v1'
+        default: '25'
+      load_test_duration:
+        description: 'Duration in seconds for Baseline Smoke Load Test'
+        required: false
+        default: '10'
 
 jobs:
   run-all-tests:
@@ -22,49 +26,77 @@ jobs:
       - name: Checkout Code Repository
         uses: actions/checkout@v4
 
-      # Step 2: Set up Python Environment
+      # Step 2: Set up Python Environment with lock/requirements path
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
+          cache-dependency-path: 'backend/backend/requirements.txt'
 
-      # Step 3: Install Test Dependencies
-      - name: Install Python Test Dependencies
+      # Step 3: Install Full Backend + Test Dependencies
+      - name: Install Backend & Test Dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install openpyxl requests
+          pip install -r backend/backend/requirements.txt pytest openpyxl requests aiohttp
 
-      # Step 4: Set up Node.js Environment
+      # Step 4: Set up Node.js Environment using OrphaAI lockfile
       - name: Set up Node.js 20
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: '20'
           cache: 'npm'
-          cache-dependency-path: 'OrphaAI/package.json'
+          cache-dependency-path: 'OrphaAI/package-lock.json'
 
-      # Step 5: Verify Frontend Build Integrity
-      - name: Build Web Application
+      # Step 5: Verify Frontend Lint & Production Build Integrity
+      - name: Lint & Build Frontend Web Application
+        working-directory: OrphaAI
         run: |
-          cd OrphaAI
-          npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+          npm ci --legacy-peer-deps
+          npx expo lint
           npm run build
+          test -f dist/index.html
 
-      # Step 6: Generate / Verify Target Excel Reports
-      # 1. Security Testing (350 Test Cases, Endpoints, Findings)
-      # 2. Baseline Load Testing (100 VUs, 1 min, RPS & Latencies)
-      # 3. Selenium Web Testing (325 Test Cases)
-      - name: Run Test Suites & Compile Target Reports
+      # Step 6: Run Backend Unit/Functional Tests against Isolated CI DB & Generate Reports
+      - name: Run Backend Tests, Load Smoke, Security Audit & Compile Reports
         env:
-          VITE_API_BASE: ${{ github.event.inputs.api_base_url || 'https://orphaai-backend-nebu.onrender.com/api/v1' }}
-          REPORT_DIR: ${{ github.workspace }}/reports
+          SECRET_KEY: ci-ephemeral-core-secret-key-minimum-32bytes
+          JWT_SECRET_KEY: ci-ephemeral-core-jwt-key-minimum-32bytes
+          FLASK_ENV: development
+          PORT: '5000'
+          DATABASE_URL: sqlite:////tmp/orphaai-core-ci.db
+          VUS: ${{ github.event.inputs.load_test_vus || '25' }}
+          DURATION: ${{ github.event.inputs.load_test_duration || '10' }}
         run: |
           mkdir -p reports
-          python scripts/security_assessment.py || true
+          python -m pytest backend/backend/tests -v
+
+          python scripts/security_assessment.py
+          test -s "Vulnerability Test Results/findings.xlsx"
           cp "Vulnerability Test Results/findings.xlsx" "reports/Security_Testing_Report.xlsx"
-          python scripts/load_test.py || true
-          python selenium-tests/generate_excel_report.py || true
-          cp "selenium-tests/reports/Selenium_Web_E2E_Test_Report.xlsx" "reports/Selenium_Web_E2E_Test_Report.xlsx" || true
+
+          (cd backend/backend && python app.py > /tmp/core-flask.log 2>&1) &
+          SERVER_PID=$!
+          trap 'kill $SERVER_PID 2>/dev/null || true' EXIT
+
+          READY=false
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:5000/api/v1/health >/dev/null; then
+              READY=true
+              break
+            fi
+            sleep 1
+          done
+          if [ "$READY" != "true" ]; then
+            cat /tmp/core-flask.log >&2 || true
+            exit 1
+          fi
+
+          LOAD_TEST_URL=http://127.0.0.1:5000 python scripts/load_test.py
+          test -s "reports/Baseline_Load_Test_Report.xlsx"
+
+          python selenium-tests/generate_excel_report.py
+          test -s "reports/Selenium_Web_E2E_Test_Report.xlsx"
 
       # Step 7: Upload Core Test Excel Reports to GitHub Actions Artifacts
       - name: Upload Core Test Excel Reports (Downloadable Artifacts)
@@ -77,4 +109,4 @@ jobs:
             reports/Baseline_Load_Test_Report.xlsx
             reports/Selenium_Web_E2E_Test_Report.xlsx
           retention-days: 30
-          if-no-files-found: warn
+          if-no-files-found: error

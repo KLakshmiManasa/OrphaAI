@@ -324,9 +324,9 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return 'Home dashboard module workbench verified';
     }
     case 'dash_stats_api': {
-      const res = await httpRequest(`${apiBase}/stats`, 'GET');
-      if (res.status !== 200) throw new Error(`/stats returned HTTP ${res.status}`);
-      return 'Live /api/v1/stats returned HTTP 200 JSON payload';
+      const res = await httpRequest(`${apiBase}/meta/stats`, 'GET');
+      if (res.status !== 200) throw new Error(`/meta/stats returned HTTP ${res.status}`);
+      return 'Live /api/v1/meta/stats returned HTTP 200 JSON payload';
     }
     case 'dash_header_clean': {
       await ctx.home.waitForTestId('header-brand-home');
