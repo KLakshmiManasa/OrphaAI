@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "rootDir": ".",
+    "outDir": "./dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "sourceMap": true,
+    "declaration": false,
+    "types": ["node"]
+  },
+  "include": [
+    "config/**/*.ts",
+    "drivers/**/*.ts",
+    "listeners/**/*.ts",
+    "pages/**/*.ts",
+    "reports/**/*.ts",
+    "runners/**/*.ts",
+    "tests/**/*.ts",
+    "utils/**/*.ts",
+    "data/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "screenshots",
+    "logs"
+  ]
+}

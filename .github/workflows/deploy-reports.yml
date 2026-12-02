@@ -1,0 +1,96 @@
+name: Deploy Android QA Reports to GitHub Pages
+
+on:
+  workflow_run:
+    workflows: [ "Android E2E Appium CI & Reporting Pipeline" ]
+    types: [ completed ]
+  workflow_dispatch:
+    inputs:
+      artifact_run_id:
+        description: 'Optional workflow run ID to re-publish historical reports'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  publish-history-pages:
+    name: Archive Historical Reports & Publish GitHub Pages
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion != 'cancelled'
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: automation/package.json
+
+      - name: Install Automation Tooling & Build
+        working-directory: automation
+        run: |
+          npm install
+          npm run build
+
+      - name: Download Latest E2E Test Artifacts
+        if: github.event_name == 'workflow_run'
+        uses: dawidd6/action-download-artifact@v6
+        continue-on-error: true
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          workflow: android-e2e.yml
+          run_id: ${{ github.event.workflow_run.id }}
+          name: OrphaAI-Android-E2E-Test-Results-Build-${{ github.event.workflow_run.run_number }}
+          path: downloaded-results
+
+      - name: Restore Previous GitHub Pages History
+        continue-on-error: true
+        run: |
+          mkdir -p gh-pages-site
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
+            git fetch origin gh-pages --depth=1
+            git archive origin/gh-pages | tar -x -C gh-pages-site || true
+          fi
+
+      - name: Merge & Archive Latest Build into GitHub Pages Bundle
+        run: |
+          mkdir -p "Test Results/JSON" "Test Results/HTML" "Test Results/Summary" "Test Results/Screenshots" "Test Results/Logs"
+          if [ -d "downloaded-results/Test Results" ]; then
+            cp -R "downloaded-results/Test Results/"* "Test Results/" || true
+          elif [ -d "downloaded-results" ]; then
+            cp -R downloaded-results/* "Test Results/" || true
+          fi
+          if [ -f "Test Results/JSON/execution-results.json" ]; then
+            node automation/dist/runners/publishHistoryCli.js
+          else
+            echo "No execution-results.json found in artifact; skipping archive update."
+          fi
+
+      - name: Deploy Reports to GitHub Pages (gh-pages branch)
+        if: hashFiles('gh-pages-site/index.html') != ''
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./gh-pages-site
+          publish_branch: gh-pages
+          keep_files: true
+          commit_message: "docs(qa): sync Android QA Pages portal"
+
+      - name: Publish Pages URL to Step Summary
+        run: |
+          REPO_OWNER="${{ github.repository_owner }}"
+          REPO_NAME="${{ github.event.repository.name }}"
+          echo "## GitHub Pages QA Report Portal" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Latest Execution Report:** https://${REPO_OWNER}.github.io/${REPO_NAME}/reports/latest/execution-report.html" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Executive Dashboard:** https://${REPO_OWNER}.github.io/${REPO_NAME}/reports/latest/dashboard.html" >> "$GITHUB_STEP_SUMMARY"
+          echo "- **Historical Trends:** https://${REPO_OWNER}.github.io/${REPO_NAME}/reports/latest/trends.html" >> "$GITHUB_STEP_SUMMARY"

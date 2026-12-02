@@ -1,0 +1,282 @@
+name: Android E2E Appium CI & Reporting Pipeline
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      api_level:
+        description: 'Android Emulator API Level'
+        required: false
+        default: '34'
+      arch:
+        description: 'Emulator ABI Architecture'
+        required: false
+        default: 'x86_64'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: android-e2e-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  APP_PACKAGE: com.orphaai.app
+  APP_ACTIVITY: .MainActivity
+  TEST_RESULTS_DIR: ${{ github.workspace }}/Test Results
+  GH_PAGES_OUT_DIR: ${{ github.workspace }}/gh-pages-site
+  APK_PATH: ${{ github.workspace }}/OrphaAI/android/app/build/outputs/apk/release/app-release.apk
+
+jobs:
+  build-android-apk:
+    name: Build Standalone Android APK
+    runs-on: ubuntu-latest
+    outputs:
+      apk_version: ${{ steps.apk_meta.outputs.apk_version }}
+    steps:
+      # Stage 1: Checkout Repository
+      - name: Stage 1 — Checkout Repository
+        uses: actions/checkout@v4
+
+      # Stage 2: Setup Java (JDK 17 required by AGP / React Native Gradle)
+      - name: Stage 2 — Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      # Stage 3: Setup Android SDK
+      - name: Stage 3 — Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      # Stage 4: Setup Node.js & Install Android App Dependencies
+      - name: Stage 4 — Install Node & OrphaAI Dependencies
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: OrphaAI/package.json
+
+      - name: Stage 4b — Install JS & Prebuild Android Project If Needed
+        working-directory: OrphaAI
+        run: |
+          npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+          if [ ! -d android ]; then
+            npx expo prebuild --platform android --non-interactive
+          fi
+          chmod +x android/gradlew
+
+      # Stage 5: Build Signed/Debug-Signed Standalone Release APK (x86_64 for CI Emulator speed)
+      - name: Stage 5 — Build Standalone Android APK
+        working-directory: OrphaAI/android
+        env:
+          EXPO_PUBLIC_API_BASE: http://10.0.2.2:5000/api/v1
+          NODE_ENV: production
+        run: |
+          ./gradlew assembleRelease -PreactNativeArchitectures=x86_64 --no-daemon --stacktrace
+          ls -lh app/build/outputs/apk/release/
+
+      - name: Extract APK Metadata
+        id: apk_meta
+        run: |
+          APK_VER=$(node -e "console.log(require('./OrphaAI/app.json').expo.version || '1.0.0')")
+          echo "apk_version=${APK_VER}" >> "$GITHUB_OUTPUT"
+          echo "APK Version: ${APK_VER}"
+
+      - name: Upload Built APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: orphaai-android-apk
+          path: OrphaAI/android/app/build/outputs/apk/release/app-release.apk
+          retention-days: 30
+
+  android-appium-e2e:
+    name: Emulator, Appium E2E (520 Cases) & Reporting
+    needs: build-android-apk
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Stage 1 — Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Stage 2 — Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Stage 3 — Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Download Built Android APK
+        uses: actions/download-artifact@v4
+        with:
+          name: orphaai-android-apk
+          path: ${{ github.workspace }}/OrphaAI/android/app/build/outputs/apk/release
+
+      - name: Setup Node.js 20 & Automation Dependencies
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: automation/package.json
+
+      - name: Install TypeScript Appium Framework Dependencies & Build
+        working-directory: automation
+        run: |
+          npm install
+          npm run build
+          npx appium driver install uiautomator2@3.9.6 || true
+
+      - name: Setup Python & Start Local Backend API for Emulator (10.0.2.2:5000)
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Launch OrphaAI Flask Backend & Verify Health
+        working-directory: backend/backend
+        env:
+          SECRET_KEY: ci-ephemeral-secret-key-for-android-e2e-runner-only
+          JWT_SECRET_KEY: ci-ephemeral-jwt-key-for-android-e2e-runner-only
+          FLASK_ENV: development
+          PORT: '5000'
+        run: |
+          pip install -r requirements.txt
+          nohup python app.py > "${{ env.TEST_RESULTS_DIR }}/Logs/backend-server.log" 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:5000/api/v1/health; then
+              echo "Backend ready on port 5000"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Backend failed to start" >&2
+          exit 1
+        shell: bash
+
+      - name: Fetch Existing Historical Reports from gh-pages Branch
+        continue-on-error: true
+        run: |
+          mkdir -p "${{ env.GH_PAGES_OUT_DIR }}"
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
+            git fetch origin gh-pages --depth=1
+            git archive origin/gh-pages | tar -x -C "${{ env.GH_PAGES_OUT_DIR }}" || true
+          fi
+
+      # Stages 6 - 17 executed cleanly inside KVM-enabled Linux Android Emulator runner
+      - name: Stages 6-17 — Launch Android Emulator, Appium, Execute 520 Tests & Generate Reports
+        id: e2e_run
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ github.event.inputs.api_level || '34' }}
+          target: google_apis
+          arch: ${{ github.event.inputs.arch || 'x86_64' }}
+          profile: pixel_6
+          ram-size: 3072M
+          heap-size: 512M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
+          script: |
+            set -e
+            mkdir -p "${TEST_RESULTS_DIR}/Excel" "${TEST_RESULTS_DIR}/HTML" "${TEST_RESULTS_DIR}/JSON" "${TEST_RESULTS_DIR}/Screenshots" "${TEST_RESULTS_DIR}/Logs" "${TEST_RESULTS_DIR}/Summary"
+
+            echo "=== Stage 7: Verify Emulator Readiness ==="
+            adb wait-for-device
+            adb devices -l
+            adb shell getprop sys.boot_completed
+
+            echo "=== Stage 8: Install APK ==="
+            adb install -r "${APK_PATH}"
+
+            echo "=== Stage 9: Start Appium Server ==="
+            npx --prefix automation appium --port 4723 --relaxed-security --log-timestamp > "${TEST_RESULTS_DIR}/Logs/appium-server.log" 2>&1 &
+            APPIUM_PID=$!
+            trap 'kill $APPIUM_PID || true' EXIT
+
+            echo "=== Stage 10: Verify Appium Health ==="
+            APPIUM_OK=false
+            for i in $(seq 1 30); do
+              if curl -sf http://127.0.0.1:4723/status; then
+                APPIUM_OK=true
+                break
+              fi
+              sleep 2
+            done
+            if [ "$APPIUM_OK" != "true" ]; then
+              echo "Appium server startup failed!" >&2
+              cat "${TEST_RESULTS_DIR}/Logs/appium-server.log" || true
+              exit 2
+            fi
+
+            echo "=== Stages 11-17: Execute 520 Appium E2E Tests, Screenshots, Logs & Reports ==="
+            export APK_VERSION="${{ needs.build-android-apk.outputs.apk_version }}"
+            export APPIUM_APP_PATH="${APK_PATH}"
+            export HOST_API_BASE="http://127.0.0.1:5000/api/v1"
+            export ORPHAAI_API_BASE="http://10.0.2.2:5000/api/v1"
+            set +e
+            node automation/dist/runners/testRunner.js
+            TEST_EXIT=$?
+            set -e
+
+            echo "=== Capture Final Device Logcat & Stage Pages Bundle ==="
+            adb logcat -d -t 500 > "${TEST_RESULTS_DIR}/Logs/device-logcat-final.txt" || true
+            node automation/dist/runners/publishHistoryCli.js || true
+
+            if [ $TEST_EXIT -eq 2 ]; then
+              echo "Infrastructure failure (exit code 2)." >&2
+              exit 2
+            fi
+            exit $TEST_EXIT
+
+      # Stage 18: Always Upload Artifacts (30 Days Retention)
+      - name: Stage 18 — Upload All Test Reports, Screenshots & Logs
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: OrphaAI-Android-E2E-Test-Results-Build-${{ github.run_number }}
+          path: |
+            Test Results/Excel/Automation_Test_Report.xlsx
+            Test Results/Excel/Passed_Test_Cases.xlsx
+            Test Results/Excel/Failed_Test_Cases.xlsx
+            Test Results/Excel/Execution_Summary.xlsx
+            Test Results/HTML/execution-report.html
+            Test Results/HTML/dashboard.html
+            Test Results/HTML/trends.html
+            Test Results/JSON/execution-results.json
+            Test Results/Screenshots/
+            Test Results/Logs/
+            Test Results/Summary/summary.md
+            gh-pages-site/
+          retention-days: 30
+          if-no-files-found: warn
+
+      # Stages 19 & 20: Publish Reports & Historical Trends to GitHub Pages (main/master push or workflow_dispatch)
+      - name: Stages 19-20 — Publish Latest & Archived Reports to GitHub Pages (gh-pages)
+        if: always() && github.event_name != 'pull_request'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./gh-pages-site
+          publish_branch: gh-pages
+          keep_files: true
+          commit_message: "docs(qa): publish Android Appium E2E report Build #${{ github.run_number }}"
+
+      # Stage 21: Publish GitHub Action Summary
+      - name: Stage 21 — Publish GitHub Action Summary
+        if: always()
+        run: |
+          if [ -f "${{ env.TEST_RESULTS_DIR }}/Summary/summary.md" ]; then
+            cat "${{ env.TEST_RESULTS_DIR }}/Summary/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "# Android Appium E2E Execution Summary" >> "$GITHUB_STEP_SUMMARY"
+            echo "Build #${{ github.run_number }} aborted before test summary generation. Check workflow logs." >> "$GITHUB_STEP_SUMMARY"
+          fi

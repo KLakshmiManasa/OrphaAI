@@ -1,0 +1,79 @@
+{
+  "diseases": [
+    "Fever",
+    "Alzheimer's Disease",
+    "Parkinson's Disease",
+    "Huntington's Disease",
+    "Multiple Sclerosis",
+    "Amyotrophic Lateral Sclerosis",
+    "Glioblastoma",
+    "Type 2 Diabetes",
+    "Rheumatoid Arthritis",
+    "Sickle Cell Disease"
+  ],
+  "drugs": [
+    "Metformin",
+    "Aspirin",
+    "Riluzole",
+    "Rapamycin",
+    "Memantine",
+    "Donepezil",
+    "Ibuprofen",
+    "Thalidomide",
+    "Sildenafil",
+    "Imatinib"
+  ],
+  "malformedEmails": [
+    "plainaddress",
+    "@missingusername.com",
+    "user@.com",
+    "user@domain",
+    "user name@orphaai.com",
+    "user@@orphaai.com",
+    "user@domain..com",
+    "   ",
+    "test@sub_domain!",
+    "user+bad<>@orphaai.org"
+  ],
+  "sqliAndXssPayloads": [
+    "' OR '1'='1' --",
+    "\"; DROP TABLE users; --",
+    "<script>alert(1)</script>",
+    "../../etc/passwd",
+    "' UNION SELECT 1,2,3 --",
+    "admin'--",
+    "{{7*7}}",
+    "${7*7}",
+    "%00nullbyte",
+    "javascript:alert(document.domain)"
+  ],
+  "weakPasswords": [
+    "123",
+    "pass",
+    "abcdefg",
+    "       ",
+    "short1!",
+    "1234567"
+  ],
+  "singleWordNames": [
+    "Alice",
+    "Researcher",
+    "A",
+    "DrX",
+    "SingleName"
+  ],
+  "validInstitutions": [
+    "Broad Institute",
+    "National Institutes of Health",
+    "Stanford Biomedical Lab",
+    "Johns Hopkins Rare Disease Center",
+    "Oxford Drug Discovery Unit"
+  ],
+  "chatbotPrompts": [
+    "Explain CNS MPO BBB score",
+    "Compare LINCS L1000 transcriptomic reversal for Metformin",
+    "Why is Riluzole repurposed for ALS?",
+    "Summarize standard treatments vs repurposed candidates for Fever",
+    "What does LogP mean for blood-brain barrier permeability?"
+  ]
+}

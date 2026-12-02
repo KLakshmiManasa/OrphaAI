@@ -1,0 +1,193 @@
+name: Deploy to GitHub Pages & Live Selenium E2E Pipeline
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+    inputs:
+      base_url_override:
+        description: 'Optional live BASE_URL override (defaults to GitHub Pages URL)'
+        required: false
+        default: ''
+      workers:
+        description: 'Parallel Headless Chrome Workers'
+        required: false
+        default: '4'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-live-e2e
+  cancel-in-progress: false
+
+env:
+  TEST_RESULTS_DIR: ${{ github.workspace }}/Test Results
+  GH_PAGES_OUT_DIR: ${{ github.workspace }}/gh-pages-site
+
+jobs:
+  build-and-deploy:
+    name: Build, Static Analysis & Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    outputs:
+      live_base_url: ${{ steps.set_url.outputs.base_url }}
+      build_status: PASS
+    steps:
+      # Stage 1: Repository Checkout
+      - name: Stage 1 — Checkout Repository
+        uses: actions/checkout@v4
+
+      # Stage 2: Dependency Installation
+      - name: Stage 2 — Setup Node.js 20 & Install Dependencies
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: OrphaAI/package.json
+
+      - name: Stage 2b — Install Web & Automation Packages
+        run: |
+          cd OrphaAI && (npm ci --legacy-peer-deps || npm install --legacy-peer-deps)
+          cd ../automation && npm install
+
+      # Stage 3: Build Application (Expo Web SPA with GitHub Pages subpath & .nojekyll)
+      - name: Stage 3 — Build Production Web Application
+        working-directory: OrphaAI
+        env:
+          GITHUB_PAGES_BASE_PATH: /${{ github.event.repository.name }}
+          EXPO_PUBLIC_API_BASE: ${{ vars.ORPHAAI_API_BASE || 'https://orphaai-backend-nebu.onrender.com/api/v1' }}
+        run: |
+          npm run build:gh-pages
+          ls -la dist
+
+      # Stage 4: Static Analysis
+      - name: Stage 4 — Static Analysis (Expo Lint & TypeScript Check)
+        run: |
+          cd OrphaAI && npx expo lint
+          cd ../automation && npm run typecheck && npm run build && npm run web:validate-catalog
+
+      - name: Compute Dynamic Live Deployment BASE_URL
+        id: set_url
+        run: |
+          OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          REPO="${{ github.event.repository.name }}"
+          OVERRIDE="${{ github.event.inputs.base_url_override }}"
+          if [ -n "$OVERRIDE" ]; then
+            URL="$OVERRIDE"
+          else
+            URL="https://${OWNER}.github.io/${REPO}/"
+          fi
+          echo "base_url=${URL}" >> "$GITHUB_OUTPUT"
+          echo "Computed Live BASE_URL: ${URL}"
+
+      # Stage 5: Deploy to GitHub Pages (preserves historical report directories via keep_files: true)
+      - name: Stage 5 — Deploy Web Application to GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./OrphaAI/dist
+          publish_branch: gh-pages
+          keep_files: true
+          commit_message: "deploy(web): GitHub Pages release Build #${{ github.run_number }} (${{ github.sha }})"
+
+  verify-and-selenium-e2e:
+    name: Verify Live Deployment & Execute 510 Selenium E2E Tests
+    needs: build-and-deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      BASE_URL: ${{ needs.build-and-deploy.outputs.live_base_url }}
+      ORPHAAI_API_BASE: ${{ vars.ORPHAAI_API_BASE || 'https://orphaai-backend-nebu.onrender.com/api/v1' }}
+      SELENIUM_WORKERS: ${{ github.event.inputs.workers || '4' }}
+      CI_BUILD_STATUS: ${{ needs.build-and-deploy.outputs.build_status }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: automation/package.json
+
+      - name: Setup Chrome for Headless Selenium WebDriver
+        uses: browser-actions/setup-chrome@latest
+
+      - name: Install Automation Dependencies & Compile TypeScript
+        working-directory: automation
+        run: |
+          npm install
+          npm run build
+
+      - name: Restore Existing Historical Web Reports from gh-pages
+        continue-on-error: true
+        run: |
+          mkdir -p "${{ env.GH_PAGES_OUT_DIR }}"
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
+            git fetch origin gh-pages --depth=1
+            git archive origin/gh-pages -- web-reports | tar -x -C "${{ env.GH_PAGES_OUT_DIR }}" || true
+          fi
+
+      # Stage 6 & Stage 7: Wait for GitHub Pages Propagation & Verify Deployment Health
+      - name: Stages 6-7 — Wait for Deployment & Validate HTTP 200 + JS/CSS Assets
+        id: verify_deploy
+        run: |
+          sleep 10
+          node automation/dist/utils/deploymentValidator.js
+        continue-on-error: false
+
+      # Stage 8, 9 & 10: Execute 510 Parallel Headless Chrome Selenium Tests & Generate Excel/HTML/JSON/MD Reports
+      - name: Stages 8-10 — Execute Live Selenium E2E Suite & Generate Reports
+        id: selenium_e2e
+        run: |
+          mkdir -p "${TEST_RESULTS_DIR}/Excel" "${TEST_RESULTS_DIR}/HTML" "${TEST_RESULTS_DIR}/Screenshots" "${TEST_RESULTS_DIR}/Logs" "${TEST_RESULTS_DIR}/JSON" "${TEST_RESULTS_DIR}/Summary"
+          node automation/dist/runners/seleniumParallelRunner.js
+
+      # Stage 11: Upload All Artifacts Regardless of Pass/Fail (30 Days Retention)
+      - name: Stage 11 — Upload Live E2E Excel, HTML, Screenshot & Log Artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: OrphaAI-Live-Web-Selenium-Results-Build-${{ github.run_number }}
+          path: |
+            Test Results/Excel/Automation_Test_Report.xlsx
+            Test Results/Excel/Failed_Test_Cases.xlsx
+            Test Results/Excel/Passed_Test_Cases.xlsx
+            Test Results/Excel/Summary_Report.xlsx
+            Test Results/HTML/execution-report.html
+            Test Results/HTML/dashboard.html
+            Test Results/Screenshots/
+            Test Results/Logs/
+            Test Results/JSON/execution-results.json
+            Test Results/Summary/summary.md
+          retention-days: 30
+          if-no-files-found: warn
+
+      # Stage 12: Publish GitHub Action Summary
+      - name: Stage 12 — Publish GitHub Actions Execution Summary
+        if: always()
+        run: |
+          if [ -f "${{ env.TEST_RESULTS_DIR }}/Summary/summary.md" ]; then
+            cat "${{ env.TEST_RESULTS_DIR }}/Summary/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "# Live GitHub Pages E2E Execution Summary" >> "$GITHUB_STEP_SUMMARY"
+            echo "Deployment URL: ${{ env.BASE_URL }}" >> "$GITHUB_STEP_SUMMARY"
+            echo "Deployment Status: FAILED (Check Stages 6-7 Deployment Verification logs)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      # Stage 13: Store Historical Web E2E Results on gh-pages (Preserving Root App Bundle)
+      - name: Stage 13 — Archive Historical Selenium Reports to gh-pages
+        if: always() && github.event_name != 'pull_request' && hashFiles('gh-pages-site/web-reports/latest/execution-report.html') != ''
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./gh-pages-site
+          publish_branch: gh-pages
+          keep_files: true
+          commit_message: "docs(qa): archive live Selenium E2E Build #${{ github.run_number }}"

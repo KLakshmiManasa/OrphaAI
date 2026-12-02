@@ -1,0 +1,234 @@
+{
+  "executedAt": "2026-12-01T13:06:55.984Z",
+  "baseUrl": "http://localhost:8081",
+  "apiUrl": "http://127.0.0.1:5000/api/v1",
+  "browser": "chrome 158.0.8127.88",
+  "headless": true,
+  "nodeVersion": "v24.15.0",
+  "totalDurationMs": 55988,
+  "total": 22,
+  "passed": 22,
+  "failed": 0,
+  "results": [
+    {
+      "id": "TC-E2E-001",
+      "category": "Home & Navigation",
+      "name": "Load Home page and verify OrphaAI hero & live KPI counters",
+      "priority": "P0 - Blocker",
+      "status": "PASSED",
+      "durationMs": 3224,
+      "details": "Hero headline and live platform KPI cards rendered cleanly",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-002",
+      "category": "Home & Navigation",
+      "name": "Verify Copilot button is removed from top header bar",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 27,
+      "details": "Top header Copilot pill absent; bottom-right capsule launcher active",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-003",
+      "category": "Home & Navigation",
+      "name": "Verify Desktop Top Navigation bar is shown and bottom tab bar hidden at 1440x900",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 167,
+      "details": "5 desktop top nav links rendered cleanly with bottom mobile bar hidden",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-004",
+      "category": "Home & Navigation",
+      "name": "Responsive switch to Mobile viewport (390x844) renders bottom tabs & restores Desktop",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 870,
+      "details": "Responsive breakpoint toggles Desktop Top Nav <-> Mobile Bottom Tabs accurately",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-005",
+      "category": "Authentication & Security",
+      "name": "Protected Predict route renders AuthGate when unauthenticated",
+      "priority": "P0 - Blocker",
+      "status": "PASSED",
+      "durationMs": 379,
+      "details": "AuthGate blocked unauthenticated access and navigated to Login portal",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-006",
+      "category": "Authentication & Security",
+      "name": "Verify Login Portal UI, Google SSO button, Demo box & Server Config toggle",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 457,
+      "details": "Login form, Google Sign-In button, Demo badge, and API URL panel verified",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-007",
+      "category": "Authentication & Security",
+      "name": "Client-side validation rejects malformed email and blank password",
+      "priority": "P0 - Blocker",
+      "status": "PASSED",
+      "durationMs": 1831,
+      "details": "Email format and required password validations triggered cleanly",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-008",
+      "category": "Authentication & Security",
+      "name": "Register tab validation rejects weak password & single-word full name",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 3276,
+      "details": "Weak password policy and full-name checks enforced on Register tab",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-009",
+      "category": "Authentication & Security",
+      "name": "Neutralize SQL injection and XSS payloads safely",
+      "priority": "P0 - Blocker",
+      "status": "PASSED",
+      "durationMs": 2385,
+      "details": "SQLi rejected and XSS payload neutralized without script execution",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-010",
+      "category": "Authentication & Security",
+      "name": "Backend rejects invalid credentials with 401 error message",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 2665,
+      "details": "Invalid user rejected with clean error banner from backend",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-011",
+      "category": "Authentication & Security",
+      "name": "Dynamic new researcher registration & immediate JWT login",
+      "priority": "P0 - Blocker",
+      "status": "PASSED",
+      "durationMs": 9954,
+      "details": "Registered e2e.researcher.1796130376499@institute.edu, verified JWT issuance, and signed out",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-012",
+      "category": "Authentication & Security",
+      "name": "Demo user Sign In (demo@orphaai.com) & session persistence across reload",
+      "priority": "P0 - Blocker",
+      "status": "PASSED",
+      "durationMs": 4968,
+      "details": "Authenticated as demo@orphaai.com and session survived full reload",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-013",
+      "category": "Drug Repurposing Predictor",
+      "name": "Run prediction for Fever and verify Standard of Care vs Predicted Candidates separation",
+      "priority": "P0 - Blocker",
+      "status": "PASSED",
+      "durationMs": 2077,
+      "details": "Fever returned separated Standard Treatments and non-zero Predicted Candidate Drugs",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-014",
+      "category": "Drug Repurposing Predictor",
+      "name": "Filter candidates by Action Type (Inhibitors / Agonists / All)",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 1867,
+      "details": "Inhibitors, Agonists, and All filter tabs updated candidate list cleanly",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-015",
+      "category": "Drug Repurposing Predictor",
+      "name": "Run Alzheimer's Disease chip, inspect Evidence Dossier modal & tabs, and Export CSV",
+      "priority": "P0 - Blocker",
+      "status": "PASSED",
+      "durationMs": 2842,
+      "details": "Alzheimer chip prediction, multi-tab Evidence Dossier modal, and CSV export succeeded",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-016",
+      "category": "Drug Repurposing Predictor",
+      "name": "Unmapped query activates Target-to-Drug Bridge safely without crash",
+      "priority": "P2 - Medium",
+      "status": "PASSED",
+      "durationMs": 2243,
+      "details": "Target-to-Drug Bridge / fallback UI rendered safely with zero runtime errors",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-017",
+      "category": "Interaction Network",
+      "name": "Render Disease Tri-Partite SVG network, test zoom & edge filters",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 2153,
+      "details": "Tri-Partite SVG interactome rendered with working edge filters & zoom controls",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-018",
+      "category": "Interaction Network",
+      "name": "Switch to Drug Radial View, open picker modal, and open node Evidence Dossier",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 1755,
+      "details": "Drug Radial View toggle and inspector Evidence Dossier modal verified",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-019",
+      "category": "Drug & Disease Libraries",
+      "name": "Search Drug Library (Metformin), filter by action, and cross-navigate to Predict",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 4202,
+      "details": "Drug Library search/filters and drug -> Predict cross-navigation passed",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-020",
+      "category": "Drug & Disease Libraries",
+      "name": "Search Disease Library (Alzheimer), filter area, and cross-navigate to Predict",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 3641,
+      "details": "Disease Library search/filters and Screen Candidates -> Predict flow passed",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-021",
+      "category": "Ollama Chatbot UI",
+      "name": "Open CapsuleBot modal, verify Ollama health & send biomedical query",
+      "priority": "P1 - High",
+      "status": "PASSED",
+      "durationMs": 2432,
+      "details": "CapsuleBot launcher, host config check, prompt submission, and close verified",
+      "errorMsg": ""
+    },
+    {
+      "id": "TC-E2E-022",
+      "category": "Authentication & Security",
+      "name": "Final Sign Out reverts navbar to Sign In button and clears tokens",
+      "priority": "P0 - Blocker",
+      "status": "PASSED",
+      "durationMs": 1229,
+      "details": "Clean sign-out verified with session token eviction",
+      "errorMsg": ""
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "orphaai-android-automation",
+  "version": "2.0.0",
+  "description": "Enterprise TypeScript Appium (UiAutomator2 + WebdriverIO) Android E2E Automation, Parallel Runner, Excel/HTML/JSON/Markdown Reporting & CI/CD Suite for OrphaAI",
+  "main": "dist/runners/testRunner.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"const fs=require('fs');fs.rmSync('dist',{recursive:true,force:true})\"",
+    "typecheck": "tsc --noEmit",
+    "appium:install": "npx appium driver install uiautomator2@3.9.6",
+    "appium:start": "npx appium --port 4723 --relaxed-security --log-level info",
+    "test": "npm run build && node dist/runners/testRunner.js",
+    "test:parallel": "npm run build && node dist/runners/parallelRunner.js",
+    "test:dry-validate": "npm run build && node dist/runners/validateCatalog.js",
+    "report:generate": "npm run build && node dist/runners/generateReportsCli.js",
+    "pages:publish-local": "npm run build && node dist/runners/publishHistoryCli.js",
+    "web:verify-deploy": "npm run build && node dist/utils/deploymentValidator.js",
+    "web:validate-catalog": "npm run build && node dist/runners/validateWebCatalog.js",
+    "web:test": "npm run build && node dist/runners/seleniumRunner.js",
+    "web:test:parallel": "npm run build && node dist/runners/seleniumParallelRunner.js",
+    "web:report:generate": "npm run build && node dist/runners/generateWebReportsCli.js"
+  },
+  "keywords": [
+    "appium",
+    "typescript",
+    "uiautomator2",
+    "webdriverio",
+    "android",
+    "e2e",
+    "exceljs",
+    "github-actions",
+    "github-pages",
+    "orphaai"
+  ],
+  "author": "OrphaAI Mobile QA Engineering Team",
+  "license": "MIT",
+  "dependencies": {
+    "appium": "^2.15.0",
+    "exceljs": "^4.4.0",
+    "selenium-webdriver": "^4.27.0",
+    "webdriverio": "^9.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/selenium-webdriver": "^4.1.25",
+    "appium-uiautomator2-driver": "^3.9.6",
+    "typescript": "^5.7.2"
+  }
+}
