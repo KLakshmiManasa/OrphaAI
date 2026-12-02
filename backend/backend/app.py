@@ -1357,10 +1357,7 @@ def auth_google_supabase():
     if supabase_url:
         try:
             headers = {"Authorization": f"Bearer {token}"}
-            anon_key = os.getenv(
-                "SUPABASE_ANON_KEY",
-                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ1ZXFvY2ZzbGV0anl5dmZ6ZmRnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE2ODY1NDksImV4cCI6MjA5NzI2MjU0OX0.6GC5vJuc7OEaKHpB0ZGvkLgOHYvyZQNEh9r3CjOkGHg",
-            ).strip()
+            anon_key = os.getenv("SUPABASE_ANON_KEY", "").strip()
             if anon_key:
                 headers["apikey"] = anon_key
             resp = http.get(f"{supabase_url.rstrip('/')}/auth/v1/user", headers=headers, timeout=5)
