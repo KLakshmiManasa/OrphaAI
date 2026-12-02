@@ -19,7 +19,7 @@ services:
     name: orphaai-frontend
     env: static
     region: oregon
-    buildCommand: cd OrphaAI && npm install && npm run build
+    buildCommand: cd OrphaAI && npm ci --legacy-peer-deps && npm run build
     staticPublishPath: OrphaAI/dist
     routes:
       - type: rewrite
