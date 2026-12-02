@@ -1,0 +1,27 @@
+{
+  "policyVersion": "1.0.0",
+  "reviewedDate": "2026-12-02",
+  "failOnSeverity": ["CRITICAL", "HIGH"],
+  "acceptedFindings": [
+    {
+      "tool": "npm-audit",
+      "package": "minimatch",
+      "scope": "OrphaAI (@expo/fingerprint) & automation/appium-tests (appium-uiautomator2-driver/archiver)",
+      "severity": "moderate",
+      "reason": "Transitive CLI/dev/bundled test dependency locked upstream by Expo SDK 58 & Appium 4; not shipped in runtime application payloads."
+    },
+    {
+      "tool": "npm-audit",
+      "package": "uuid",
+      "scope": "exceljs (<11.1.1)",
+      "severity": "moderate",
+      "reason": "Used strictly inside offline QA Excel report generation scripts with standard random UUIDs."
+    },
+    {
+      "tool": "bandit",
+      "ruleIds": ["B110", "B112", "B311", "B105"],
+      "severity": "LOW",
+      "reason": "Non-cryptographic biological simulation PRNGs, defensive third-party enrichment fallbacks, and empty-string fallback default."
+    }
+  ]
+}
