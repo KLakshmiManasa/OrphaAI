@@ -58,6 +58,10 @@ export class LoginPage extends BasePage {
       await this.tapTestId(this.selectors.auth.apiConfigToggle);
     }
     await this.typeTestId(this.selectors.auth.apiUrlInput, url);
+    const saveBtn = await this.driver.$('android=new UiSelector().text("Save")');
+    if (await saveBtn.isDisplayed().catch(() => false)) {
+      await saveBtn.click();
+    }
   }
 
   async hasGoogleButton(): Promise<boolean> {

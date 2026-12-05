@@ -7,7 +7,7 @@
     "build": "tsc -p tsconfig.json",
     "clean": "node -e \"const fs=require('fs');fs.rmSync('dist',{recursive:true,force:true})\"",
     "typecheck": "tsc --noEmit",
-    "appium:install": "npx appium driver install uiautomator2@3.9.6",
+    "appium:install": "npx appium driver install uiautomator2@10.4.2",
     "appium:start": "npx appium --port 4723 --relaxed-security --log-level info",
     "test": "npm run build && node dist/runners/testRunner.js",
     "test:parallel": "npm run build && node dist/runners/parallelRunner.js",
@@ -35,15 +35,15 @@
   "author": "OrphaAI Mobile QA Engineering Team",
   "license": "MIT",
   "dependencies": {
-    "appium": "^2.15.0",
+    "appium": "^4.0.2",
     "exceljs": "^4.4.0",
     "selenium-webdriver": "^4.27.0",
-    "webdriverio": "^9.10.0"
+    "webdriverio": "^10.2.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
     "@types/selenium-webdriver": "^4.1.25",
-    "appium-uiautomator2-driver": "^3.9.6",
+    "appium-uiautomator2-driver": "^10.4.2",
     "typescript": "^5.7.2"
   }
 }

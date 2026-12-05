@@ -104,13 +104,22 @@ for origin in [
     "http://localhost:19006",
     "http://localhost",
     "http://127.0.0.1",
+    "https://klakshmimanasa.github.io",
 ]:
     if origin not in allowed_origins:
         allowed_origins.append(origin)
 
 CORS(
     app,
-    resources={r"/api/*": {"origins": [*allowed_origins, re.compile(r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$")]}},
+    resources={
+        r"/api/*": {
+            "origins": [
+                *allowed_origins,
+                re.compile(r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$"),
+                re.compile(r"^https://[a-z0-9-]+\.github\.io$"),
+            ]
+        }
+    },
     supports_credentials=True,
     allow_headers=["Content-Type", "Authorization", "X-Requested-With"],
     methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"]
@@ -129,6 +138,7 @@ app.config.update(
     JWT_SECRET_KEY                  = jwt_secret,
     JWT_ACCESS_TOKEN_EXPIRES        = timedelta(hours=1),
     JWT_REFRESH_TOKEN_EXPIRES       = timedelta(days=30),
+    MAX_CONTENT_LENGTH              = int(os.getenv("MAX_CONTENT_LENGTH_MB", 5)) * 1024 * 1024,
     SQLALCHEMY_DATABASE_URI         = get_database_uri(),
     SQLALCHEMY_TRACK_MODIFICATIONS  = False,
     ANTHROPIC_API_KEY               = os.getenv("ANTHROPIC_API_KEY", ""),
@@ -979,7 +989,7 @@ class MLEngine:
         """
         if not smiles:
             return np.zeros(256)
-        seed = int(hashlib.md5(smiles.encode()).hexdigest(), 16) % (2**32)
+        seed = int(hashlib.sha256(smiles.encode()).hexdigest(), 16) % (2**32)
         rng  = np.random.default_rng(seed)
         fp   = rng.integers(0, 2, 256).astype(float)
         return fp
@@ -1062,7 +1072,7 @@ class MLEngine:
 
         raw = 0.5 * t_score + 0.5 * compat
         jitter_seed = f"{drug.id}:{disease.id}:{drug.name}:{disease.name}"
-        jitter = (int(hashlib.md5(jitter_seed.encode()).hexdigest(), 16) % 6001) / 100000 - 0.03
+        jitter = (int(hashlib.sha256(jitter_seed.encode()).hexdigest(), 16) % 6001) / 100000 - 0.03
         return round(float(min(max(raw + jitter, 0.0), 1.0)), 4)
 
     # ── Ensemble ──────────────────────────────────────────────────
@@ -1175,6 +1185,7 @@ BASE = "/api/v1"
 #  HEALTH
 # ──────────────────────────────────────────────────────────────────
 @app.get("/health")
+@app.get(f"{BASE}/health")
 def health():
     # Use SQLAlchemy inspect instead of deprecated engine.table_names()
     with app.app_context():
@@ -1190,6 +1201,7 @@ def health():
 #  AUTH  /api/v1/auth
 # ──────────────────────────────────────────────────────────────────
 @app.post(f"{BASE}/auth/register")
+@limiter.limit("15 per minute")
 def auth_register():
     d = request.get_json(silent=True) or {}
     missing = [f for f in ["email", "password", "firstName", "lastName"] if not d.get(f)]
@@ -1225,6 +1237,7 @@ def auth_register():
 
 
 @app.post(f"{BASE}/auth/login")
+@limiter.limit("30 per minute")
 def auth_login():
     d     = request.get_json(silent=True) or {}
     email = d.get("email", "").lower().strip()
@@ -1271,7 +1284,8 @@ def verify_google_id_token(token: str) -> dict:
             resp = http.get(f"https://oauth2.googleapis.com/tokeninfo?id_token={urllib.parse.quote(token)}", timeout=5)
             if resp.ok:
                 info = resp.json()
-                if info.get("iss") in ["accounts.google.com", "https://accounts.google.com"] and info.get("email"):
+                valid_aud = (not google_client_id) or (info.get("aud") == google_client_id)
+                if valid_aud and info.get("iss") in ["accounts.google.com", "https://accounts.google.com"] and info.get("email"):
                     return info
         except Exception:
             pass
@@ -1343,10 +1357,7 @@ def auth_google_supabase():
     if supabase_url:
         try:
             headers = {"Authorization": f"Bearer {token}"}
-            anon_key = os.getenv(
-                "SUPABASE_ANON_KEY",
-                "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ1ZXFvY2ZzbGV0anl5dmZ6ZmRnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODE2ODY1NDksImV4cCI6MjA5NzI2MjU0OX0.6GC5vJuc7OEaKHpB0ZGvkLgOHYvyZQNEh9r3CjOkGHg",
-            ).strip()
+            anon_key = os.getenv("SUPABASE_ANON_KEY", "").strip()
             if anon_key:
                 headers["apikey"] = anon_key
             resp = http.get(f"{supabase_url.rstrip('/')}/auth/v1/user", headers=headers, timeout=5)
@@ -2506,7 +2517,10 @@ def run_repurposing_prediction(query_disease: str, top_n: int = 20):
 def predict_endpoint():
     d = request.get_json(silent=True) or {}
     query_disease = str(d.get("disease") or d.get("disease_name") or "").strip()
-    top_n = min(int(d.get("top_n", 20)), 100)
+    try:
+        top_n = max(1, min(int(d.get("top_n", 20)), 100))
+    except (TypeError, ValueError):
+        return jsonify({"error": "Invalid 'top_n' parameter; must be an integer between 1 and 100."}), 400
 
     if not query_disease:
         return jsonify({"error": "Missing required field 'disease' in request body."}), 400
@@ -2519,7 +2533,10 @@ def predict_endpoint():
 def predictions_run():
     d = request.get_json(silent=True) or {}
     query_disease = str(d.get("disease") or d.get("disease_name") or "").strip()
-    top_n = min(int(d.get("top_n", 20)), 100)
+    try:
+        top_n = max(1, min(int(d.get("top_n", 20)), 100))
+    except (TypeError, ValueError):
+        return jsonify({"error": "Invalid 'top_n' parameter; must be an integer between 1 and 100."}), 400
 
     if not query_disease:
         return jsonify({"error": "Missing required field 'disease' or 'disease_name' in request body."}), 400
@@ -3311,10 +3328,10 @@ def get_pubchem(drug_name):
             "sourceStatus": "live",
         })
     except Exception as e:
-        fallback = local_drug_pubchem_fallback(drug_name, str(e))
+        fallback = local_drug_pubchem_fallback(drug_name, "External chemical lookup unavailable")
         if fallback:
             return ok(fallback)
-        return err(str(e), 500)
+        return err("Upstream chemical lookup unavailable", 502)
 
 
 @app.get(f"{BASE}/kegg/disease/<path:disease_name>")
@@ -3347,20 +3364,24 @@ def kegg_disease(disease_name):
         parsed["sourceStatus"] = "live"
         return ok(parsed)
     except Exception as e:
-        fallback = local_disease_kegg_fallback(disease_name, str(e))
+        fallback = local_disease_kegg_fallback(disease_name, "External disease lookup unavailable")
         if fallback:
             return ok(fallback)
-        return err(str(e), 500)
+        return err("Upstream disease lookup unavailable", 502)
 
 
-@app.get(f"{BASE}/external/drug/<drug_name>")
+@app.get(f"{BASE}/external/drug/<path:drug_name>")
 def external_drug_lookup(drug_name):
     """Live lookup across open chemical resources for when local library search misses."""
-    out = {"query": drug_name, "pubchem": None, "chembl": None, "pdb": None}
+    drug_clean = drug_name.strip()
+    if not SAFE_PARAM_REGEX.match(drug_clean):
+        return err("Invalid drug name format. Only alphanumeric characters, dashes, underscores, and spaces allowed.", 400)
+    safe_drug = urllib.parse.quote(drug_clean, safe="")
+    out = {"query": drug_clean, "pubchem": None, "chembl": None, "pdb": None}
 
     try:
         pubchem_url = (
-            f"https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/{drug_name}"
+            f"https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/{safe_drug}"
             "/property/MolecularFormula,MolecularWeight,IUPACName,CanonicalSMILES,CID/JSON"
         )
         resp = http.get(pubchem_url, timeout=12)
@@ -3419,10 +3440,13 @@ def external_drug_lookup(drug_name):
     return ok(out)
 
 
-@app.get(f"{BASE}/external/disease/<disease_name>")
+@app.get(f"{BASE}/external/disease/<path:disease_name>")
 def external_disease_lookup(disease_name):
     """Live lookup across open target/disease resources for when local library search misses."""
-    out = {"query": disease_name, "openTargets": None, "kegg": None, "geo": None}
+    disease_clean = disease_name.strip()
+    if not SAFE_PARAM_REGEX.match(disease_clean):
+        return err("Invalid disease name format. Only alphanumeric characters, dashes, underscores, and spaces allowed.", 400)
+    out = {"query": disease_clean, "openTargets": None, "kegg": None, "geo": None}
 
     try:
         query = """
@@ -3444,7 +3468,8 @@ def external_disease_lookup(disease_name):
         pass
 
     try:
-        resp = http.get(f"https://rest.kegg.jp/find/disease/{drug_or_disease_slug(disease_name)}", timeout=12)
+        safe_slug = urllib.parse.quote(drug_or_disease_slug(disease_clean), safe="")
+        resp = http.get(f"https://rest.kegg.jp/find/disease/{safe_slug}", timeout=12)
         if resp.ok and resp.text.strip():
             rows = []
             for line in resp.text.strip().splitlines()[:8]:
@@ -4702,4 +4727,4 @@ if __name__ == "__main__":
         except Exception:
             pass
     print(f"[OrphaAI Backend] Production-hardened server running on port {port}")
-    app.run(host="0.0.0.0", port=port, debug=False, use_reloader=False)
+    app.run(host=os.getenv("FLASK_HOST", "127.0.0.1"), port=port, debug=False, use_reloader=False)

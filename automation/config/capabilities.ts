@@ -29,6 +29,8 @@ export function buildAndroidCapabilities(opts: CapabilityOptions): Record<string
     'appium:adbExecTimeout': 45000,
     'appium:disableWindowAnimation': true,
     'appium:ignoreHiddenApiPolicyError': true,
+    'appium:unicodeKeyboard': true,
+    'appium:resetKeyboard': true,
   };
 
   if (opts.installApk !== false && apkExists) {

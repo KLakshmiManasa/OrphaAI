@@ -84,7 +84,7 @@ export async function waitAndVerifyLiveDeployment(
 
   if (!rootPage) {
     throw new Error(
-      `DEPLOYMENT_VERIFICATION_FAILED: Live URL ${baseUrl} did not return healthy HTTP 200 within ${maxWaitSec}s. Last error: ${lastErr}`
+      `DEPLOYMENT_VERIFICATION_FAILED: Live URL ${baseUrl} did not return healthy HTTP 200 within ${maxWaitSec}s (Last error: ${lastErr}). If using GitHub Pages, verify Settings -> Pages is configured to serve from branch 'gh-pages' / (root).`
     );
   }
 

@@ -324,9 +324,9 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return 'Home dashboard module workbench verified';
     }
     case 'dash_stats_api': {
-      const res = await httpRequest(`${apiBase}/stats`, 'GET');
-      if (res.status !== 200) throw new Error(`/stats returned HTTP ${res.status}`);
-      return 'Live /api/v1/stats returned HTTP 200 JSON payload';
+      const res = await httpRequest(`${apiBase}/meta/stats`, 'GET');
+      if (res.status !== 200) throw new Error(`/meta/stats returned HTTP ${res.status}`);
+      return 'Live /api/v1/meta/stats returned HTTP 200 JSON payload';
     }
     case 'dash_header_clean': {
       await ctx.home.waitForTestId('header-brand-home');
@@ -482,13 +482,17 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
     case 'file_export_csv': {
       await ctx.ensurePredictionLoaded();
       await ctx.predict.triggerCsvExport();
-      await ctx.driver.pressKeyCode(4).catch(() => {});
+      if (!(await ctx.predict.isTestIdVisible('predict-disease-input', 800))) {
+        await ctx.driver.pressKeyCode(4).catch(() => {});
+      }
       return 'Triggered native CSV file export flow';
     }
     case 'file_export_pdf': {
       await ctx.ensurePredictionLoaded();
       await ctx.predict.triggerPdfExport();
-      await ctx.driver.pressKeyCode(4).catch(() => {});
+      if (!(await ctx.predict.isTestIdVisible('predict-disease-input', 800))) {
+        await ctx.driver.pressKeyCode(4).catch(() => {});
+      }
       return 'Triggered native PDF clinical briefing export flow';
     }
     case 'offline_api_override_recovery': {
