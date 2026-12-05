@@ -482,13 +482,17 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
     case 'file_export_csv': {
       await ctx.ensurePredictionLoaded();
       await ctx.predict.triggerCsvExport();
-      await ctx.driver.pressKeyCode(4).catch(() => {});
+      if (!(await ctx.predict.isTestIdVisible('predict-disease-input', 800))) {
+        await ctx.driver.pressKeyCode(4).catch(() => {});
+      }
       return 'Triggered native CSV file export flow';
     }
     case 'file_export_pdf': {
       await ctx.ensurePredictionLoaded();
       await ctx.predict.triggerPdfExport();
-      await ctx.driver.pressKeyCode(4).catch(() => {});
+      if (!(await ctx.predict.isTestIdVisible('predict-disease-input', 800))) {
+        await ctx.driver.pressKeyCode(4).catch(() => {});
+      }
       return 'Triggered native PDF clinical briefing export flow';
     }
     case 'offline_api_override_recovery': {

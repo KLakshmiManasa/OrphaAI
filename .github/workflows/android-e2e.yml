@@ -192,10 +192,14 @@ jobs:
             fi
           fi
 
-      # Stages 6 - 17 executed cleanly inside Linux Android Emulator runner (fast AOSP default + 4 cores + extended boot timeout)
+      # Stages 6 - 17 executed cleanly inside Linux Android Emulator runner via standalone Bash script
       - name: Stages 6-17 — Launch Android Emulator, Appium, Execute 510 Tests & Generate Reports
         id: e2e_run
         uses: reactivecircus/android-emulator-runner@v2
+        env:
+          APK_VERSION: ${{ needs.build-android-apk.outputs.apk_version }}
+          HOST_API_BASE: http://127.0.0.1:5000/api/v1
+          ORPHAAI_API_BASE: http://10.0.2.2:5000/api/v1
         with:
           api-level: ${{ github.event.inputs.api_level || '31' }}
           target: default
@@ -208,53 +212,7 @@ jobs:
           disable-animations: true
           disable-spellchecker: true
           enable-hw-keyboard: true
-          script: |
-            set -e
-            mkdir -p "${TEST_RESULTS_DIR}/Excel" "${TEST_RESULTS_DIR}/HTML" "${TEST_RESULTS_DIR}/JSON" "${TEST_RESULTS_DIR}/Screenshots" "${TEST_RESULTS_DIR}/Logs" "${TEST_RESULTS_DIR}/Summary"
-
-            echo "=== Stage 7: Verify Emulator Readiness ==="
-            adb wait-for-device
-            adb devices -l
-            adb shell getprop sys.boot_completed
-
-            echo "=== Stage 8: Install APK ==="
-            adb install -r "${APK_PATH}"
-
-            echo "=== Stage 9: Start Appium Server ==="
-            npx --prefix automation appium --port 4723 --relaxed-security --log-timestamp > "${TEST_RESULTS_DIR}/Logs/appium-server.log" 2>&1 &
-            APPIUM_PID=$!
-            trap 'kill $APPIUM_PID 2>/dev/null || true' EXIT
-
-            echo "=== Stage 10: Verify Appium Health ==="
-            APPIUM_OK=false
-            for i in $(seq 1 30); do
-              if curl -sf http://127.0.0.1:4723/status; then
-                APPIUM_OK=true
-                break
-              fi
-              sleep 2
-            done
-            if [ "$APPIUM_OK" != "true" ]; then
-              echo "Appium server startup failed!" >&2
-              cat "${TEST_RESULTS_DIR}/Logs/appium-server.log" || true
-              exit 2
-            fi
-
-            echo "=== Stages 11-17: Execute 510 Appium E2E Tests, Screenshots, Logs & Reports ==="
-            export APK_VERSION="${{ needs.build-android-apk.outputs.apk_version }}"
-            export APPIUM_APP_PATH="${APK_PATH}"
-            export HOST_API_BASE="http://127.0.0.1:5000/api/v1"
-            export ORPHAAI_API_BASE="http://10.0.2.2:5000/api/v1"
-            set +e
-            node automation/dist/runners/testRunner.js
-            TEST_EXIT=$?
-            set -e
-
-            echo "=== Capture Final Device Logcat & Stage Pages Bundle ==="
-            adb logcat -d -t 500 > "${TEST_RESULTS_DIR}/Logs/device-logcat-final.txt" || true
-            node automation/dist/runners/publishHistoryCli.js
-
-            exit $TEST_EXIT
+          script: bash "${{ github.workspace }}/automation/scripts/run-android-e2e-ci.sh"
 
       # Stage 18: Always Upload Artifacts (30 Days Retention)
       - name: Stage 18 — Upload All Test Reports, Screenshots & Logs
