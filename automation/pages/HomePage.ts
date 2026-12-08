@@ -26,7 +26,7 @@ export class HomePage extends BasePage {
   }
 
   async isLoggedIn(): Promise<boolean> {
-    return this.isTestIdVisible(this.selectors.header.profileBtn, 900);
+    return this.isTestIdVisible(this.selectors.header.profileBtn, 0);
   }
 
   async isCopilotHeaderHidden(): Promise<boolean> {

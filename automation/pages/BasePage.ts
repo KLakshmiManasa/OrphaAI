@@ -38,10 +38,27 @@ export class BasePage {
   async isTestIdVisible(id: string, timeout = APPIUM_CONFIG.shortTimeoutMs): Promise<boolean> {
     try {
       const el = await this.byTestId(id);
+      if (timeout <= 0) {
+        return await el.isDisplayed().catch(() => false);
+      }
       await el.waitForDisplayed({ timeout });
       return true;
     } catch {
       return false;
+    }
+  }
+
+  async tapTestIdPrefix(prefix: string, timeout = APPIUM_CONFIG.defaultTimeoutMs): Promise<void> {
+    try {
+      const el = await this.byTestIdPrefix(prefix);
+      await el.waitForDisplayed({ timeout: Math.min(timeout, 4500) });
+      await el.click();
+    } catch {
+      const scrolled = await this.driver.$(
+        `android=new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().resourceIdMatches("(.*:id/)?${prefix}.*"))`
+      );
+      await scrolled.waitForDisplayed({ timeout });
+      await scrolled.click();
     }
   }
 
@@ -65,7 +82,9 @@ export class BasePage {
     if (value.length > 0) {
       await el.setValue(value);
     }
-    await this.driver.hideKeyboard().catch(() => {});
+    if (process.env.SKIP_HIDE_KEYBOARD !== 'true') {
+      await this.driver.hideKeyboard().catch(() => {});
+    }
   }
 
   async getTextByTestId(id: string, timeout = APPIUM_CONFIG.defaultTimeoutMs): Promise<string> {
@@ -104,7 +123,22 @@ export class BasePage {
     return el.getAttribute(attr);
   }
 
+  async ensureOnMainTabs(): Promise<void> {
+    if (await this.isTestIdVisible(this.selectors.tabs.home, 0)) return;
+    if (await this.isTestIdVisible(this.selectors.chatbot.closeBtn, 0)) {
+      await this.tapTestId(this.selectors.chatbot.closeBtn).catch(() => {});
+    }
+    if (await this.isTestIdVisible(this.selectors.dossier.closeBtn, 0)) {
+      await this.tapTestId(this.selectors.dossier.closeBtn).catch(() => {});
+    }
+    if (!(await this.isTestIdVisible(this.selectors.tabs.home, 0))) {
+      await this.driver.pressKeyCode(4).catch(() => {});
+      await this.waitForTestId(this.selectors.tabs.home, 5000).catch(() => {});
+    }
+  }
+
   async navigateTab(tabKey: keyof typeof selectors.tabs): Promise<void> {
+    await this.ensureOnMainTabs();
     await this.tapTestId(this.selectors.tabs[tabKey]);
   }
 }

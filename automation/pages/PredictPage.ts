@@ -1,4 +1,3 @@
-import { APPIUM_CONFIG } from '../config/appium.config';
 import { AppDriver } from '../drivers/driverFactory';
 import { BasePage } from './BasePage';
 
@@ -43,9 +42,7 @@ export class PredictPage extends BasePage {
   }
 
   async openFirstCandidateDossier(): Promise<void> {
-    const btn = await this.byTestIdPrefix(this.selectors.predict.candidateDossierPrefix);
-    await btn.waitForDisplayed({ timeout: APPIUM_CONFIG.defaultTimeoutMs });
-    await btn.click();
+    await this.tapTestIdPrefix(this.selectors.predict.candidateDossierPrefix);
     await this.waitForTestId(this.selectors.dossier.closeBtn);
   }
 

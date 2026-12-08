@@ -7,7 +7,8 @@ export class ChatbotPage extends BasePage {
   }
 
   async openModal(): Promise<void> {
-    if (await this.isTestIdVisible(this.selectors.chatbot.messageInput, 1200)) return;
+    if (await this.isTestIdVisible(this.selectors.chatbot.messageInput, 800)) return;
+    await this.ensureOnMainTabs();
     await this.tapTestId(this.selectors.chatbot.floatingLauncher);
     await this.waitForTestId(this.selectors.chatbot.messageInput);
   }

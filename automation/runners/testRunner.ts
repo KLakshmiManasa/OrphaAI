@@ -61,7 +61,10 @@ export async function runTestShard(
   try {
     driver = await DriverFactory.createDriver(udid, logger, {
       systemPort: opts.systemPort ?? 8200,
-      installApk: (opts.shardIndex ?? 0) === 0,
+      installApk:
+        process.env.SKIP_APPIUM_APK_INSTALL === 'true'
+          ? false
+          : (opts.shardIndex ?? 0) === 0,
       noReset: true,
     });
 
@@ -125,7 +128,11 @@ export async function runTestShard(
 }
 
 export async function main(): Promise<void> {
-  const logger = new Logger('runner-main.log');
+  const shardIdx = Number(process.env.SHARD_INDEX || 0);
+  const shardTotal = Number(process.env.SHARD_TOTAL || 1);
+  const logger = new Logger(
+    shardTotal > 1 ? `runner-shard-${shardIdx}.log` : 'runner-main.log'
+  );
   const suiteStart = Date.now();
   const connected = getConnectedAndroidDevices();
   const udid = process.env.ANDROID_UDID || connected[0];
@@ -147,13 +154,18 @@ export async function main(): Promise<void> {
 
   const allCases = buildAllTestCases();
   const envInfo = collectDeviceMetadata(udid);
-  const shardIdx = Number(process.env.SHARD_INDEX || 0);
-  const shardTotal = Number(process.env.SHARD_TOTAL || 1);
-  const activeCases =
-    shardTotal > 1 ? allCases.filter((_, idx) => idx % shardTotal === shardIdx) : allCases;
+  const shardSize = Math.ceil(allCases.length / shardTotal);
+  const startIdx = shardIdx * shardSize;
+  const endIdx = Math.min(allCases.length, startIdx + shardSize);
+  const activeCases = shardTotal > 1 ? allCases.slice(startIdx, endIdx) : allCases;
+  const skipFinalReports = process.env.SKIP_FINAL_REPORTS === 'true' || shardTotal > 1;
+  const shardJsonPath =
+    shardTotal > 1
+      ? path.join(APPIUM_CONFIG.paths.jsonDir, `shard-${shardIdx}.json`)
+      : undefined;
 
   logger.info(
-    `Executing ${activeCases.length} Appium E2E cases on ${envInfo.deviceName} (${udid}) Android ${envInfo.androidVersion}`
+    `Executing shard ${shardIdx + 1}/${shardTotal} (${activeCases.length} of ${allCases.length} Appium E2E cases: [${startIdx}..${endIdx})) on ${envInfo.deviceName} (${udid}) Android ${envInfo.androidVersion}`
   );
 
   const records = await runTestShard(activeCases, {
@@ -162,10 +174,48 @@ export async function main(): Promise<void> {
     workerId: `worker-${shardIdx + 1}`,
     shardIndex: shardIdx,
     shardTotal,
+    skipReportGeneration: skipFinalReports,
+    outputShardJsonPath: shardJsonPath,
   });
 
-  const deviceFullLogPath = saveDeviceLogcatSlice(udid, 'device-full-logcat.txt');
+  const deviceFullLogPath = saveDeviceLogcatSlice(udid, `device-full-logcat-shard-${shardIdx}.txt`);
   const totalWallMs = Date.now() - suiteStart;
+
+  if (skipFinalReports) {
+    const metaPath = path.join(APPIUM_CONFIG.paths.jsonDir, `shard-${shardIdx}-meta.json`);
+    fs.mkdirSync(path.dirname(metaPath), { recursive: true });
+    fs.writeFileSync(
+      metaPath,
+      JSON.stringify(
+        {
+          shardIndex: shardIdx,
+          shardTotal,
+          startIdx,
+          endIdx,
+          totalWallMs,
+          environment: envInfo,
+          deviceFullLogPath,
+          appiumServerLogPath: path.join(APPIUM_CONFIG.paths.logsDir, `appium-server-shard-${shardIdx}.log`),
+        },
+        null,
+        2
+      ),
+      'utf8'
+    );
+    const passedCount = records.filter((r) => r.status === 'PASSED').length;
+    const failedCount = records.filter((r) => r.status === 'FAILED').length;
+    logger.info('Shard execution finished (deferring unified Excel/HTML & quality gate to merge job)', {
+      shardIndex: shardIdx,
+      shardTotal,
+      executed: passedCount + failedCount,
+      passed: passedCount,
+      failed: failedCount,
+      shardJsonPath,
+      metaPath,
+    });
+    return;
+  }
+
   const fullReport = buildFullExecutionReport(envInfo, records, totalWallMs, {
     deviceFullLogPath,
     appiumServerLogPath: path.join(APPIUM_CONFIG.paths.logsDir, 'appium-server.log'),

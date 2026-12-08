@@ -1,4 +1,3 @@
-import { APPIUM_CONFIG } from '../config/appium.config';
 import { AppDriver } from '../drivers/driverFactory';
 import { BasePage } from './BasePage';
 
@@ -23,9 +22,7 @@ export class DrugLibraryPage extends BasePage {
   }
 
   async tapFindDiseasesOnFirstMatch(): Promise<void> {
-    const btn = await this.byTestIdPrefix(this.selectors.drugs.findDiseasesPrefix);
-    await btn.waitForDisplayed({ timeout: APPIUM_CONFIG.defaultTimeoutMs });
-    await btn.click();
+    await this.tapTestIdPrefix(this.selectors.drugs.findDiseasesPrefix);
   }
 }
 
@@ -50,8 +47,6 @@ export class DiseaseLibraryPage extends BasePage {
   }
 
   async tapScreenDiseaseOnFirstMatch(): Promise<void> {
-    const btn = await this.byTestIdPrefix(this.selectors.diseases.screenPrefix);
-    await btn.waitForDisplayed({ timeout: APPIUM_CONFIG.defaultTimeoutMs });
-    await btn.click();
+    await this.tapTestIdPrefix(this.selectors.diseases.screenPrefix);
   }
 }

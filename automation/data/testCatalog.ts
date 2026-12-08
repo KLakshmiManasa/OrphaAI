@@ -351,8 +351,8 @@ const MODULE_SPECS: ModuleSpec[] = [
     count: 20,
     buildCase: (i) => {
       const predictFilters = ['all', 'inhibitors', 'agonists'] as const;
-      const networkFilters = ['all', 'inhibitors', 'agonists'] as const;
-      const drugFilters = ['all', 'cns_high'] as const;
+      const networkFilters = ['all', 'inhibitors', 'activators'] as const;
+      const drugFilters = ['all', 'inhibitor', 'agonist', 'modulator'] as const;
       const mode = i % 3;
       const key =
         mode === 0

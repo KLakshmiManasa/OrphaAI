@@ -95,12 +95,18 @@ export class ExecutionContext {
   }
 
   async ensureLoggedOut(): Promise<void> {
+    if (!(await this.login.isTestIdVisible('auth-email-input', 0))) {
+      await this.home.ensureOnMainTabs();
+    }
     if (await this.home.isLoggedIn()) {
       await this.home.signOutFromHeader();
     }
   }
 
   async ensureDemoLoggedIn(): Promise<void> {
+    if (!(await this.login.isTestIdVisible('auth-email-input', 0))) {
+      await this.home.ensureOnMainTabs();
+    }
     if (await this.home.isLoggedIn()) return;
     await this.login.login(APPIUM_CONFIG.credentials.demoEmail, APPIUM_CONFIG.credentials.demoPassword);
     await this.home.waitForTestId('header-profile-btn', 20000);
@@ -305,6 +311,7 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return 'Brand logo navigation returned to Home screen';
     }
     case 'nav_header_no_copilot': {
+      await ctx.home.ensureOnMainTabs();
       const hidden = await ctx.home.isCopilotHeaderHidden();
       if (!hidden) throw new Error('header-copilot-btn unexpectedly visible on mobile header');
       await ctx.home.waitForTestId('chatbot-floating-launcher');
@@ -313,7 +320,7 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
     case 'dash_hero_kpis': {
       await ctx.home.navigateTab('home');
       const txt = await ctx.home.getVisibleScreenText();
-      if (!txt.includes('REPURPOSING') && !txt.includes('3,897')) {
+      if (!txt.toLowerCase().includes('repurposing') && !txt.includes('3,897')) {
         throw new Error('Home KPI metrics not detected');
       }
       return 'Home biomedical hero KPI counters verified';
@@ -329,6 +336,7 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return 'Live /api/v1/meta/stats returned HTTP 200 JSON payload';
     }
     case 'dash_header_clean': {
+      await ctx.home.ensureOnMainTabs();
       await ctx.home.waitForTestId('header-brand-home');
       await ctx.home.waitForTestId('chatbot-floating-launcher');
       return 'Top header bar and floating CapsuleBot launcher active';
@@ -348,12 +356,14 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return `Example chip "${example}" triggered prediction`;
     }
     case 'form_drug_search_submit': {
+      await ctx.ensureDemoLoggedIn();
       const drug = String(tc.testData.drug || 'Metformin');
       await ctx.drugs.searchDrug(drug);
       await ctx.drugs.waitForText(drug, 12000);
       return `Drug form submitted and rendered results for ${drug}`;
     }
     case 'form_disease_search_submit': {
+      await ctx.ensureDemoLoggedIn();
       const disease = String(tc.testData.disease || 'Alzheimer');
       await ctx.diseases.searchDisease(disease);
       await ctx.diseases.waitForText(disease.split("'")[0], 12000);
@@ -390,12 +400,14 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return 'CapsuleBot conversation cleared cleanly';
     }
     case 'search_drug_library': {
+      await ctx.ensureDemoLoggedIn();
       const drug = String(tc.testData.query || 'Metformin');
       await ctx.drugs.searchDrug(drug);
       await ctx.drugs.waitForText(drug, 12000);
       return `Found compound ${drug} in DrugLibraryScreen`;
     }
     case 'search_disease_library': {
+      await ctx.ensureDemoLoggedIn();
       const q = String(tc.testData.query || 'Fever').split("'")[0];
       await ctx.diseases.searchDisease(q);
       await ctx.diseases.waitForText(q, 12000);
@@ -408,12 +420,14 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return `Predictor mechanism filter "${f}" toggled cleanly`;
     }
     case 'filter_network_edges': {
+      await ctx.ensureDemoLoggedIn();
       await ctx.network.openTab();
       const f = String(tc.testData.filter || 'all');
       await ctx.network.selectFilter(f);
       return `Network edge filter "${f}" toggled cleanly`;
     }
     case 'filter_drug_cns_mpo': {
+      await ctx.ensureDemoLoggedIn();
       await ctx.drugs.openTab();
       await ctx.drugs.selectCategoryFilter(String(tc.testData.filter || 'all'));
       return 'Drug Library filter applied cleanly';
@@ -473,6 +487,7 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return 'CapsuleBot connectivity banner checked cleanly';
     }
     case 'notif_system_shade_recovery': {
+      await ctx.home.ensureOnMainTabs();
       await ctx.driver.openNotifications().catch(() => {});
       await ctx.driver.pause(300);
       await ctx.driver.pressKeyCode(4).catch(() => {});
@@ -506,6 +521,7 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return 'Offline API host handled gracefully and restored';
     }
     case 'a11y_control_audit': {
+      await ctx.home.ensureOnMainTabs();
       const testId = String(tc.testData.testId || 'header-brand-home');
       const bounds = await ctx.home.getElementBounds(testId);
       const enabled = await ctx.home.getAttributeByTestId(testId, 'enabled');
@@ -516,6 +532,7 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return `${testId} accessible (${bounds.width}x${bounds.height}px, enabled=${enabled})`;
     }
     case 'resp_mobile_layout_check': {
+      await ctx.home.ensureOnMainTabs();
       const win = await ctx.home.getWindowSize();
       const hiddenDesktop = await ctx.home.isCopilotHeaderHidden();
       const b = await ctx.home.getElementBounds('tab-home');
@@ -532,6 +549,8 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return `/api/v1/health responded in ${res.elapsedMs}ms (< 1500ms SLA)`;
     }
     case 'perf_tab_transition_sla': {
+      await ctx.ensureDemoLoggedIn();
+      await ctx.home.navigateTab('home');
       const t0 = Date.now();
       await ctx.home.navigateTab('drugs');
       await ctx.home.waitForTestId('drugs-search-input', 2500);
@@ -566,12 +585,14 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       return 'Confirmed mobile top bar stays clean';
     }
     case 'regn_drugs_cross_predict': {
+      await ctx.ensureDemoLoggedIn();
       await ctx.drugs.searchDrug('Metformin');
       await ctx.drugs.tapFindDiseasesOnFirstMatch();
       await ctx.predict.waitForTestId('predict-disease-input', 12000);
       return 'Drug -> Predict cross-navigation verified';
     }
     case 'regn_network_zoom_controls': {
+      await ctx.ensureDemoLoggedIn();
       await ctx.network.openTab();
       await ctx.network.zoomIn();
       await ctx.network.zoomOut();
