@@ -1,8 +1,8 @@
 # Android Appium E2E Execution Summary
 
-Build Number: 17
-Execution Date: 2026-12-10T11:21:08.541Z
-Git Commit: 0ea049da4e
+Build Number: 18
+Execution Date: 2026-12-10T12:09:08.425Z
+Git Commit: 68291b469e
 Branch: 1/merge
 
 APK Version: 1.0.0 (code 1)
@@ -14,16 +14,16 @@ Android Version: Android 12 (API 31)
 
 Total Test Cases: 510
 Executed: 510
-Passed: 390
-Failed: 120
+Passed: 406
+Failed: 104
 Skipped: 0
 Blocked: 0
 
-Pass Percentage: 76.47%
-Fail Percentage: 23.53%
-Quality Gate: FAILED — Pass rate 76.47% is below required threshold 95%.; Critical test failure rate 19% exceeded allowed 5%.
+Pass Percentage: 79.61%
+Fail Percentage: 20.39%
+Quality Gate: FAILED — Pass rate 79.61% is below required threshold 95%.; Critical test failure rate 17% exceeded allowed 5%.
 
-Execution Duration: 1917.90s
+Execution Duration: 1901.57s
 
 **Live HTML Report:** https://KLakshmiManasa.github.io/OrphaAI/reports/latest/execution-report.html
 
@@ -36,10 +36,10 @@ Execution Duration: 1917.90s
 | Registration | 20 | 20 | 20 | 0 | 0 | 100% |
 | Profile Management | 20 | 20 | 20 | 0 | 0 | 100% |
 | Navigation | 30 | 30 | 30 | 0 | 0 | 100% |
-| Dashboard | 20 | 20 | 15 | 5 | 0 | 75% |
-| Forms | 40 | 40 | 10 | 30 | 0 | 25% |
+| Dashboard | 20 | 20 | 20 | 0 | 0 | 100% |
+| Forms | 40 | 40 | 20 | 20 | 0 | 50% |
 | CRUD Operations | 40 | 40 | 20 | 20 | 0 | 50% |
-| Search | 20 | 20 | 3 | 17 | 0 | 15% |
+| Search | 20 | 20 | 4 | 16 | 0 | 20% |
 | Filters | 20 | 20 | 12 | 8 | 0 | 60% |
 | Input Validation | 40 | 40 | 40 | 0 | 0 | 100% |
 | Error Handling | 20 | 20 | 20 | 0 | 0 | 100% |
@@ -54,7 +54,7 @@ Execution Duration: 1917.90s
 
 ## VALID TEST CASE SUMMARY
 
-### PASSED TESTS (390)
+### PASSED TESTS (406)
 
 ✓ TC_AUTH_001 - Valid demo credentials authenticate researcher session [#1]
 ✓ TC_AUTH_002 - Google SSO Sign-In control rendered and responsive on Login screen [#2]
@@ -116,41 +116,15 @@ Execution Duration: 1917.90s
 ✓ TC_AUTHZ_018 - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#18]
 ✓ TC_AUTHZ_019 - Unauthenticated request blocked on /api/v1/predictions history [#19]
 ✓ TC_AUTHZ_020 - Cross-tenant IDOR access on foreign prediction/report ID blocked [#20]
-... and 330 more passed test cases (see Automation_Test_Report.xlsx / Passed_Test_Cases.xlsx).
+... and 346 more passed test cases (see Automation_Test_Report.xlsx / Passed_Test_Cases.xlsx).
 
-### FAILED TESTS (120)
-
-✗ TC_DASH_003 - Backend /api/v1/stats returns live dataset counters [#3]
-Reason: /meta/stats returned HTTP 500
-
-✗ TC_DASH_007 - Backend /api/v1/stats returns live dataset counters [#7]
-Reason: /meta/stats returned HTTP 500
-
-✗ TC_DASH_011 - Backend /api/v1/stats returns live dataset counters [#11]
-Reason: /meta/stats returned HTTP 500
-
-✗ TC_DASH_015 - Backend /api/v1/stats returns live dataset counters [#15]
-Reason: /meta/stats returned HTTP 500
-
-✗ TC_DASH_019 - Backend /api/v1/stats returns live dataset counters [#19]
-Reason: /meta/stats returned HTTP 500
+### FAILED TESTS (104)
 
 ✗ TC_FORM_001 - Predict form submits disease "Fever" cleanly [#1]
 Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
 
-✗ TC_FORM_002 - Predict quick-example chip populates "Alzheimer's Disease" [#2]
-Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 20000ms
-
 ✗ TC_FORM_006 - Predict form submits disease "Amyotrophic Lateral Sclerosis" cleanly [#6]
 Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
-
-✗ TC_FORM_007 - Predict quick-example chip populates "Fever" [#7]
-Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 20000ms
-
-✗ TC_FORM_008 - Drug Library search form queries "Thalidomide" [#8]
-Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")` resolved to 2 elements, expected 1.
-Use `$$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
-Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config.
 
 ✗ TC_FORM_009 - Disease Library search form queries "Rheumatoid Arthritis" [#9]
 Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Rheumatoid Arthritis.*\")")` resolved to 2 elements, expected 1.
@@ -159,9 +133,6 @@ Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).
 
 ✗ TC_FORM_011 - Predict form submits disease "Fever" cleanly [#11]
 Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
-
-✗ TC_FORM_012 - Predict quick-example chip populates "Alzheimer's Disease" [#12]
-Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 20000ms
 
 ✗ TC_FORM_013 - Drug Library search form queries "Riluzole" [#13]
 Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Riluzole.*\")")` resolved to 2 elements, expected 1.
@@ -176,9 +147,6 @@ Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).
 ✗ TC_FORM_016 - Predict form submits disease "Amyotrophic Lateral Sclerosis" cleanly [#16]
 Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
 
-✗ TC_FORM_017 - Predict quick-example chip populates "Fever" [#17]
-Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 20000ms
-
 ✗ TC_FORM_018 - Drug Library search form queries "Thalidomide" [#18]
 Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")` resolved to 2 elements, expected 1.
 Use `$$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
@@ -191,9 +159,6 @@ Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).
 
 ✗ TC_FORM_021 - Predict form submits disease "Fever" cleanly [#21]
 Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
-
-✗ TC_FORM_022 - Predict quick-example chip populates "Alzheimer's Disease" [#22]
-Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 20000ms
 
 ✗ TC_FORM_023 - Drug Library search form queries "Riluzole" [#23]
 Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Riluzole.*\")")` resolved to 2 elements, expected 1.
@@ -208,9 +173,6 @@ Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).
 ✗ TC_FORM_026 - Predict form submits disease "Amyotrophic Lateral Sclerosis" cleanly [#26]
 Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
 
-✗ TC_FORM_027 - Predict quick-example chip populates "Fever" [#27]
-Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 20000ms
-
 ✗ TC_FORM_028 - Drug Library search form queries "Thalidomide" [#28]
 Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")` resolved to 2 elements, expected 1.
 Use `$$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
@@ -224,14 +186,6 @@ Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).
 ✗ TC_FORM_031 - Predict form submits disease "Fever" cleanly [#31]
 Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
 
-✗ TC_FORM_032 - Predict quick-example chip populates "Alzheimer's Disease" [#32]
-Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 20000ms
-
-✗ TC_FORM_033 - Drug Library search form queries "Riluzole" [#33]
-Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Riluzole.*\")")` resolved to 2 elements, expected 1.
-Use `$$("android=new UiSelector().textMatches(\"(?is).*Riluzole.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Riluzole.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
-Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).*Riluzole.*\")", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config.
-
 ✗ TC_FORM_034 - Disease Library search form queries "Huntington's Disease" [#34]
 Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Huntington.*\")")` resolved to 2 elements, expected 1.
 Use `$$("android=new UiSelector().textMatches(\"(?is).*Huntington.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Huntington.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
@@ -239,9 +193,6 @@ Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).
 
 ✗ TC_FORM_036 - Predict form submits disease "Amyotrophic Lateral Sclerosis" cleanly [#36]
 Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
-
-✗ TC_FORM_037 - Predict quick-example chip populates "Fever" [#37]
-Reason: element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 20000ms
 
 ✗ TC_FORM_038 - Drug Library search form queries "Thalidomide" [#38]
 Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Thalidomide.*\")")` resolved to 2 elements, expected 1.
@@ -377,11 +328,6 @@ Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).
 Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Memantine.*\")")` resolved to 2 elements, expected 1.
 Use `$$("android=new UiSelector().textMatches(\"(?is).*Memantine.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Memantine.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
 Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).*Memantine.*\")", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config.
-
-✗ TC_SRCH_017 - Drug Library search resolves "Ibuprofen" [#17]
-Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Ibuprofen.*\")")` resolved to 2 elements, expected 1.
-Use `$$("android=new UiSelector().textMatches(\"(?is).*Ibuprofen.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Ibuprofen.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
-Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).*Ibuprofen.*\")", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config.
 
 ✗ TC_SRCH_018 - Disease Library search resolves "Diabetes Mellitus" [#18]
 Reason: strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Diabetes Mellitus.*\")")` resolved to 2 elements, expected 1.
