@@ -1,0 +1,183 @@
+--------- beginning of system
+12-10 10:27:42.397   563  1730 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10108; state: ENABLED
+12-10 10:27:42.398   563   611 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10108; state: ENABLED
+--------- beginning of main
+12-10 10:27:42.402   371   371 D Zygote  : Forked child process 2560
+12-10 10:27:42.403   371   371 I Zygote  : Process 1942 exited due to signal 9 (Killed)
+12-10 10:27:42.403   563   611 I ActivityManager: Start proc 2560:io.appium.uiautomator2.server/u0a108 for added application io.appium.uiautomator2.server
+12-10 10:27:42.405  2560  2560 I tomator2.serve: Late-enabling -Xcheck:jni
+12-10 10:27:42.414  2560  2560 W tomator2.serve: Unexpected CPU variant for X86 using defaults: x86_64
+12-10 10:27:42.416   463   486 I adbd    : jdwp connection from 2560
+12-10 10:27:42.426  2560  2560 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10108; state: ENABLED
+12-10 10:27:42.547  2560  2560 V GraphicsEnvironment: ANGLE Developer option for 'io.appium.uiautomator2.server' set to: 'default'
+12-10 10:27:42.547  2560  2560 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-10 10:27:42.631  2560  2560 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-10 10:27:42.632  2560  2560 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-10 10:27:42.632  2560  2560 I AndroidJUnitRunner: newApplication android.app.Application
+12-10 10:27:42.633  2560  2560 I AndroidJUnitRunner: onCreate Bundle[mParcelledData.dataSize=64]
+12-10 10:27:42.634  2560  2560 D AndroidJUnitRunner: Use the raw file system for managing file I/O.
+12-10 10:27:42.638  2560  2560 V TestEventClient: No service name argument was given (testDiscoveryService, testRunEventService or orchestratorService)
+12-10 10:27:42.639  2560  2577 D AndroidJUnitRunner: onStart is called.
+12-10 10:27:42.643   563   667 I RoleService: Granting default roles...
+12-10 10:27:42.644  2560  2577 D TestRequestBuilder: Using class path scanning to discover tests
+12-10 10:27:42.644  2560  2577 I TestRequestBuilder: Scanning classpath to find tests in paths [/data/app/~~Wuxqbdz2jbi7nCecP80PYQ==/io.appium.uiautomator2.server.test-hAIL-M6pU5l_59EWBYRwRQ==/base.apk]
+12-10 10:27:42.645  2560  2577 W tomator2.serve: Opening an oat file without a class loader. Are you using the deprecated DexFile APIs?
+12-10 10:27:42.718  2560  2577 I TestRunner: run started: 1 tests
+12-10 10:27:42.718  2560  2577 I TestRunner: started: startServer(io.appium.uiautomator2.server.test.AppiumUiAutomator2Server)
+12-10 10:27:42.721  2560  2577 I appium  : >>>Entry point start<<<
+12-10 10:27:42.722  2560  2577 I appium  : Starting ServerInstrumentation
+12-10 10:27:42.730  2560  2577 I appium  : buildConfig: {"VERSION_NAME":"11.6.3","APPLICATION_ID":"io.appium.uiautomator2.server","BUILD_TYPE":"debug","VERSION_CODE":324,"BUILD_TIME":"1795972130088","DEBUG":true,"FLAVOR":"server"}
+12-10 10:27:42.733  2560  2577 I UiDevice: Creating a new instance, old instance exists: false
+12-10 10:27:42.740  2560  2579 V UiAutomation: Init UiAutomation@76d344e[id=1, flags=0]
+12-10 10:27:42.740  2560  2577 D UiDevice: Setting accessibility service flags: 65618
+12-10 10:27:42.747  2560  2577 D UiDevice: Turning on screen.
+12-10 10:27:42.749   563   563 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-10 10:27:42.758  2560  2577 I appium  : AndroidServer created on port 6790
+12-10 10:27:42.758  2560  2577 I appium  : Starting MJPEG Server
+12-10 10:27:42.758  2560  2577 I appium  : MJPEG Server started
+12-10 10:27:42.758  2560  2577 I appium  : ServerInstrumentation started
+12-10 10:27:42.782  2560  2581 I appium  : ServerSocket created on port 7810
+12-10 10:27:42.792  2560  2582 I PlatformDependent: Your platform does not provide complete low-level API for accessing direct buffers reliably. Unless explicitly requested, heap buffer will always be preferred to avoid potential system instability.
+12-10 10:27:42.794  2560  2582 W tomator2.serve: Accessing hidden field Lsun/nio/ch/SelectorImpl;->selectedKeys:Ljava/util/Set; (unsupported, reflection, allowed)
+12-10 10:27:42.794  2560  2582 W tomator2.serve: Accessing hidden field Lsun/nio/ch/SelectorImpl;->publicSelectedKeys:Ljava/util/Set; (unsupported, reflection, allowed)
+12-10 10:27:42.802  2560  2582 W MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 47:9f:32:fc:9b:af:fa:97
+12-10 10:27:42.796  2560  2560 W Thread-5: type=1400 audit(0.0:28): avc: denied { read } for name="somaxconn" dev="proc" ino=51089 scontext=u:r:untrusted_app:s0:c108,c256,c512,c768 tcontext=u:object_r:proc_net:s0 tclass=file permissive=0 app=io.appium.uiautomator2.server
+--------- beginning of kernel
+12-10 10:27:42.998     0     0 I logd    : start watching /data/system/packages.list ...
+12-10 10:27:43.008     0     0 I logd    : ReadPackageList, total packages: 116
+12-10 10:27:42.818  2560  2582 W ServerBootstrap: Unknown channel option 'SO_KEEPALIVE' for channel '[id: 0xab78bcb4]' of type 'class io.netty.channel.socket.nio.NioServerSocketChannel'
+12-10 10:27:42.818  2560  2582 W ServerBootstrap: Unknown channel option 'TCP_NODELAY' for channel '[id: 0xab78bcb4]' of type 'class io.netty.channel.socket.nio.NioServerSocketChannel'
+12-10 10:27:43.235  2560  2586 I appium  : channel read: GET /status
+12-10 10:27:43.236  2560  2586 I appium  : Status command
+12-10 10:27:43.237  2560  2586 I appium  : AppiumResponse: {"sessionId":"None","value":{"build":{"version":"11.6.3","versionCode":324},"message":"UiAutomator2 Server is ready to accept commands","ready":true}}
+12-10 10:27:43.246  2560  2586 I appium  : channel read: POST /session
+12-10 10:27:43.246  2560  2586 I appium  : NewSession command
+12-10 10:27:43.250  2560  2586 W tomator2.serve: Accessing hidden field Landroid/app/UiAutomation;->mOnAccessibilityEventListener:Landroid/app/UiAutomation$OnAccessibilityEventListener; (max-target-o, reflection, allowed)
+12-10 10:27:43.252  2560  2586 I appium  : Created the new session with id 1a138ed1-3c06-4b2b-82c4-67e5658bcf97 and capabilities {appPackage=com.orphaai.app, disableWindowAnimation=true, noReset=true, uiautomator2ServerLaunchTimeout=60000.0, uiautomator2ServerInstallTimeout=60000.0, deviceName=emulator-5554, fullReset=false, platform=LINUX, deviceUDID=emulator-5554, desired={platformName=Android, automationName=UiAutomator2, deviceName=emulator-5554, udid=emulator-5554, appPackage=com.orphaai.app, appActivity=.MainActivity, noReset=true, fullReset=false, autoGrantPermissions=true, newCommandTimeout=300.0, systemPort=8200.0, uiautomator2ServerLaunchTimeout=60000.0, uiautomator2ServerInstallTimeout=60000.0, adbExecTimeout=45000.0, disableWindowAnimation=true, ignoreHiddenApiPolicyError=true, unicodeKeyboard=true, resetKeyboard=true}, newCommandTimeout=300.0, automationName=UiAutomator2, webStorageEnabled=false, takesScreenshot=true, javascriptEnabled=true, unicodeKeyboard=true, platformName=Android, udid=emulator-5554, resetKeyboard=true, systemPort=8200.0, networkConnectionEnabled=true, warnings={}, databaseEnabled=false, appActivity=.MainActivity, adbExecTimeout=45000.0, locationContextEnabled=false, autoGrantPermissions=true, ignoreHiddenApiPolicyError=true}
+12-10 10:27:43.255  2560  2586 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":{"capabilities":{"firstMatch":[{"platformName":"Android","automationName":"UiAutomator2","deviceName":"emulator-5554","udid":"emulator-5554","appPackage":"com.orphaai.app","appActivity":".MainActivity","noReset":true,"fullReset":false,"auto…
+12-10 10:27:43.274  2560  2586 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/appium/device/pixel_ratio
+12-10 10:27:43.275  2560  2586 I appium  : GetDevicePixelRatio command
+12-10 10:27:43.276  2560  2586 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":1.0}
+12-10 10:27:43.279  2560  2589 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/appium/device/system_bars
+12-10 10:27:43.280  2560  2589 I appium  : GetSystemBars command
+12-10 10:27:43.280  2560  2593 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/appium/device/info
+12-10 10:27:43.283  2560  2593 I appium  : GetDeviceInfo command
+12-10 10:27:43.283  2560  2589 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":{"statusBar":24}}
+12-10 10:27:43.285  2560  2592 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/window/current/size
+12-10 10:27:43.285  2560  2592 I appium  : GetDeviceSize command
+12-10 10:27:43.286  2560  2592 I appium  : Get window size of the device
+12-10 10:27:43.287  2560  2592 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":{"height":640,"width":320}}
+12-10 10:27:43.297  2560  2593 W tomator2.serve: Accessing hidden field Landroid/net/NetworkCapabilities;->mSignalStrength:I (max-target-p, reflection, allowed)
+12-10 10:27:43.297  2560  2593 W tomator2.serve: Accessing hidden field Landroid/net/NetworkCapabilities;->mSSID:Ljava/lang/String; (max-target-o, reflection, allowed)
+12-10 10:27:43.303  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":{"androidId":"c35a5f6295f881d9","apiVersion":"31","bluetooth":{"state":"ON"},"brand":"Android","carrierName":"T-Mobile","displayDensity":160,"locale":"en_US","manufacturer":"unknown","model":"Android SDK built for x86_64","networks":[{"capa…
+12-10 10:27:43.381  2560  2593 I appium  : channel read: POST /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/elements
+12-10 10:27:43.382  2560  2593 I appium  : FindElements command
+12-10 10:27:43.382  2560  2593 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?header-brand-home$")'
+12-10 10:27:43.384  2560  2593 I appium  : Waiting up to 10000ms for the device to idle
+12-10 10:27:43.394  2560  2593 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?header-brand-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@a511; boundsInParent: Rect(0, 0 - 165, 32); boundsInScreen: Rect(16, 36 - 181, 68); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: OrphaAI, BIOMED; tooltipText: null; viewIdResName: header-brand-home; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 10:27:43.435  2560  2593 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?header-brand-home$]
+12-10 10:27:43.435  2560  2593 I appium  : Matched 1 element including possible duplicates
+12-10 10:27:43.436  2560  2593 I appium  : 1 element(s) left after deduplication
+12-10 10:27:43.436  2560  2593 I appium  : Caching 1 found element
+12-10 10:27:43.437  2560  2593 W tomator2.serve: Accessing hidden field Landroid/view/accessibility/AccessibilityNodeInfo;->mSourceNodeId:J (unsupported, reflection, allowed)
+12-10 10:27:43.438  2560  2593 I appium  : Cached 1 element
+12-10 10:27:43.439  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":[{"ELEMENT":"00000000-0000-0004-ffff-ffff0000000d","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0004-ffff-ffff0000000d"}]}
+12-10 10:27:43.458  2560  2593 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/element/00000000-0000-0004-ffff-ffff0000000d/attribute/displayed
+12-10 10:27:43.459  2560  2593 I appium  : GetElementAttribute command
+12-10 10:27:43.461  2560  2593 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?header-brand-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@a511; boundsInParent: Rect(0, 0 - 165, 32); boundsInScreen: Rect(16, 36 - 181, 68); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: OrphaAI, BIOMED; tooltipText: null; viewIdResName: header-brand-home; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 10:27:43.463  2560  2593 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?header-brand-home$].
+12-10 10:27:43.466  2560  2593 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?header-brand-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@a511; boundsInParent: Rect(0, 0 - 165, 32); boundsInScreen: Rect(16, 36 - 181, 68); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: OrphaAI, BIOMED; tooltipText: null; viewIdResName: header-brand-home; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 10:27:43.467  2560  2593 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?header-brand-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@a511; boundsInParent: Rect(0, 0 - 165, 32); boundsInScreen: Rect(16, 36 - 181, 68); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: OrphaAI, BIOMED; tooltipText: null; viewIdResName: header-brand-home; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 10:27:43.468  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":"true"}
+12-10 10:27:43.480  2560  2593 I appium  : channel read: POST /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/elements
+12-10 10:27:43.480  2560  2593 I appium  : FindElements command
+12-10 10:27:43.481  2560  2593 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Drug Repurposing")'
+12-10 10:27:43.481  2560  2593 I appium  : Waiting up to 10000ms for the device to idle
+12-10 10:27:43.496  2560  2593 I QueryController: Matched selector: UiSelector[CONTAINS_TEXT=Drug Repurposing, INSTANCE=0] <<==>> [android.view.accessibility.AccessibilityNodeInfo@115af; boundsInParent: Rect(0, 0 - 280, 105); boundsInScreen: Rect(20, 199 - 300, 304); packageName: com.orphaai.app; className: android.widget.TextView; text: AI-Powered Drug Repurposing & Disease Analysis; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 10:27:43.526  2560  2593 I appium  : Matched 1 element using selector UiSelector[CONTAINS_TEXT=Drug Repurposing]
+12-10 10:27:43.526  2560  2593 I appium  : Matched 1 element including possible duplicates
+12-10 10:27:43.526  2560  2593 I appium  : 1 element(s) left after deduplication
+12-10 10:27:43.526  2560  2593 I appium  : Caching 1 found element
+12-10 10:27:43.527  2560  2593 I appium  : Cached 1 element
+12-10 10:27:43.528  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":[{"ELEMENT":"00000000-0000-0004-ffff-ffff0000002b","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0004-ffff-ffff0000002b"}]}
+12-10 10:27:43.539  2560  2593 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/element/00000000-0000-0004-ffff-ffff0000002b/attribute/displayed
+12-10 10:27:43.540  2560  2593 I appium  : GetElementAttribute command
+12-10 10:27:43.542  2560  2593 I QueryController: Matched selector: UiSelector[CONTAINS_TEXT=Drug Repurposing, INSTANCE=0] <<==>> [android.view.accessibility.AccessibilityNodeInfo@115af; boundsInParent: Rect(0, 0 - 280, 105); boundsInScreen: Rect(20, 199 - 300, 304); packageName: com.orphaai.app; className: android.widget.TextView; text: AI-Powered Drug Repurposing & Disease Analysis; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 10:27:43.542  2560  2593 D UiObject: Waiting 0ms for UiSelector[CONTAINS_TEXT=Drug Repurposing, INSTANCE=0].
+12-10 10:27:43.545  2560  2593 I QueryController: Matched selector: UiSelector[CONTAINS_TEXT=Drug Repurposing, INSTANCE=0] <<==>> [android.view.accessibility.AccessibilityNodeInfo@115af; boundsInParent: Rect(0, 0 - 280, 105); boundsInScreen: Rect(20, 199 - 300, 304); packageName: com.orphaai.app; className: android.widget.TextView; text: AI-Powered Drug Repurposing & Disease Analysis; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 10:27:43.547  2560  2593 I QueryController: Matched selector: UiSelector[CONTAINS_TEXT=Drug Repurposing, INSTANCE=0] <<==>> [android.view.accessibility.AccessibilityNodeInfo@115af; boundsInParent: Rect(0, 0 - 280, 105); boundsInScreen: Rect(20, 199 - 300, 304); packageName: com.orphaai.app; className: android.widget.TextView; text: AI-Powered Drug Repurposing & Disease Analysis; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 10:27:43.547  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":"true"}
+12-10 10:27:43.557  2560  2593 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/screenshot
+12-10 10:27:43.558  2560  2593 I appium  : CaptureScreenshot command
+12-10 10:27:43.560  2560  2593 W tomator2.serve: Accessing hidden method Landroid/view/MotionEvent;->setDisplayId(I)V (blocked,test-api, reflection, allowed)
+12-10 10:27:43.562   434   631 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=2000 => granted (145 us)
+12-10 10:27:43.562   384   443 D goldfish-address-space: claimShared: Ask to claim region [0x3feb24000 0x3febec000]
+12-10 10:27:43.563   434   631 W ServiceManager: Permission failure: android.permission.CAPTURE_BLACKOUT_CONTENT from uid=2000 pid=2542
+12-10 10:27:43.563   434   631 D PermissionCache: checking android.permission.CAPTURE_BLACKOUT_CONTENT for uid=2000 => denied (227 us)
+12-10 10:27:43.566   195   195 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-10 10:27:43.566  2542  2555 I Gralloc4: mapper 4.x is not supported
+12-10 10:27:43.575  2542  2555 D HostConnection: createUnique: call
+12-10 10:27:43.575  2542  2555 D HostConnection: HostConnection::get() New Host Connection established 0x7f7174feb910, tid 2555
+12-10 10:27:43.576  2542  2555 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-10 10:27:43.576  2542  2555 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-10 10:27:43.582  2542  2555 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 10:27:43.587  2542  2603 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-10 10:27:43.588  2542  2603 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-10 10:27:43.589  2542  2603 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-10 10:27:43.598  2542  2603 D HostConnection: createUnique: call
+12-10 10:27:43.599  2542  2603 D HostConnection: HostConnection::get() New Host Connection established 0x7f7174fed1d0, tid 2603
+12-10 10:27:43.601  2542  2603 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 10:27:43.602   195   195 I hwservicemanager: getTransport: Cannot find entry android.hardware.configstore@1.0::ISurfaceFlingerConfigs/default in either framework or device VINTF manifest.
+12-10 10:27:43.602  2542  2603 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 10:27:43.603  2542  2603 D EGL_emulation: eglCreateContext: 0x7f7174feb490: maj 3 min 0 rcv 3
+12-10 10:27:43.605  2542  2603 D EGL_emulation: eglMakeCurrent: 0x7f7174feb490: ver 3 0 (tinfo 0x7f739ae24080) (first time)
+12-10 10:27:43.669  2560  2593 I appium  : Got screenshot with resolution: 320x640
+12-10 10:27:43.672  2160  2218 D EGL_emulation: app_time_stats: avg=393.76ms min=8.80ms max=1506.60ms count=4
+12-10 10:27:43.686  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnXd8FMX7x5/Z63dpl04ICTUQeq+CUqQJKiggohQBpf2kqdgQe/uKICpF6UUUUEBAAekl9N5rgBTSe67fzO+P2d3bFJLchZC7MO+Xr+93d25mdi7cZ+eZZ56ZQYQQYDAYnglX2Q1gMBiuwwT…
+12-10 10:27:43.689  1280  1280 I LatinIME: Timeout waiting for dictionary load
+12-10 10:27:43.804  2560  2593 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/screenshot
+12-10 10:27:43.804  2560  2593 I appium  : CaptureScreenshot command
+12-10 10:27:43.805   384   443 D goldfish-address-space: claimShared: Ask to claim region [0x3febec000 0x3fecb4000]
+12-10 10:27:43.814  2560  2593 I appium  : Got screenshot with resolution: 320x640
+12-10 10:27:43.827  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnXd8FMX7x5/Zq7lLu1waISTUQOi9CkqRJqiggIhSBJT2k6ZiQ+ztK4KoFKUXUUABAQWkl9B7rwFSSO+5fjO/P2Z3b1NIchdC7sK8X76+3925mdm5cJ+dZ555ZgYRQoDBYHgmXGU3gMFguA4…
+12-10 10:27:43.944   384   443 D goldfish-address-space: claimShared: Ask to claim region [0x3fecb4000 0x3fed7c000]
+12-10 10:27:43.947   195   195 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-10 10:27:43.947  2606  2607 I Gralloc4: mapper 4.x is not supported
+12-10 10:27:43.951  2606  2607 D HostConnection: createUnique: call
+12-10 10:27:43.951  2606  2607 D HostConnection: HostConnection::get() New Host Connection established 0x788c2de0ff10, tid 2607
+12-10 10:27:43.952  2606  2607 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-10 10:27:43.952  2606  2607 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-10 10:27:43.957  2606  2607 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 10:27:44.190     0     0 I logd    : logdr: UID=2000 GID=2000 PID=2608 n tail=180 logMask=99 pid=0 start=0ns deadline=0ns
+12-10 10:27:44.010  2560  2593 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/screenshot
+12-10 10:27:44.011  2560  2593 I appium  : CaptureScreenshot command
+12-10 10:27:44.013   384   443 D goldfish-address-space: claimShared: Ask to claim region [0x3fed7c000 0x3fee44000]
+12-10 10:27:44.030  2560  2593 I appium  : Got screenshot with resolution: 320x640
+12-10 10:27:44.042  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnXd8FEUbx5/Zq7lLu1waISTUQOi9CkqRJiiggIhSBJT2SlOxIfaOICpF6UUUUEBAAekl9N5rgBTSey5XZ94/ZndvU0hyF5Lchfl+/Lzv7tzM7Fy4384zzzwzgwghwGAw3BOushvAYDCchwm…
+12-10 10:27:44.090   384   443 D goldfish-address-space: claimShared: Ask to claim region [0x3fecb4000 0x3fed7c000]
+12-10 10:27:44.093   195   195 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-10 10:27:44.093  2613  2614 I Gralloc4: mapper 4.x is not supported
+12-10 10:27:44.097  2613  2614 D HostConnection: createUnique: call
+12-10 10:27:44.098  2613  2614 D HostConnection: HostConnection::get() New Host Connection established 0x709fe4fea610, tid 2614
+12-10 10:27:44.098  2613  2614 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-10 10:27:44.098  2613  2614 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-10 10:27:44.103  2613  2614 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 10:27:44.332     0     0 I logd    : logdr: UID=2000 GID=2000 PID=2615 n tail=180 logMask=99 pid=0 start=0ns deadline=0ns
+12-10 10:27:44.150  2560  2593 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/screenshot
+12-10 10:27:44.150  2560  2593 I appium  : CaptureScreenshot command
+12-10 10:27:44.152   384   443 D goldfish-address-space: claimShared: Ask to claim region [0x3fee44000 0x3fef0c000]
+12-10 10:27:44.158  2560  2593 I appium  : Got screenshot with resolution: 320x640
+12-10 10:27:44.169  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnXd8FEUbx5/Zq7lLu1waISTUQOi9CkqRJiiggIhSBJT2SlOxIfaOICpF6UUUUEBAAekl9N5rgBTSey5XZ94/ZndvU0hyF5Lchfl+/Lzv7tzM7Fy4384zzzwzgwghwGAw3BOushvAYDCchwm…
+12-10 10:27:44.195  2560  2593 I appium  : channel read: GET /session/1a138ed1-3c06-4b2b-82c4-67e5658bcf97/screenshot
+12-10 10:27:44.196  2560  2593 I appium  : CaptureScreenshot command
+12-10 10:27:44.197   384   443 D goldfish-address-space: claimShared: Ask to claim region [0x3fecb4000 0x3fed7c000]
+12-10 10:27:44.204  2560  2593 I appium  : Got screenshot with resolution: 320x640
+12-10 10:27:44.216  2560  2593 I appium  : AppiumResponse: {"sessionId":"1a138ed1-3c06-4b2b-82c4-67e5658bcf97","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnXd8FEUbx5/Zq7lLu1waISTUQOi9CkqRJiiggIhSBJT2SlOxIfaOICpF6UUUUEBAAekl9N5rgBTSey5XZ94/ZndvU0hyF5Lchfl+/Lzv7tzM7Fy4384zzzwzgwghwGAw3BOushvAYDCchwm…
+12-10 10:27:44.266   384   443 D goldfish-address-space: claimShared: Ask to claim region [0x3fef0c000 0x3fefd4000]
+12-10 10:27:44.270   195   195 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-10 10:27:44.270  2620  2621 I Gralloc4: mapper 4.x is not supported
+12-10 10:27:44.274  2620  2621 D HostConnection: createUnique: call
+12-10 10:27:44.275  2620  2621 D HostConnection: HostConnection::get() New Host Connection established 0x7f7120c0e590, tid 2621
+12-10 10:27:44.275  2620  2621 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-10 10:27:44.275  2620  2621 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-10 10:27:44.281  2620  2621 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 

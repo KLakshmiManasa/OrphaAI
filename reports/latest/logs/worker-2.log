@@ -1,0 +1,129 @@
+[2026-12-10T10:27:40.953Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
+[2026-12-10T10:27:44.148Z] [INFO] [START] TC_AUTHZ_012 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#12] {"priority":"Low"}
+[2026-12-10T10:27:44.156Z] [WARN] Retrying TC_AUTHZ_012 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:44.361Z] [ERROR] [FAIL] TC_AUTHZ_012 (12ms) - Demo API login returned status 401
+[2026-12-10T10:27:44.361Z] [INFO] [START] TC_AUTHZ_013 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#13] {"priority":"High"}
+[2026-12-10T10:27:44.364Z] [WARN] Retrying TC_AUTHZ_013 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:44.504Z] [ERROR] [FAIL] TC_AUTHZ_013 (6ms) - Demo API login returned status 401
+[2026-12-10T10:27:44.504Z] [INFO] [START] TC_AUTHZ_014 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#14] {"priority":"Medium"}
+[2026-12-10T10:27:44.539Z] [INFO] [PASS] TC_AUTHZ_014 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#14]
+[2026-12-10T10:27:44.539Z] [INFO] [START] TC_AUTHZ_015 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#15] {"priority":"Low"}
+[2026-12-10T10:27:44.547Z] [WARN] Retrying TC_AUTHZ_015 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:44.682Z] [ERROR] [FAIL] TC_AUTHZ_015 (12ms) - Demo API login returned status 401
+[2026-12-10T10:27:44.682Z] [INFO] [START] TC_AUTHZ_016 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#16] {"priority":"High"}
+[2026-12-10T10:27:45.769Z] [INFO] [PASS] TC_AUTHZ_016 (1087ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#16]
+[2026-12-10T10:27:45.769Z] [INFO] [START] TC_AUTHZ_017 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#17] {"priority":"Medium"}
+[2026-12-10T10:27:45.772Z] [WARN] Retrying TC_AUTHZ_017 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:45.894Z] [ERROR] [FAIL] TC_AUTHZ_017 (6ms) - Demo API login returned status 401
+[2026-12-10T10:27:45.894Z] [INFO] [START] TC_AUTHZ_018 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#18] {"priority":"Low"}
+[2026-12-10T10:27:45.897Z] [WARN] Retrying TC_AUTHZ_018 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:46.023Z] [ERROR] [FAIL] TC_AUTHZ_018 (6ms) - Demo API login returned status 401
+[2026-12-10T10:27:46.023Z] [INFO] [START] TC_AUTHZ_019 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#19] {"priority":"High"}
+[2026-12-10T10:27:46.026Z] [INFO] [PASS] TC_AUTHZ_019 (3ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#19]
+[2026-12-10T10:27:46.026Z] [INFO] [START] TC_AUTHZ_020 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#20] {"priority":"Medium"}
+[2026-12-10T10:27:46.029Z] [WARN] Retrying TC_AUTHZ_020 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:46.155Z] [ERROR] [FAIL] TC_AUTHZ_020 (5ms) - Demo API login returned status 401
+[2026-12-10T10:27:46.156Z] [INFO] [START] TC_AUTHZ_021 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#21] {"priority":"Low"}
+[2026-12-10T10:27:46.457Z] [INFO] [PASS] TC_AUTHZ_021 (301ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#21]
+[2026-12-10T10:27:46.457Z] [INFO] [START] TC_AUTHZ_022 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#22] {"priority":"High"}
+[2026-12-10T10:27:46.460Z] [WARN] Retrying TC_AUTHZ_022 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:46.590Z] [ERROR] [FAIL] TC_AUTHZ_022 (6ms) - Demo API login returned status 401
+[2026-12-10T10:27:46.590Z] [INFO] [START] TC_AUTHZ_023 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#23] {"priority":"Medium"}
+[2026-12-10T10:27:46.593Z] [WARN] Retrying TC_AUTHZ_023 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:46.715Z] [ERROR] [FAIL] TC_AUTHZ_023 (6ms) - Demo API login returned status 401
+[2026-12-10T10:27:46.715Z] [INFO] [START] TC_AUTHZ_024 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#24] {"priority":"Low"}
+[2026-12-10T10:27:46.717Z] [INFO] [PASS] TC_AUTHZ_024 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#24]
+[2026-12-10T10:27:46.717Z] [INFO] [START] TC_AUTHZ_025 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#25] {"priority":"High"}
+[2026-12-10T10:27:46.720Z] [WARN] Retrying TC_AUTHZ_025 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:46.843Z] [ERROR] [FAIL] TC_AUTHZ_025 (5ms) - Demo API login returned status 401
+[2026-12-10T10:27:46.843Z] [INFO] [START] TC_AUTHZ_026 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#26] {"priority":"Medium"}
+[2026-12-10T10:27:47.138Z] [INFO] [PASS] TC_AUTHZ_026 (295ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#26]
+[2026-12-10T10:27:47.138Z] [INFO] [START] TC_AUTHZ_027 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#27] {"priority":"Low"}
+[2026-12-10T10:27:47.141Z] [WARN] Retrying TC_AUTHZ_027 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:47.266Z] [ERROR] [FAIL] TC_AUTHZ_027 (5ms) - Demo API login returned status 401
+[2026-12-10T10:27:47.266Z] [INFO] [START] TC_AUTHZ_028 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#28] {"priority":"High"}
+[2026-12-10T10:27:47.270Z] [WARN] Retrying TC_AUTHZ_028 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:47.395Z] [ERROR] [FAIL] TC_AUTHZ_028 (6ms) - Demo API login returned status 401
+[2026-12-10T10:27:47.395Z] [INFO] [START] TC_AUTHZ_029 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#29] {"priority":"Medium"}
+[2026-12-10T10:27:47.397Z] [INFO] [PASS] TC_AUTHZ_029 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#29]
+[2026-12-10T10:27:47.397Z] [INFO] [START] TC_AUTHZ_030 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#30] {"priority":"Low"}
+[2026-12-10T10:27:47.400Z] [WARN] Retrying TC_AUTHZ_030 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:27:47.525Z] [ERROR] [FAIL] TC_AUTHZ_030 (6ms) - Demo API login returned status 401
+[2026-12-10T10:27:47.525Z] [INFO] [START] TC_REG_001 | Registration | Register new researcher account with valid institutional profile [#1] {"priority":"Critical"}
+[2026-12-10T10:28:13.317Z] [INFO] [PASS] TC_REG_001 (25766ms, retries=0) - Register new researcher account with valid institutional profile [#1]
+[2026-12-10T10:28:13.317Z] [INFO] [START] TC_REG_002 | Registration | Registration rejects weak password under 8 characters [#2] {"priority":"Critical"}
+[2026-12-10T10:28:36.200Z] [INFO] [PASS] TC_REG_002 (22883ms, retries=0) - Registration rejects weak password under 8 characters [#2]
+[2026-12-10T10:28:36.200Z] [INFO] [START] TC_REG_003 | Registration | Registration rejects single-word full name [#3] {"priority":"Critical"}
+[2026-12-10T10:29:03.618Z] [INFO] [PASS] TC_REG_003 (27418ms, retries=0) - Registration rejects single-word full name [#3]
+[2026-12-10T10:29:03.618Z] [INFO] [START] TC_REG_004 | Registration | Duplicate researcher email registration safely blocked [#4] {"priority":"Critical"}
+[2026-12-10T10:29:43.669Z] [WARN] Retrying TC_REG_004 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?auth-error-text$\")\") still not displayed after 12000ms"}
+[2026-12-10T10:30:07.754Z] [INFO] [PASS] TC_REG_004 (64136ms, retries=1) - Duplicate researcher email registration safely blocked [#4]
+[2026-12-10T10:30:07.754Z] [INFO] [START] TC_REG_005 | Registration | Register new researcher account with valid institutional profile [#5] {"priority":"Critical"}
+[2026-12-10T10:30:36.605Z] [INFO] [PASS] TC_REG_005 (28851ms, retries=0) - Register new researcher account with valid institutional profile [#5]
+[2026-12-10T10:30:36.605Z] [INFO] [START] TC_REG_006 | Registration | Registration rejects weak password under 8 characters [#6] {"priority":"Low"}
+[2026-12-10T10:30:59.555Z] [INFO] [PASS] TC_REG_006 (22950ms, retries=0) - Registration rejects weak password under 8 characters [#6]
+[2026-12-10T10:30:59.556Z] [INFO] [START] TC_REG_007 | Registration | Registration rejects single-word full name [#7] {"priority":"High"}
+[2026-12-10T10:31:26.573Z] [INFO] [PASS] TC_REG_007 (27017ms, retries=0) - Registration rejects single-word full name [#7]
+[2026-12-10T10:31:26.574Z] [INFO] [START] TC_REG_008 | Registration | Duplicate researcher email registration safely blocked [#8] {"priority":"Medium"}
+[2026-12-10T10:31:53.924Z] [INFO] [PASS] TC_REG_008 (27350ms, retries=0) - Duplicate researcher email registration safely blocked [#8]
+[2026-12-10T10:31:53.924Z] [INFO] [START] TC_REG_009 | Registration | Register new researcher account with valid institutional profile [#9] {"priority":"Low"}
+[2026-12-10T10:32:23.428Z] [INFO] [PASS] TC_REG_009 (29504ms, retries=0) - Register new researcher account with valid institutional profile [#9]
+[2026-12-10T10:32:23.428Z] [INFO] [START] TC_REG_010 | Registration | Registration rejects weak password under 8 characters [#10] {"priority":"High"}
+[2026-12-10T10:32:46.258Z] [INFO] [PASS] TC_REG_010 (22830ms, retries=0) - Registration rejects weak password under 8 characters [#10]
+[2026-12-10T10:32:46.258Z] [INFO] [START] TC_REG_011 | Registration | Registration rejects single-word full name [#11] {"priority":"Medium"}
+[2026-12-10T10:33:13.497Z] [INFO] [PASS] TC_REG_011 (27239ms, retries=0) - Registration rejects single-word full name [#11]
+[2026-12-10T10:33:13.497Z] [INFO] [START] TC_REG_012 | Registration | Duplicate researcher email registration safely blocked [#12] {"priority":"Low"}
+[2026-12-10T10:33:41.179Z] [INFO] [PASS] TC_REG_012 (27682ms, retries=0) - Duplicate researcher email registration safely blocked [#12]
+[2026-12-10T10:33:41.179Z] [INFO] [START] TC_REG_013 | Registration | Register new researcher account with valid institutional profile [#13] {"priority":"High"}
+[2026-12-10T10:34:10.060Z] [INFO] [PASS] TC_REG_013 (28881ms, retries=0) - Register new researcher account with valid institutional profile [#13]
+[2026-12-10T10:34:10.061Z] [INFO] [START] TC_REG_014 | Registration | Registration rejects weak password under 8 characters [#14] {"priority":"Medium"}
+[2026-12-10T10:34:32.792Z] [INFO] [PASS] TC_REG_014 (22731ms, retries=0) - Registration rejects weak password under 8 characters [#14]
+[2026-12-10T10:34:32.792Z] [INFO] [START] TC_REG_015 | Registration | Registration rejects single-word full name [#15] {"priority":"Low"}
+[2026-12-10T10:34:59.691Z] [INFO] [PASS] TC_REG_015 (26899ms, retries=0) - Registration rejects single-word full name [#15]
+[2026-12-10T10:34:59.691Z] [INFO] [START] TC_REG_016 | Registration | Duplicate researcher email registration safely blocked [#16] {"priority":"High"}
+[2026-12-10T10:35:26.478Z] [INFO] [PASS] TC_REG_016 (26787ms, retries=0) - Duplicate researcher email registration safely blocked [#16]
+[2026-12-10T10:35:26.478Z] [INFO] [START] TC_REG_017 | Registration | Register new researcher account with valid institutional profile [#17] {"priority":"Medium"}
+[2026-12-10T10:35:55.406Z] [INFO] [PASS] TC_REG_017 (28928ms, retries=0) - Register new researcher account with valid institutional profile [#17]
+[2026-12-10T10:35:55.406Z] [INFO] [START] TC_REG_018 | Registration | Registration rejects weak password under 8 characters [#18] {"priority":"Low"}
+[2026-12-10T10:36:18.690Z] [INFO] [PASS] TC_REG_018 (23284ms, retries=0) - Registration rejects weak password under 8 characters [#18]
+[2026-12-10T10:36:18.690Z] [INFO] [START] TC_REG_019 | Registration | Registration rejects single-word full name [#19] {"priority":"High"}
+[2026-12-10T10:36:45.581Z] [INFO] [PASS] TC_REG_019 (26891ms, retries=0) - Registration rejects single-word full name [#19]
+[2026-12-10T10:36:45.581Z] [INFO] [START] TC_REG_020 | Registration | Duplicate researcher email registration safely blocked [#20] {"priority":"Medium"}
+[2026-12-10T10:37:12.982Z] [INFO] [PASS] TC_REG_020 (27401ms, retries=0) - Duplicate researcher email registration safely blocked [#20]
+[2026-12-10T10:37:12.982Z] [INFO] [START] TC_PROF_001 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#1] {"priority":"Critical"}
+[2026-12-10T10:37:45.678Z] [WARN] Retrying TC_PROF_001 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:38:12.144Z] [ERROR] [FAIL] TC_PROF_001 (59015ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:38:12.144Z] [INFO] [START] TC_PROF_002 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#2] {"priority":"Critical"}
+[2026-12-10T10:38:12.384Z] [WARN] Retrying TC_PROF_002 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:38:12.749Z] [ERROR] [FAIL] TC_PROF_002 (481ms) - Demo API login returned status 401
+[2026-12-10T10:38:12.750Z] [INFO] [START] TC_PROF_003 | Profile Management | Header brand & profile state survives tab transitions [#3] {"priority":"Critical"}
+[2026-12-10T10:38:39.048Z] [WARN] Retrying TC_PROF_003 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:39:05.515Z] [ERROR] [FAIL] TC_PROF_003 (52633ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:39:05.515Z] [INFO] [START] TC_PROF_004 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#4] {"priority":"Critical"}
+[2026-12-10T10:39:31.850Z] [WARN] Retrying TC_PROF_004 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:39:58.288Z] [ERROR] [FAIL] TC_PROF_004 (52635ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:39:58.288Z] [INFO] [START] TC_PROF_005 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#5] {"priority":"Medium"}
+[2026-12-10T10:39:58.527Z] [WARN] Retrying TC_PROF_005 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:39:58.893Z] [ERROR] [FAIL] TC_PROF_005 (478ms) - Demo API login returned status 401
+[2026-12-10T10:39:58.893Z] [INFO] [START] TC_PROF_006 | Profile Management | Header brand & profile state survives tab transitions [#6] {"priority":"Low"}
+[2026-12-10T10:40:25.391Z] [WARN] Retrying TC_PROF_006 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:40:51.330Z] [ERROR] [FAIL] TC_PROF_006 (52306ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:40:51.330Z] [INFO] [START] TC_PROF_007 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#7] {"priority":"High"}
+[2026-12-10T10:41:17.658Z] [WARN] Retrying TC_PROF_007 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:41:44.100Z] [ERROR] [FAIL] TC_PROF_007 (52639ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:41:44.100Z] [INFO] [START] TC_PROF_008 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#8] {"priority":"Medium"}
+[2026-12-10T10:41:44.339Z] [WARN] Retrying TC_PROF_008 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:41:44.706Z] [ERROR] [FAIL] TC_PROF_008 (477ms) - Demo API login returned status 401
+[2026-12-10T10:41:44.706Z] [INFO] [START] TC_PROF_009 | Profile Management | Header brand & profile state survives tab transitions [#9] {"priority":"Low"}
+[2026-12-10T10:42:11.020Z] [WARN] Retrying TC_PROF_009 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:42:37.484Z] [ERROR] [FAIL] TC_PROF_009 (52632ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:42:37.484Z] [INFO] [START] TC_PROF_010 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#10] {"priority":"High"}
+[2026-12-10T10:43:03.841Z] [WARN] Retrying TC_PROF_010 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:43:30.304Z] [ERROR] [FAIL] TC_PROF_010 (52685ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:43:30.304Z] [INFO] [START] TC_PROF_011 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#11] {"priority":"Medium"}
+[2026-12-10T10:43:30.543Z] [WARN] Retrying TC_PROF_011 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:43:30.922Z] [ERROR] [FAIL] TC_PROF_011 (478ms) - Demo API login returned status 401
+[2026-12-10T10:43:30.922Z] [INFO] [START] TC_PROF_012 | Profile Management | Header brand & profile state survives tab transitions [#12] {"priority":"Low"}
+[2026-12-10T10:43:57.235Z] [WARN] Retrying TC_PROF_012 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:44:23.965Z] [ERROR] [FAIL] TC_PROF_012 (52879ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:44:24.424Z] [INFO] Closed Appium session cleanly

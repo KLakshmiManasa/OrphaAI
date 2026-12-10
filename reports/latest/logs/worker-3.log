@@ -1,0 +1,112 @@
+[2026-12-10T10:27:32.247Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
+[2026-12-10T10:27:36.435Z] [INFO] [START] TC_PROF_013 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#13] {"priority":"High"}
+[2026-12-10T10:28:06.552Z] [WARN] Retrying TC_PROF_013 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:28:34.069Z] [ERROR] [FAIL] TC_PROF_013 (57430ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:28:34.069Z] [INFO] [START] TC_PROF_014 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#14] {"priority":"Medium"}
+[2026-12-10T10:28:34.079Z] [WARN] Retrying TC_PROF_014 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:28:34.267Z] [ERROR] [FAIL] TC_PROF_014 (13ms) - Demo API login returned status 401
+[2026-12-10T10:28:34.267Z] [INFO] [START] TC_PROF_015 | Profile Management | Header brand & profile state survives tab transitions [#15] {"priority":"Low"}
+[2026-12-10T10:29:02.176Z] [WARN] Retrying TC_PROF_015 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:29:29.695Z] [ERROR] [FAIL] TC_PROF_015 (55229ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:29:29.695Z] [INFO] [START] TC_PROF_016 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#16] {"priority":"High"}
+[2026-12-10T10:29:56.272Z] [WARN] Retrying TC_PROF_016 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:30:23.387Z] [ERROR] [FAIL] TC_PROF_016 (53507ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:30:23.387Z] [INFO] [START] TC_PROF_017 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#17] {"priority":"Medium"}
+[2026-12-10T10:30:23.395Z] [WARN] Retrying TC_PROF_017 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:30:23.596Z] [ERROR] [FAIL] TC_PROF_017 (11ms) - Demo API login returned status 401
+[2026-12-10T10:30:23.596Z] [INFO] [START] TC_PROF_018 | Profile Management | Header brand & profile state survives tab transitions [#18] {"priority":"Low"}
+[2026-12-10T10:30:49.817Z] [WARN] Retrying TC_PROF_018 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:31:17.376Z] [ERROR] [FAIL] TC_PROF_018 (53593ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:31:17.376Z] [INFO] [START] TC_PROF_019 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#19] {"priority":"High"}
+[2026-12-10T10:31:45.189Z] [WARN] Retrying TC_PROF_019 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
+[2026-12-10T10:32:13.213Z] [ERROR] [FAIL] TC_PROF_019 (55649ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
+[2026-12-10T10:32:13.213Z] [INFO] [START] TC_PROF_020 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#20] {"priority":"Medium"}
+[2026-12-10T10:32:13.221Z] [WARN] Retrying TC_PROF_020 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"Demo API login returned status 401"}
+[2026-12-10T10:32:13.414Z] [ERROR] [FAIL] TC_PROF_020 (11ms) - Demo API login returned status 401
+[2026-12-10T10:32:13.414Z] [INFO] [START] TC_NAV_001 | Navigation | Bottom tab switch to home [#1] {"priority":"Critical"}
+[2026-12-10T10:32:14.503Z] [INFO] [PASS] TC_NAV_001 (1036ms, retries=0) - Bottom tab switch to home [#1]
+[2026-12-10T10:32:14.503Z] [INFO] [START] TC_NAV_002 | Navigation | Top header brand tap returns cleanly to Home [#2] {"priority":"Critical"}
+[2026-12-10T10:32:16.182Z] [INFO] [PASS] TC_NAV_002 (1679ms, retries=0) - Top header brand tap returns cleanly to Home [#2]
+[2026-12-10T10:32:16.182Z] [INFO] [START] TC_NAV_003 | Navigation | Verify mobile header omits desktop Copilot button [#3] {"priority":"Critical"}
+[2026-12-10T10:32:17.899Z] [INFO] [PASS] TC_NAV_003 (1717ms, retries=0) - Verify mobile header omits desktop Copilot button [#3]
+[2026-12-10T10:32:17.899Z] [INFO] [START] TC_NAV_004 | Navigation | Bottom tab switch to drugs [#4] {"priority":"Critical"}
+[2026-12-10T10:32:18.082Z] [INFO] [PASS] TC_NAV_004 (183ms, retries=0) - Bottom tab switch to drugs [#4]
+[2026-12-10T10:32:18.083Z] [INFO] [START] TC_NAV_005 | Navigation | Top header brand tap returns cleanly to Home [#5] {"priority":"Critical"}
+[2026-12-10T10:32:19.600Z] [INFO] [PASS] TC_NAV_005 (1517ms, retries=0) - Top header brand tap returns cleanly to Home [#5]
+[2026-12-10T10:32:19.600Z] [INFO] [START] TC_NAV_006 | Navigation | Verify mobile header omits desktop Copilot button [#6] {"priority":"Critical"}
+[2026-12-10T10:32:21.265Z] [INFO] [PASS] TC_NAV_006 (1665ms, retries=0) - Verify mobile header omits desktop Copilot button [#6]
+[2026-12-10T10:32:21.265Z] [INFO] [START] TC_NAV_007 | Navigation | Bottom tab switch to predict [#7] {"priority":"High"}
+[2026-12-10T10:32:21.418Z] [INFO] [PASS] TC_NAV_007 (153ms, retries=0) - Bottom tab switch to predict [#7]
+[2026-12-10T10:32:21.418Z] [INFO] [START] TC_NAV_008 | Navigation | Top header brand tap returns cleanly to Home [#8] {"priority":"Medium"}
+[2026-12-10T10:32:23.519Z] [INFO] [PASS] TC_NAV_008 (2101ms, retries=0) - Top header brand tap returns cleanly to Home [#8]
+[2026-12-10T10:32:23.519Z] [INFO] [START] TC_NAV_009 | Navigation | Verify mobile header omits desktop Copilot button [#9] {"priority":"Low"}
+[2026-12-10T10:32:25.170Z] [INFO] [PASS] TC_NAV_009 (1651ms, retries=0) - Verify mobile header omits desktop Copilot button [#9]
+[2026-12-10T10:32:25.170Z] [INFO] [START] TC_NAV_010 | Navigation | Bottom tab switch to diseases [#10] {"priority":"High"}
+[2026-12-10T10:32:25.332Z] [INFO] [PASS] TC_NAV_010 (162ms, retries=0) - Bottom tab switch to diseases [#10]
+[2026-12-10T10:32:25.332Z] [INFO] [START] TC_NAV_011 | Navigation | Top header brand tap returns cleanly to Home [#11] {"priority":"Medium"}
+[2026-12-10T10:32:27.433Z] [INFO] [PASS] TC_NAV_011 (2101ms, retries=0) - Top header brand tap returns cleanly to Home [#11]
+[2026-12-10T10:32:27.433Z] [INFO] [START] TC_NAV_012 | Navigation | Verify mobile header omits desktop Copilot button [#12] {"priority":"Low"}
+[2026-12-10T10:32:29.091Z] [INFO] [PASS] TC_NAV_012 (1658ms, retries=0) - Verify mobile header omits desktop Copilot button [#12]
+[2026-12-10T10:32:29.091Z] [INFO] [START] TC_NAV_013 | Navigation | Bottom tab switch to network [#13] {"priority":"High"}
+[2026-12-10T10:32:29.283Z] [INFO] [PASS] TC_NAV_013 (192ms, retries=0) - Bottom tab switch to network [#13]
+[2026-12-10T10:32:29.283Z] [INFO] [START] TC_NAV_014 | Navigation | Top header brand tap returns cleanly to Home [#14] {"priority":"Medium"}
+[2026-12-10T10:32:31.397Z] [INFO] [PASS] TC_NAV_014 (2113ms, retries=0) - Top header brand tap returns cleanly to Home [#14]
+[2026-12-10T10:32:31.397Z] [INFO] [START] TC_NAV_015 | Navigation | Verify mobile header omits desktop Copilot button [#15] {"priority":"Low"}
+[2026-12-10T10:32:33.075Z] [INFO] [PASS] TC_NAV_015 (1678ms, retries=0) - Verify mobile header omits desktop Copilot button [#15]
+[2026-12-10T10:32:33.075Z] [INFO] [START] TC_NAV_016 | Navigation | Bottom tab switch to home [#16] {"priority":"High"}
+[2026-12-10T10:32:33.249Z] [INFO] [PASS] TC_NAV_016 (174ms, retries=0) - Bottom tab switch to home [#16]
+[2026-12-10T10:32:33.249Z] [INFO] [START] TC_NAV_017 | Navigation | Top header brand tap returns cleanly to Home [#17] {"priority":"Medium"}
+[2026-12-10T10:32:34.814Z] [INFO] [PASS] TC_NAV_017 (1565ms, retries=0) - Top header brand tap returns cleanly to Home [#17]
+[2026-12-10T10:32:34.814Z] [INFO] [START] TC_NAV_018 | Navigation | Verify mobile header omits desktop Copilot button [#18] {"priority":"Low"}
+[2026-12-10T10:32:36.519Z] [INFO] [PASS] TC_NAV_018 (1705ms, retries=0) - Verify mobile header omits desktop Copilot button [#18]
+[2026-12-10T10:32:36.519Z] [INFO] [START] TC_NAV_019 | Navigation | Bottom tab switch to drugs [#19] {"priority":"High"}
+[2026-12-10T10:32:36.682Z] [INFO] [PASS] TC_NAV_019 (163ms, retries=0) - Bottom tab switch to drugs [#19]
+[2026-12-10T10:32:36.682Z] [INFO] [START] TC_NAV_020 | Navigation | Top header brand tap returns cleanly to Home [#20] {"priority":"Medium"}
+[2026-12-10T10:32:38.226Z] [INFO] [PASS] TC_NAV_020 (1544ms, retries=0) - Top header brand tap returns cleanly to Home [#20]
+[2026-12-10T10:32:38.226Z] [INFO] [START] TC_NAV_021 | Navigation | Verify mobile header omits desktop Copilot button [#21] {"priority":"Low"}
+[2026-12-10T10:32:39.899Z] [INFO] [PASS] TC_NAV_021 (1673ms, retries=0) - Verify mobile header omits desktop Copilot button [#21]
+[2026-12-10T10:32:39.899Z] [INFO] [START] TC_NAV_022 | Navigation | Bottom tab switch to predict [#22] {"priority":"High"}
+[2026-12-10T10:32:40.050Z] [INFO] [PASS] TC_NAV_022 (151ms, retries=0) - Bottom tab switch to predict [#22]
+[2026-12-10T10:32:40.050Z] [INFO] [START] TC_NAV_023 | Navigation | Top header brand tap returns cleanly to Home [#23] {"priority":"Medium"}
+[2026-12-10T10:32:42.151Z] [INFO] [PASS] TC_NAV_023 (2101ms, retries=0) - Top header brand tap returns cleanly to Home [#23]
+[2026-12-10T10:32:42.151Z] [INFO] [START] TC_NAV_024 | Navigation | Verify mobile header omits desktop Copilot button [#24] {"priority":"Low"}
+[2026-12-10T10:32:43.855Z] [INFO] [PASS] TC_NAV_024 (1704ms, retries=0) - Verify mobile header omits desktop Copilot button [#24]
+[2026-12-10T10:32:43.855Z] [INFO] [START] TC_NAV_025 | Navigation | Bottom tab switch to diseases [#25] {"priority":"High"}
+[2026-12-10T10:32:44.017Z] [INFO] [PASS] TC_NAV_025 (162ms, retries=0) - Bottom tab switch to diseases [#25]
+[2026-12-10T10:32:44.017Z] [INFO] [START] TC_NAV_026 | Navigation | Top header brand tap returns cleanly to Home [#26] {"priority":"Medium"}
+[2026-12-10T10:32:46.147Z] [INFO] [PASS] TC_NAV_026 (2130ms, retries=0) - Top header brand tap returns cleanly to Home [#26]
+[2026-12-10T10:32:46.148Z] [INFO] [START] TC_NAV_027 | Navigation | Verify mobile header omits desktop Copilot button [#27] {"priority":"Low"}
+[2026-12-10T10:32:47.802Z] [INFO] [PASS] TC_NAV_027 (1654ms, retries=0) - Verify mobile header omits desktop Copilot button [#27]
+[2026-12-10T10:32:47.802Z] [INFO] [START] TC_NAV_028 | Navigation | Bottom tab switch to network [#28] {"priority":"High"}
+[2026-12-10T10:32:47.988Z] [INFO] [PASS] TC_NAV_028 (186ms, retries=0) - Bottom tab switch to network [#28]
+[2026-12-10T10:32:47.988Z] [INFO] [START] TC_NAV_029 | Navigation | Top header brand tap returns cleanly to Home [#29] {"priority":"Medium"}
+[2026-12-10T10:32:50.113Z] [INFO] [PASS] TC_NAV_029 (2125ms, retries=0) - Top header brand tap returns cleanly to Home [#29]
+[2026-12-10T10:32:50.113Z] [INFO] [START] TC_NAV_030 | Navigation | Verify mobile header omits desktop Copilot button [#30] {"priority":"Low"}
+[2026-12-10T10:32:51.767Z] [INFO] [PASS] TC_NAV_030 (1654ms, retries=0) - Verify mobile header omits desktop Copilot button [#30]
+[2026-12-10T10:32:51.768Z] [INFO] [START] TC_DASH_001 | Dashboard | Home dashboard renders 3,897 records & curated KPI cards [#1] {"priority":"Critical"}
+[2026-12-10T10:32:52.247Z] [INFO] [PASS] TC_DASH_001 (444ms, retries=0) - Home dashboard renders 3,897 records & curated KPI cards [#1]
+[2026-12-10T10:32:52.247Z] [INFO] [START] TC_DASH_002 | Dashboard | Home workbench module cards present and clickable [#2] {"priority":"Critical"}
+[2026-12-10T10:32:52.480Z] [INFO] [PASS] TC_DASH_002 (233ms, retries=0) - Home workbench module cards present and clickable [#2]
+[2026-12-10T10:32:52.481Z] [INFO] [START] TC_DASH_003 | Dashboard | Backend /api/v1/stats returns live dataset counters [#3] {"priority":"Critical"}
+[2026-12-10T10:32:52.484Z] [INFO] [PASS] TC_DASH_003 (3ms, retries=0) - Backend /api/v1/stats returns live dataset counters [#3]
+[2026-12-10T10:32:52.484Z] [INFO] [START] TC_DASH_004 | Dashboard | Dashboard top bar and floating CapsuleBot launcher rendered [#4] {"priority":"Critical"}
+[2026-12-10T10:32:52.681Z] [INFO] [PASS] TC_DASH_004 (197ms, retries=0) - Dashboard top bar and floating CapsuleBot launcher rendered [#4]
+[2026-12-10T10:32:52.681Z] [INFO] [START] TC_DASH_005 | Dashboard | Home dashboard renders 3,897 records & curated KPI cards [#5] {"priority":"Critical"}
+[2026-12-10T10:32:53.122Z] [INFO] [PASS] TC_DASH_005 (441ms, retries=0) - Home dashboard renders 3,897 records & curated KPI cards [#5]
+[2026-12-10T10:32:53.122Z] [INFO] [START] TC_DASH_006 | Dashboard | Home workbench module cards present and clickable [#6] {"priority":"Low"}
+[2026-12-10T10:32:53.338Z] [INFO] [PASS] TC_DASH_006 (216ms, retries=0) - Home workbench module cards present and clickable [#6]
+[2026-12-10T10:32:53.339Z] [INFO] [START] TC_DASH_007 | Dashboard | Backend /api/v1/stats returns live dataset counters [#7] {"priority":"High"}
+[2026-12-10T10:32:53.342Z] [INFO] [PASS] TC_DASH_007 (3ms, retries=0) - Backend /api/v1/stats returns live dataset counters [#7]
+[2026-12-10T10:32:53.342Z] [INFO] [START] TC_DASH_008 | Dashboard | Dashboard top bar and floating CapsuleBot launcher rendered [#8] {"priority":"Medium"}
+[2026-12-10T10:32:53.535Z] [INFO] [PASS] TC_DASH_008 (193ms, retries=0) - Dashboard top bar and floating CapsuleBot launcher rendered [#8]
+[2026-12-10T10:32:53.535Z] [INFO] [START] TC_DASH_009 | Dashboard | Home dashboard renders 3,897 records & curated KPI cards [#9] {"priority":"Low"}
+[2026-12-10T10:32:53.960Z] [INFO] [PASS] TC_DASH_009 (425ms, retries=0) - Home dashboard renders 3,897 records & curated KPI cards [#9]
+[2026-12-10T10:32:53.961Z] [INFO] [START] TC_DASH_010 | Dashboard | Home workbench module cards present and clickable [#10] {"priority":"High"}
+[2026-12-10T10:32:54.202Z] [INFO] [PASS] TC_DASH_010 (241ms, retries=0) - Home workbench module cards present and clickable [#10]
+[2026-12-10T10:32:54.202Z] [INFO] [START] TC_DASH_011 | Dashboard | Backend /api/v1/stats returns live dataset counters [#11] {"priority":"Medium"}
+[2026-12-10T10:32:54.206Z] [INFO] [PASS] TC_DASH_011 (3ms, retries=0) - Backend /api/v1/stats returns live dataset counters [#11]
+[2026-12-10T10:32:54.207Z] [INFO] [START] TC_DASH_012 | Dashboard | Dashboard top bar and floating CapsuleBot launcher rendered [#12] {"priority":"Low"}
+[2026-12-10T10:32:54.380Z] [INFO] [PASS] TC_DASH_012 (173ms, retries=0) - Dashboard top bar and floating CapsuleBot launcher rendered [#12]
+[2026-12-10T10:32:54.380Z] [INFO] [START] TC_DASH_013 | Dashboard | Home dashboard renders 3,897 records & curated KPI cards [#13] {"priority":"High"}
+[2026-12-10T10:32:54.791Z] [INFO] [PASS] TC_DASH_013 (411ms, retries=0) - Home dashboard renders 3,897 records & curated KPI cards [#13]
+[2026-12-10T10:32:54.983Z] [INFO] Closed Appium session cleanly
