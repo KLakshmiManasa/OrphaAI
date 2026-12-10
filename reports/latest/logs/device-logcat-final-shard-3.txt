@@ -1,563 +1,563 @@
 --------- beginning of main
-12-10 10:58:48.797  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")'
-12-10 10:58:48.797  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:48.807  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?header-profile-btn$]
-12-10 10:58:48.807  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:48.807  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:48.807  2596  2628 I appium  : Found zero matches
-12-10 10:58:48.808  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:48.896  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:48.897  2596  2628 I appium  : FindElements command
-12-10 10:58:48.897  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")'
-12-10 10:58:48.897  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:48.907  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?header-profile-btn$]
-12-10 10:58:48.907  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:48.907  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:48.907  2596  2628 I appium  : Found zero matches
-12-10 10:58:48.907  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:48.996  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:48.997  2596  2628 I appium  : FindElements command
-12-10 10:58:48.997  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")'
-12-10 10:58:48.997  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.008  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?header-profile-btn$]
-12-10 10:58:49.008  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.008  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.008  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.008  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:49.097  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:49.097  2596  2628 I appium  : FindElements command
-12-10 10:58:49.097  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")'
-12-10 10:58:49.097  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.117  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?header-profile-btn$]
-12-10 10:58:49.117  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.117  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.117  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.118  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:49.184   563   601 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@eaecd0f
-12-10 10:58:49.195  2596  2628 I appium  : channel read: GET /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/screenshot
-12-10 10:58:49.195  2596  2628 I appium  : CaptureScreenshot command
-12-10 10:58:49.197   387   449 D goldfish-address-space: claimShared: Ask to claim region [0x3ff2f4000 0x3ff3bc000]
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2596  2628 I appium  : Got screenshot with resolution: 320x640
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.204  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.204  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.204  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.204  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.205  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.205  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.205  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.205  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.205  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.205  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.205  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.205  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.205  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.205  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.205  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.205  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.205  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.205  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.205  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.205  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.205  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.205  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.205  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.205  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.205  2578  2589 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
-12-10 10:58:49.205  2578  2589 W System  : java.lang.Throwable: Explicit termination method 'close' not called
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
-12-10 10:58:49.205  2578  2589 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
-12-10 10:58:49.205  2578  2589 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
-12-10 10:58:49.218  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnXV8FEcbx5/ZPb8kd3EPAZKQ4B6guLuXAi1aqNFi9bdu1ClQCjWKtHjRosUtBIcgAYJEifslp7vz/jG3myNGCHJ3Zb6fvrx7s7Ozs5v73cw888wzqEBnAAqF4pww9q4AhUKpPVTAFIoTQwV…
-12-10 10:58:49.269   387   449 D goldfish-address-space: claimShared: Ask to claim region [0x3ff484000 0x3ff54c000]
-12-10 10:58:49.273   194   194 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
-12-10 10:58:49.273  3238  3239 I Gralloc4: mapper 4.x is not supported
-12-10 10:58:49.277  3238  3239 D HostConnection: createUnique: call
-12-10 10:58:49.278  3238  3239 D HostConnection: HostConnection::get() New Host Connection established 0x7ade1ba66d90, tid 3239
-12-10 10:58:49.278  3238  3239 D goldfish-address-space: allocate: Ask for block of size 0x100
-12-10 10:58:49.278  3238  3239 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
-12-10 10:58:49.286  3238  3239 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 11:42:28.019  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.019  2586  2619 I appium  : FindElements command
+12-10 11:42:28.020  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.020  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.037  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.037  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.037  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.037  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.037  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:28.119  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.119  2586  2619 I appium  : FindElements command
+12-10 11:42:28.119  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.119  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.140  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.140  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.140  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.140  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.140  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:28.202   559   597 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@9b22d07
+12-10 11:42:28.219  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.219  2586  2619 I appium  : FindElements command
+12-10 11:42:28.220  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.220  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.240  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.240  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.240  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.240  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.240  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:28.318  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.318  2586  2619 I appium  : FindElements command
+12-10 11:42:28.318  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.318  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.346  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.349  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.349  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.349  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.349  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:28.419  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.420  2586  2619 I appium  : FindElements command
+12-10 11:42:28.420  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.421  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.439  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.440  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.440  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.440  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.440  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:28.518  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.518  2586  2619 I appium  : FindElements command
+12-10 11:42:28.518  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.518  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.539  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.539  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.539  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.539  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.540  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:28.619  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.620  2586  2619 I appium  : FindElements command
+12-10 11:42:28.620  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.620  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.639  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.639  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.639  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.639  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.640  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:28.719  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.720  2586  2619 I appium  : FindElements command
+12-10 11:42:28.720  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.720  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.739  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.740  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.740  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.740  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.741  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:28.818  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.818  2586  2619 I appium  : FindElements command
+12-10 11:42:28.818  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.818  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.837  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.837  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.837  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.837  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.837  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:28.918  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:28.919  2586  2619 I appium  : FindElements command
+12-10 11:42:28.919  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:28.919  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:28.935  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:28.936  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:28.936  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:28.936  2586  2619 I appium  : Found zero matches
+12-10 11:42:28.936  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.019  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.019  2586  2619 I appium  : FindElements command
+12-10 11:42:29.020  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.020  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.041  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.041  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.041  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.041  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.042  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.119  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.119  2586  2619 I appium  : FindElements command
+12-10 11:42:29.120  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.120  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.138  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.138  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.138  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.138  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.139  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.201   559   597 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@9b22d07
+12-10 11:42:29.219  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.219  2586  2619 I appium  : FindElements command
+12-10 11:42:29.220  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.220  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.238  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.238  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.238  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.238  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.238  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.318  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.318  2586  2619 I appium  : FindElements command
+12-10 11:42:29.319  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.319  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.338  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.338  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.338  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.338  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.339  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.419  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.419  2586  2619 I appium  : FindElements command
+12-10 11:42:29.420  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.420  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.439  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.439  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.439  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.439  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.439  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.518  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.518  2586  2619 I appium  : FindElements command
+12-10 11:42:29.519  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.519  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.536  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.536  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.536  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.536  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.537  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.618  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.619  2586  2619 I appium  : FindElements command
+12-10 11:42:29.619  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.619  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.641  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.641  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.641  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.641  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.641  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.720  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.720  2586  2619 I appium  : FindElements command
+12-10 11:42:29.720  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.720  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.742  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.742  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.742  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.742  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.742  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.823  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.823  2586  2619 I appium  : FindElements command
+12-10 11:42:29.824  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.824  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.844  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.845  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.845  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.845  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.845  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.919  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:29.920  2586  2619 I appium  : FindElements command
+12-10 11:42:29.921  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().textContains("Prediction Results for")'
+12-10 11:42:29.921  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:29.940  2586  2619 I appium  : Matched 0 elements using selector UiSelector[CONTAINS_TEXT=Prediction Results for]
+12-10 11:42:29.940  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:29.940  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:29.940  2586  2619 I appium  : Found zero matches
+12-10 11:42:29.941  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:29.945  2586  2619 I appium  : channel read: GET /session/87313553-97c8-4adf-bd6b-e93b184cf61f/screenshot
+12-10 11:42:29.945  2586  2619 I appium  : CaptureScreenshot command
+12-10 11:42:29.946   384   384 D goldfish-address-space: claimShared: Ask to claim region [0x3ffcc6000 0x3ffd8e000]
+12-10 11:42:29.956  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.956  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.956  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.956  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.956  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.956  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.956  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.956  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.956  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.956  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.956  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.956  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.956  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.956  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.956  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.956  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.956  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.956  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.956  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.956  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.956  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.956  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.956  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2586  2619 I appium  : Got screenshot with resolution: 320x640
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.957  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.957  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.957  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.957  2568  2579 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-10 11:42:29.958  2568  2579 W System  : java.lang.Throwable: Explicit termination method 'close' not called
+12-10 11:42:29.958  2568  2579 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-10 11:42:29.958  2568  2579 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-10 11:42:29.958  2568  2579 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:246)
+12-10 11:42:29.968  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnWdAFEcbx5/du+PovQuCUgSRIti7Yi+x94Il1misSYyJ0fjGGnti12jsvfdewQIKSFEkIEV657jj2u77YY5lPeA4DoiemR98mJudnX1u9/47M880gqZpwGAw2gn5qQ3AYDCagwWMwWgxWMA…
+12-10 11:42:30.027   384   384 D goldfish-address-space: claimShared: Ask to claim region [0x3ffe56000 0x3fff1e000]
+12-10 11:42:30.032   196   196 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-10 11:42:30.032  3136  3137 I Gralloc4: mapper 4.x is not supported
+12-10 11:42:30.037  3136  3137 D HostConnection: createUnique: call
+12-10 11:42:30.038  3136  3137 D HostConnection: HostConnection::get() New Host Connection established 0x751ad6a16e10, tid 3137
+12-10 11:42:30.038  3136  3137 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-10 11:42:30.038  3136  3137 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-10 11:42:30.048  3136  3137 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
 --------- beginning of kernel
-12-10 10:58:49.526     0     0 I logd    : logdr: UID=2000 GID=2000 PID=3240 n tail=180 logMask=99 pid=0 start=0ns deadline=0ns
-12-10 10:58:49.364  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:49.364  2596  2628 I appium  : FindElements command
-12-10 10:58:49.364  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:49.364  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.376  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:49.376  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.376  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.376  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.376  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:49.384  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:49.384  2596  2628 I appium  : FindElements command
-12-10 10:58:49.384  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:49.384  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.394  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:49.394  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.394  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.394  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.395  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:49.481  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:49.481  2596  2628 I appium  : FindElements command
-12-10 10:58:49.482  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:49.482  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.493  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:49.493  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.493  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.493  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.493  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:49.581  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:49.581  2596  2628 I appium  : FindElements command
-12-10 10:58:49.581  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:49.581  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.590  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:49.590  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.590  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.590  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.591  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:49.681  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:49.681  2596  2628 I appium  : FindElements command
-12-10 10:58:49.681  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:49.681  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.693  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:49.693  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.693  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.693  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.693  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:49.781  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:49.781  2596  2628 I appium  : FindElements command
-12-10 10:58:49.782  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:49.782  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.793  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:49.793  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.793  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.793  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.793  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:49.881  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:49.881  2596  2628 I appium  : FindElements command
-12-10 10:58:49.881  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:49.881  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.891  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:49.891  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.891  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.891  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.891  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:49.981  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:49.981  2596  2628 I appium  : FindElements command
-12-10 10:58:49.982  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:49.982  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:49.989  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:49.989  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:49.989  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:49.989  2596  2628 I appium  : Found zero matches
-12-10 10:58:49.990  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.081  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.081  2596  2628 I appium  : FindElements command
-12-10 10:58:50.081  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:50.081  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.092  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:50.092  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.092  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.092  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.092  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.110  2225  2245 D EGL_emulation: app_time_stats: avg=499.73ms min=499.31ms max=500.48ms count=3
-12-10 10:58:50.181  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.182  2596  2628 I appium  : FindElements command
-12-10 10:58:50.182  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:50.182  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.184   563   601 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@eaecd0f
-12-10 10:58:50.195  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:50.195  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.195  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.195  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.196  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.198  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.198  2596  2628 I appium  : FindElements command
-12-10 10:58:50.199  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?tab-home$")'
-12-10 10:58:50.199  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.209  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?tab-home$]
-12-10 10:58:50.209  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.209  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.209  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.209  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.213  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.213  2596  2628 I appium  : FindElements command
-12-10 10:58:50.214  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?tab-home$")'
-12-10 10:58:50.214  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.224  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?tab-home$]
-12-10 10:58:50.224  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.224  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.224  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.225  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.228  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.228  2596  2628 I appium  : FindElements command
-12-10 10:58:50.229  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-close-btn$")'
-12-10 10:58:50.229  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.238  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$]
-12-10 10:58:50.238  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.238  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.238  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.238  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.242  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.242  2596  2628 I appium  : FindElements command
-12-10 10:58:50.242  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-close-btn$")'
-12-10 10:58:50.242  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.252  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$]
-12-10 10:58:50.252  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.252  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.252  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.253  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.257  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.257  2596  2628 I appium  : FindElements command
-12-10 10:58:50.257  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?dossier-close-btn$")'
-12-10 10:58:50.257  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.267  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?dossier-close-btn$]
-12-10 10:58:50.267  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.267  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.267  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.267  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.271  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.271  2596  2628 I appium  : FindElements command
-12-10 10:58:50.271  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?dossier-close-btn$")'
-12-10 10:58:50.271  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.282  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?dossier-close-btn$]
-12-10 10:58:50.282  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.282  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.282  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.282  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.287  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.287  2596  2628 I appium  : FindElements command
-12-10 10:58:50.287  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?tab-home$")'
-12-10 10:58:50.287  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.297  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?tab-home$]
-12-10 10:58:50.297  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.297  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.297  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.298  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.302  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.302  2596  2628 I appium  : FindElements command
-12-10 10:58:50.302  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?tab-home$")'
-12-10 10:58:50.302  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.314  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?tab-home$]
-12-10 10:58:50.314  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.314  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.314  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.314  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.318  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/appium/device/press_keycode
-12-10 10:58:50.318  2596  2628 I appium  : PressKeyCode command
-12-10 10:58:50.319  2596  2628 D UiDevice: Pressing keycodes [4] with modifier 0.
-12-10 10:58:50.323  2477  2477 I UnicodeIME: onKeyDown (keyCode='4', event.keyCode='4', metaState='0')
+12-10 11:42:30.298     0     0 I logd    : logdr: UID=2000 GID=2000 PID=3138 n tail=180 logMask=99 pid=0 start=0ns deadline=0ns
+12-10 11:42:30.119  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.119  2586  2619 I appium  : FindElements command
+12-10 11:42:30.120  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:30.120  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.138  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:30.138  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:30.138  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:30.138  2586  2619 I appium  : Found zero matches
+12-10 11:42:30.138  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:30.145  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.145  2586  2619 I appium  : FindElements command
+12-10 11:42:30.145  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:30.145  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.161  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:30.161  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:30.161  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:30.161  2586  2619 I appium  : Found zero matches
+12-10 11:42:30.161  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:30.203   559   597 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@9b22d07
+12-10 11:42:30.247  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.247  2586  2619 I appium  : FindElements command
+12-10 11:42:30.248  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:30.248  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.265  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:30.265  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:30.265  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:30.265  2586  2619 I appium  : Found zero matches
+12-10 11:42:30.270  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:30.346  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.346  2586  2619 I appium  : FindElements command
+12-10 11:42:30.347  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:30.347  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.381  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:30.381  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:30.381  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:30.381  2586  2619 I appium  : Found zero matches
+12-10 11:42:30.382  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:30.445  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.445  2586  2619 I appium  : FindElements command
+12-10 11:42:30.447  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:30.447  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.466  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:30.466  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:30.466  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:30.466  2586  2619 I appium  : Found zero matches
+12-10 11:42:30.467  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:30.547  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.547  2586  2619 I appium  : FindElements command
+12-10 11:42:30.547  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:30.547  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.567  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:30.567  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:30.567  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:30.567  2586  2619 I appium  : Found zero matches
+12-10 11:42:30.568  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:30.645  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.645  2586  2619 I appium  : FindElements command
+12-10 11:42:30.646  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:30.647  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.665  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:30.665  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:30.665  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:30.665  2586  2619 I appium  : Found zero matches
+12-10 11:42:30.666  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:30.747  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.747  2586  2619 I appium  : FindElements command
+12-10 11:42:30.748  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:30.748  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.764  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:30.764  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:30.764  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:30.764  2586  2619 I appium  : Found zero matches
+12-10 11:42:30.764  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:30.846  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.846  2586  2619 I appium  : FindElements command
+12-10 11:42:30.847  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:30.847  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.864  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:30.864  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:30.864  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:30.864  2586  2619 I appium  : Found zero matches
+12-10 11:42:30.865  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:30.947  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.947  2586  2619 I appium  : FindElements command
+12-10 11:42:30.948  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?tab-home$")'
+12-10 11:42:30.948  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:30.962  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@3979a; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:30.969  2586  2619 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?tab-home$]
+12-10 11:42:30.969  2586  2619 I appium  : Matched 1 element including possible duplicates
+12-10 11:42:30.969  2586  2619 I appium  : 1 element(s) left after deduplication
+12-10 11:42:30.969  2586  2619 I appium  : Caching 1 found element
+12-10 11:42:30.969  2586  2619 I appium  : Cached 1 element
+12-10 11:42:30.970  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[{"ELEMENT":"00000000-0000-0004-ffff-ffff000000d6","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0004-ffff-ffff000000d6"}]}
+12-10 11:42:30.977  2586  2619 I appium  : channel read: GET /session/87313553-97c8-4adf-bd6b-e93b184cf61f/element/00000000-0000-0004-ffff-ffff000000d6/attribute/displayed
+12-10 11:42:30.978  2586  2619 I appium  : GetElementAttribute command
+12-10 11:42:30.979  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@3979a; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:30.980  2586  2619 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$].
+12-10 11:42:30.981  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@3979a; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:30.982  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@3979a; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:30.982  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":"true"}
+12-10 11:42:30.986  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:30.986  2586  2619 I appium  : FindElements command
+12-10 11:42:30.987  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-floating-launcher$")'
+12-10 11:42:30.987  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:31.001  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd8; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.002  2586  2619 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$]
+12-10 11:42:31.002  2586  2619 I appium  : Matched 1 element including possible duplicates
+12-10 11:42:31.003  2586  2619 I appium  : 1 element(s) left after deduplication
+12-10 11:42:31.003  2586  2619 I appium  : Caching 1 found element
+12-10 11:42:31.003  2586  2619 I appium  : Cached 1 element
+12-10 11:42:31.003  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[{"ELEMENT":"00000000-0000-0004-ffff-ffff00000094","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0004-ffff-ffff00000094"}]}
+12-10 11:42:31.009  2586  2619 I appium  : channel read: GET /session/87313553-97c8-4adf-bd6b-e93b184cf61f/element/00000000-0000-0004-ffff-ffff00000094/attribute/displayed
+12-10 11:42:31.009  2586  2619 I appium  : GetElementAttribute command
+12-10 11:42:31.011  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd8; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.011  2586  2619 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$].
+12-10 11:42:31.014  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd8; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.016  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd8; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.016  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":"true"}
+12-10 11:42:31.020  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/element/00000000-0000-0004-ffff-ffff00000094/click
+12-10 11:42:31.021  2586  2619 I appium  : Click command
+12-10 11:42:31.023  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd8; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.025  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd8; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.056  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:31.056  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":null}
+12-10 11:42:31.062  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:31.062  2586  2619 I appium  : FindElements command
+12-10 11:42:31.063  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:31.063  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:31.103   384   384 D goldfish-address-space: claimShared: Ask to claim region [0x3fff1e000 0x3fffe6000]
+12-10 11:42:31.105   384   434 D goldfish-address-space: claimShared: Ask to claim region [0x3fe0a6000 0x3fe16e000]
+12-10 11:42:31.106   384   434 D goldfish-address-space: claimShared: Ask to claim region [0x3fe16e000 0x3fe236000]
+12-10 11:42:31.119  2586  2619 W QueryController: AccessibilityNodeInfo returned a null child (12 of 15)
+12-10 11:42:31.119  2586  2619 W QueryController: parent = android.view.accessibility.AccessibilityNodeInfo@58adf; boundsInParent: Rect(0, 0 - 320, 1738); boundsInScreen: Rect(0, 81 - 320, 576); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-10 11:42:31.120  2586  2619 W QueryController: AccessibilityNodeInfo returned a null child (13 of 15)
+12-10 11:42:31.120  2586  2619 W QueryController: AccessibilityNodeInfo returned a null child (14 of 15)
+12-10 11:42:31.121  2586  2619 W QueryController: AccessibilityNodeInfo returned a null child (2 of 3)
+12-10 11:42:31.121  2586  2619 W QueryController: parent = android.view.accessibility.AccessibilityNodeInfo@3630c; boundsInParent: Rect(0, 0 - 320, 640); boundsInScreen: Rect(0, 0 - 320, 640); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-10 11:42:31.121  2586  2619 W QueryController: AccessibilityNodeInfo returned a null child (1 of 2)
+12-10 11:42:31.121  2586  2619 W QueryController: parent = android.view.accessibility.AccessibilityNodeInfo@8e8b; boundsInParent: Rect(0, 0 - 320, 640); boundsInScreen: Rect(0, 0 - 320, 640); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
+12-10 11:42:31.121  2586  2619 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:31.121  2586  2619 I appium  : Matched 0 elements including possible duplicates
+12-10 11:42:31.121  2586  2619 I appium  : 0 element(s) left after deduplication
+12-10 11:42:31.121  2586  2619 I appium  : Found zero matches
+12-10 11:42:31.122  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[]}
+12-10 11:42:31.127  1904  1944 D EGL_emulation: app_time_stats: avg=6660.06ms min=126.72ms max=25697.87ms count=4
+12-10 11:42:31.131  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:31.131  2586  2619 I appium  : FindElements command
+12-10 11:42:31.131  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
+12-10 11:42:31.131  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:31.156  2461  2461 I UnicodeIME: onFinishInput: 
+12-10 11:42:31.158  2461  2461 I UnicodeIME: onStartInput
+12-10 11:42:31.203   559   597 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@9b22d07
+12-10 11:42:31.807  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@34f37a; boundsInParent: Rect(0, 0 - 246, 57); boundsInScreen: Rect(12, 537 - 258, 594); packageName: com.orphaai.app; className: android.widget.EditText; text: Ask about Fever candidates, CNS MPO...; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: chatbot-message-input; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.810  2586  2619 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
+12-10 11:42:31.810  2586  2619 I appium  : Matched 1 element including possible duplicates
+12-10 11:42:31.810  2586  2619 I appium  : 1 element(s) left after deduplication
+12-10 11:42:31.810  2586  2619 I appium  : Caching 1 found element
+12-10 11:42:31.811  2586  2619 I appium  : Cached 1 element
+12-10 11:42:31.811  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[{"ELEMENT":"00000000-0000-003e-ffff-ffff00000dfc","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-003e-ffff-ffff00000dfc"}]}
+12-10 11:42:31.823  2586  2619 I appium  : channel read: GET /session/87313553-97c8-4adf-bd6b-e93b184cf61f/element/00000000-0000-003e-ffff-ffff00000dfc/attribute/displayed
+12-10 11:42:31.824  2586  2619 I appium  : GetElementAttribute command
+12-10 11:42:31.826  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@34f37a; boundsInParent: Rect(0, 0 - 246, 57); boundsInScreen: Rect(12, 537 - 258, 594); packageName: com.orphaai.app; className: android.widget.EditText; text: Ask about Fever candidates, CNS MPO...; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: chatbot-message-input; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.827  2586  2619 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$].
+12-10 11:42:31.828  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@34f37a; boundsInParent: Rect(0, 0 - 246, 57); boundsInScreen: Rect(12, 537 - 258, 594); packageName: com.orphaai.app; className: android.widget.EditText; text: Ask about Fever candidates, CNS MPO...; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: chatbot-message-input; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.830  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@34f37a; boundsInParent: Rect(0, 0 - 246, 57); boundsInScreen: Rect(12, 537 - 258, 594); packageName: com.orphaai.app; className: android.widget.EditText; text: Ask about Fever candidates, CNS MPO...; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: chatbot-message-input; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.830  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":"true"}
+12-10 11:42:31.835  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:31.836  2586  2619 I appium  : FindElements command
+12-10 11:42:31.836  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-clear-btn$")'
+12-10 11:42:31.836  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:31.839  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@352f8a; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.847  2586  2619 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$]
+12-10 11:42:31.847  2586  2619 I appium  : Matched 1 element including possible duplicates
+12-10 11:42:31.847  2586  2619 I appium  : 1 element(s) left after deduplication
+12-10 11:42:31.847  2586  2619 I appium  : Caching 1 found element
+12-10 11:42:31.847  2586  2619 I appium  : Cached 1 element
+12-10 11:42:31.848  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[{"ELEMENT":"00000000-0000-003e-ffff-ffff00000e0c","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-003e-ffff-ffff00000e0c"}]}
+12-10 11:42:31.854  2586  2619 I appium  : channel read: GET /session/87313553-97c8-4adf-bd6b-e93b184cf61f/element/00000000-0000-003e-ffff-ffff00000e0c/attribute/displayed
+12-10 11:42:31.854  2586  2619 I appium  : GetElementAttribute command
+12-10 11:42:31.856  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@352f8a; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.856  2586  2619 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$].
+12-10 11:42:31.857  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@352f8a; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.858  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@352f8a; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.859  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":"true"}
+12-10 11:42:31.864  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/element/00000000-0000-003e-ffff-ffff00000e0c/click
+12-10 11:42:31.864  2586  2619 I appium  : Click command
+12-10 11:42:31.866  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@352f8a; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.867  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@352f8a; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:31.909  2586  2619 W GestureController: Gestures took longer than expected (41ms >> 16ms), device might be in a busy state.
+12-10 11:42:31.909  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:31.910  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":null}
+12-10 11:42:31.920   425   528 D AudioFlinger: mixer(0x7741fa4b4a70) throttle end: throttle time(33)
+12-10 11:42:31.921  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:31.921  2586  2619 I appium  : FindElements command
+12-10 11:42:31.921  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-close-btn$")'
+12-10 11:42:31.921  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:31.938  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.202   559   597 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@9b22d07
+12-10 11:42:32.535  2586  2619 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$]
+12-10 11:42:32.536  2586  2619 I appium  : Matched 1 element including possible duplicates
+12-10 11:42:32.536  2586  2619 I appium  : 1 element(s) left after deduplication
+12-10 11:42:32.536  2586  2619 I appium  : Caching 1 found element
+12-10 11:42:32.536  2586  2619 I appium  : Cached 1 element
+12-10 11:42:32.537  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[{"ELEMENT":"00000000-0000-003e-ffff-ffff00000e0e","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-003e-ffff-ffff00000e0e"}]}
+12-10 11:42:32.544  2586  2619 I appium  : channel read: GET /session/87313553-97c8-4adf-bd6b-e93b184cf61f/element/00000000-0000-003e-ffff-ffff00000e0e/attribute/displayed
+12-10 11:42:32.544  2586  2619 I appium  : GetElementAttribute command
+12-10 11:42:32.546  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.546  2586  2619 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$].
+12-10 11:42:32.548  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.550  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.551  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":"true"}
+12-10 11:42:32.556  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/elements
+12-10 11:42:32.556  2586  2619 I appium  : FindElements command
+12-10 11:42:32.558  2586  2619 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-close-btn$")'
+12-10 11:42:32.558  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:32.563  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.565  2586  2619 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$]
+12-10 11:42:32.565  2586  2619 I appium  : Matched 1 element including possible duplicates
+12-10 11:42:32.565  2586  2619 I appium  : 1 element(s) left after deduplication
+12-10 11:42:32.565  2586  2619 I appium  : Caching 1 found element
+12-10 11:42:32.566  2586  2619 I appium  : Cached 1 element
+12-10 11:42:32.566  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":[{"ELEMENT":"00000000-0000-003e-ffff-ffff00000e0e","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-003e-ffff-ffff00000e0e"}]}
+12-10 11:42:32.572  2586  2619 I appium  : channel read: GET /session/87313553-97c8-4adf-bd6b-e93b184cf61f/element/00000000-0000-003e-ffff-ffff00000e0e/attribute/displayed
+12-10 11:42:32.572  2586  2619 I appium  : GetElementAttribute command
+12-10 11:42:32.573  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.574  2586  2619 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$].
+12-10 11:42:32.575  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.577  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.577  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":"true"}
+12-10 11:42:32.582  2586  2619 I appium  : channel read: POST /session/87313553-97c8-4adf-bd6b-e93b184cf61f/element/00000000-0000-003e-ffff-ffff00000e0e/click
+12-10 11:42:32.582  2586  2619 I appium  : Click command
+12-10 11:42:32.585  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.586  2586  2619 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@35370c; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-10 11:42:32.810     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-10 11:42:32.622  2586  2619 W GestureController: Gestures took longer than expected (34ms >> 16ms), device might be in a busy state.
+12-10 11:42:32.622  2586  2619 I appium  : Waiting up to 10000ms for the device to idle
+12-10 11:42:32.623  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":null}
+12-10 11:42:32.633  2586  2619 I appium  : channel read: DELETE /session/87313553-97c8-4adf-bd6b-e93b184cf61f
+12-10 11:42:32.634  2586  2619 I appium  : DeleteSession command
+12-10 11:42:32.634  2586  2619 I appium  : AppiumResponse: {"sessionId":"87313553-97c8-4adf-bd6b-e93b184cf61f","value":null}
+12-10 11:42:32.648  2586  2586 I appium  : Stopping ServerInstrumentation
+12-10 11:42:32.648  2586  2586 I appium  : Stopping MJPEG Server
+12-10 11:42:32.649  2586  2607 E appium  : Socket Server failed to open connection.
+12-10 11:42:32.649  2586  2607 E appium  : java.net.SocketException: Socket closed
+12-10 11:42:32.649  2586  2607 E appium  : 	at java.net.PlainSocketImpl.socketAccept(PlainSocketImpl.java:213)
+12-10 11:42:32.649  2586  2607 E appium  : 	at java.net.AbstractPlainSocketImpl.accept(AbstractPlainSocketImpl.java:451)
+12-10 11:42:32.649  2586  2607 E appium  : 	at java.net.ServerSocket.implAccept(ServerSocket.java:547)
+12-10 11:42:32.649  2586  2607 E appium  : 	at java.net.ServerSocket.accept(ServerSocket.java:515)
+12-10 11:42:32.649  2586  2607 E appium  : 	at io.appium.uiautomator2.server.mjpeg.MjpegScreenshotServer.run(MjpegScreenshotServer.java:72)
+12-10 11:42:32.650  2586  2586 I appium  : MJPEG Server stopped
+12-10 11:42:32.652  2586  2586 I appium  : ServerInstrumentation stopped
+12-10 11:42:32.652  2586  2603 I appium  : >>>Entry point finish<<<
+12-10 11:42:32.652  2586  2603 I TestRunner: finished: startServer(io.appium.uiautomator2.server.test.AppiumUiAutomator2Server)
+12-10 11:42:32.653  2586  2603 I TestRunner: run finished: 1 tests, 0 failed, 0 ignored
+12-10 11:42:32.654   559   868 W InputManager-JNI: Input channel object '51e7ed com.orphaai.app/com.orphaai.app.MainActivity (client)' was disposed without first being removed with the input manager!
+12-10 11:42:32.674  1904  1944 D EGL_emulation: app_time_stats: avg=308.43ms min=5.88ms max=1465.73ms count=5
 --------- beginning of system
-12-10 10:58:50.326   563   602 D AutofillManagerService: onBackKeyPressed()
-12-10 10:58:50.327  2477  2477 I UnicodeIME: onKeyUp (keyCode='4', event.keyCode='4', metaState='0')
-12-10 10:58:50.339  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":null}
-12-10 10:58:50.341   563   989 I ActivityManager: Killing 1905:com.android.imsserviceentitlement/u0a69 (adj 945): empty for 1886s
-12-10 10:58:50.341   563   989 I ActivityManager: Killing 2279:com.android.settings/1000 (adj 955): empty for 1886s
-12-10 10:58:50.342   563   989 I ActivityManager: Killing 1275:com.android.cellbroadcastreceiver/u0a38 (adj 955): empty for 1886s
-12-10 10:58:50.344   563   989 I ActivityManager: Killing 2053:com.android.gallery3d/u0a79 (adj 965): empty for 1886s
-12-10 10:58:50.344   563   989 I ActivityManager: Killing 2126:com.android.messaging/u0a78 (adj 965): empty for 1886s
-12-10 10:58:50.344   563   989 I ActivityManager: Killing 2317:com.android.statementservice/u0a41 (adj 975): empty for 1886s
-12-10 10:58:50.344   563   989 I ActivityManager: Killing 2299:com.android.shell/2000 (adj 975): empty for 1887s
-12-10 10:58:50.344   563   989 W ProcessStats: Tracking association SourceState{eeaea36 system/1000 BTopFgs #737} whose proc state 2 is better than process ProcessState{9265d37 io.appium.settings/10106 pkg=io.appium.settings} proc state 3 (5 skipped)
-12-10 10:58:50.348  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.348  2596  2628 I appium  : FindElements command
-12-10 10:58:50.348  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?tab-home$")'
-12-10 10:58:50.348  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.355   367   367 I Zygote  : Process 1905 exited due to signal 9 (Killed)
-12-10 10:58:50.355   367   367 I Zygote  : Process 2317 exited due to signal 9 (Killed)
-12-10 10:58:50.357  2477  2477 D NLService: Successfully marked the removed notification identified by 8
-12-10 10:58:50.361   367   367 I Zygote  : Process 1275 exited due to signal 9 (Killed)
-12-10 10:58:50.364   367   367 I Zygote  : Process 2299 exited due to signal 9 (Killed)
-12-10 10:58:50.365   367   367 I Zygote  : Process 2279 exited due to signal 9 (Killed)
-12-10 10:58:50.366   810   868 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/-1/android
-12-10 10:58:50.369   367   367 I Zygote  : Process 2053 exited due to signal 9 (Killed)
-12-10 10:58:50.372   367   367 I Zygote  : Process 2126 exited due to signal 9 (Killed)
-12-10 10:58:50.386   563   614 I libprocessgroup: Successfully killed process cgroup uid 10069 pid 1905 in 44ms
-12-10 10:58:50.387   563   614 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2279 in 0ms
-12-10 10:58:50.387   563   614 I libprocessgroup: Successfully killed process cgroup uid 10038 pid 1275 in 0ms
-12-10 10:58:50.387   563   614 I libprocessgroup: Successfully killed process cgroup uid 10079 pid 2053 in 0ms
-12-10 10:58:50.387   563   614 I libprocessgroup: Successfully killed process cgroup uid 10078 pid 2126 in 0ms
-12-10 10:58:50.387   563   614 I libprocessgroup: Successfully killed process cgroup uid 10041 pid 2317 in 0ms
-12-10 10:58:50.387   563   614 I libprocessgroup: Successfully killed process cgroup uid 2000 pid 2299 in 0ms
-12-10 10:58:50.390  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?tab-home$]
-12-10 10:58:50.390  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:50.390  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:50.390  2596  2628 I appium  : Found zero matches
-12-10 10:58:50.390  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:50.391   810  1094 D EGL_emulation: app_time_stats: avg=18834.79ms min=18834.79ms max=18834.79ms count=1
-12-10 10:58:50.399  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.400  2596  2628 I appium  : FindElements command
-12-10 10:58:50.400  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?tab-home$")'
-12-10 10:58:50.400  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:50.978  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@236b8; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:50.986  2596  2628 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?tab-home$]
-12-10 10:58:50.986  2596  2628 I appium  : Matched 1 element including possible duplicates
-12-10 10:58:50.986  2596  2628 I appium  : 1 element(s) left after deduplication
-12-10 10:58:50.986  2596  2628 I appium  : Caching 1 found element
-12-10 10:58:50.986  2596  2628 I appium  : Cached 1 element
-12-10 10:58:50.986  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[{"ELEMENT":"00000000-0000-0000-ffff-ffff00000078","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0000-ffff-ffff00000078"}]}
-12-10 10:58:50.991  2596  2628 I appium  : channel read: GET /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/element/00000000-0000-0000-ffff-ffff00000078/attribute/displayed
-12-10 10:58:50.991  2596  2628 I appium  : GetElementAttribute command
-12-10 10:58:50.992  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@236b8; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:50.992  2596  2628 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$].
-12-10 10:58:50.994  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@236b8; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:50.995  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@236b8; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:50.995  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":"true"}
-12-10 10:58:50.998  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:50.998  2596  2628 I appium  : FindElements command
-12-10 10:58:50.998  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-floating-launcher$")'
-12-10 10:58:50.998  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:51.026  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd4; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.029  2596  2628 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$]
-12-10 10:58:51.029  2596  2628 I appium  : Matched 1 element including possible duplicates
-12-10 10:58:51.029  2596  2628 I appium  : 1 element(s) left after deduplication
-12-10 10:58:51.029  2596  2628 I appium  : Caching 1 found element
-12-10 10:58:51.029  2596  2628 I appium  : Cached 1 element
-12-10 10:58:51.029  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[{"ELEMENT":"00000000-0000-0000-ffff-ffff00000094","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0000-ffff-ffff00000094"}]}
-12-10 10:58:51.034  2596  2628 I appium  : channel read: GET /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/element/00000000-0000-0000-ffff-ffff00000094/attribute/displayed
-12-10 10:58:51.034  2596  2628 I appium  : GetElementAttribute command
-12-10 10:58:51.036  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd4; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.036  2596  2628 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$].
-12-10 10:58:51.037  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd4; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.038  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd4; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.038  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":"true"}
-12-10 10:58:51.041  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/element/00000000-0000-0000-ffff-ffff00000094/click
-12-10 10:58:51.042  2596  2628 I appium  : Click command
-12-10 10:58:51.043  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd4; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.044  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-floating-launcher$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@29fd4; boundsInParent: Rect(0, 0 - 56, 56); boundsInScreen: Rect(248, 500 - 304, 556); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Toggle AI Assistant; tooltipText: null; viewIdResName: chatbot-floating-launcher; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.080  2596  2628 W GestureController: Gestures took longer than expected (35ms >> 16ms), device might be in a busy state.
-12-10 10:58:51.080  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:51.081  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":null}
-12-10 10:58:51.084  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:51.084  2596  2628 I appium  : FindElements command
-12-10 10:58:51.084  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:51.085  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:51.113   387   449 D goldfish-address-space: claimShared: Ask to claim region [0x3ff54c000 0x3ff614000]
-12-10 10:58:51.115   387   449 D goldfish-address-space: claimShared: Ask to claim region [0x3ff614000 0x3ff6dc000]
-12-10 10:58:51.121   387   449 D goldfish-address-space: claimShared: Ask to claim region [0x3ff6dc000 0x3ff7a4000]
-12-10 10:58:51.136  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (0 of 1)
-12-10 10:58:51.137  2596  2628 W QueryController: parent = android.view.accessibility.AccessibilityNodeInfo@15ca2f; boundsInParent: Rect(0, 0 - 320, 495); boundsInScreen: Rect(0, 81 - 320, 576); packageName: com.orphaai.app; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
-12-10 10:58:51.137  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (2 of 3)
-12-10 10:58:51.137  2596  2628 W QueryController: parent = android.view.accessibility.AccessibilityNodeInfo@9d8b; boundsInParent: Rect(0, 0 - 320, 640); boundsInScreen: Rect(0, 0 - 320, 640); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
-12-10 10:58:51.137  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (1 of 2)
-12-10 10:58:51.138  2596  2628 W QueryController: parent = android.view.accessibility.AccessibilityNodeInfo@8e87; boundsInParent: Rect(0, 0 - 320, 640); boundsInScreen: Rect(0, 0 - 320, 640); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
-12-10 10:58:51.138  2596  2628 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:51.139  2596  2628 I appium  : Matched 0 elements including possible duplicates
-12-10 10:58:51.139  2596  2628 I appium  : 0 element(s) left after deduplication
-12-10 10:58:51.139  2596  2628 I appium  : Found zero matches
-12-10 10:58:51.140  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[]}
-12-10 10:58:51.148  2225  2245 D EGL_emulation: app_time_stats: avg=52.25ms min=4.09ms max=523.91ms count=17
-12-10 10:58:51.149  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:51.149  2596  2628 I appium  : FindElements command
-12-10 10:58:51.149  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-message-input$")'
-12-10 10:58:51.149  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:51.183  2477  2477 I UnicodeIME: onFinishInput: 
-12-10 10:58:51.183  2477  2477 I UnicodeIME: onStartInput
-12-10 10:58:51.185   563   601 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@eaecd0f
-12-10 10:58:51.853  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@15f7c0; boundsInParent: Rect(0, 0 - 246, 57); boundsInScreen: Rect(12, 537 - 258, 594); packageName: com.orphaai.app; className: android.widget.EditText; text: Ask OrphaAI Assistant about drug repurposing...; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: chatbot-message-input; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.860  2596  2628 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$]
-12-10 10:58:51.860  2596  2628 I appium  : Matched 1 element including possible duplicates
-12-10 10:58:51.860  2596  2628 I appium  : 1 element(s) left after deduplication
-12-10 10:58:51.860  2596  2628 I appium  : Caching 1 found element
-12-10 10:58:51.860  2596  2628 I appium  : Cached 1 element
-12-10 10:58:51.861  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[{"ELEMENT":"00000000-0000-0085-ffff-ffff000005bb","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0085-ffff-ffff000005bb"}]}
-12-10 10:58:51.866  2596  2628 I appium  : channel read: GET /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/element/00000000-0000-0085-ffff-ffff000005bb/attribute/displayed
-12-10 10:58:51.866  2596  2628 I appium  : GetElementAttribute command
-12-10 10:58:51.867  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@15f7c0; boundsInParent: Rect(0, 0 - 246, 57); boundsInScreen: Rect(12, 537 - 258, 594); packageName: com.orphaai.app; className: android.widget.EditText; text: Ask OrphaAI Assistant about drug repurposing...; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: chatbot-message-input; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.868  2596  2628 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$].
-12-10 10:58:51.869  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@15f7c0; boundsInParent: Rect(0, 0 - 246, 57); boundsInScreen: Rect(12, 537 - 258, 594); packageName: com.orphaai.app; className: android.widget.EditText; text: Ask OrphaAI Assistant about drug repurposing...; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: chatbot-message-input; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.870  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-message-input$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@15f7c0; boundsInParent: Rect(0, 0 - 246, 57); boundsInScreen: Rect(12, 537 - 258, 594); packageName: com.orphaai.app; className: android.widget.EditText; text: Ask OrphaAI Assistant about drug repurposing...; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: chatbot-message-input; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: true; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.871  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":"true"}
-12-10 10:58:51.874  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:51.874  2596  2628 I appium  : FindElements command
-12-10 10:58:51.875  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-clear-btn$")'
-12-10 10:58:51.875  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:51.877  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@1633d0; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.890  2596  2628 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$]
-12-10 10:58:51.890  2596  2628 I appium  : Matched 1 element including possible duplicates
-12-10 10:58:51.890  2596  2628 I appium  : 1 element(s) left after deduplication
-12-10 10:58:51.890  2596  2628 I appium  : Caching 1 found element
-12-10 10:58:51.890  2596  2628 I appium  : Cached 1 element
-12-10 10:58:51.890  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[{"ELEMENT":"00000000-0000-0085-ffff-ffff000005cb","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0085-ffff-ffff000005cb"}]}
-12-10 10:58:51.894  2596  2628 I appium  : channel read: GET /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/element/00000000-0000-0085-ffff-ffff000005cb/attribute/displayed
-12-10 10:58:51.894  2596  2628 I appium  : GetElementAttribute command
-12-10 10:58:51.895  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@1633d0; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.895  2596  2628 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$].
-12-10 10:58:51.897  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@1633d0; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.898  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@1633d0; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.898  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":"true"}
-12-10 10:58:51.901  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/element/00000000-0000-0085-ffff-ffff000005cb/click
-12-10 10:58:51.901  2596  2628 I appium  : Click command
-12-10 10:58:51.902  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@1633d0; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.904  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-clear-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@1633d0; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(234, 37 - 268, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Clear chat; tooltipText: null; viewIdResName: chatbot-clear-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.930  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:51.931  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":null}
-12-10 10:58:51.934  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:51.934  2596  2628 I appium  : FindElements command
-12-10 10:58:51.934  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-close-btn$")'
-12-10 10:58:51.934  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:51.937  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:51.940   420   530 D AudioFlinger: mixer(0x7af965e08a70) throttle end: throttle time(34)
-12-10 10:58:51.945  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (5 of 27)
-12-10 10:58:51.945  2596  2628 W QueryController: parent = android.view.accessibility.AccessibilityNodeInfo@165d1b; boundsInParent: Rect(0, 0 - 320, 1072); boundsInScreen: Rect(0, 118 - 320, 524); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; viewIdResName: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: true; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]
-12-10 10:58:51.950  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (6 of 27)
-12-10 10:58:51.951  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (7 of 27)
-12-10 10:58:51.951  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (8 of 27)
-12-10 10:58:51.952  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (9 of 27)
-12-10 10:58:51.952  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (10 of 27)
-12-10 10:58:51.953  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (11 of 27)
-12-10 10:58:51.953  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (12 of 27)
-12-10 10:58:51.954  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (13 of 27)
-12-10 10:58:51.954  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (14 of 27)
-12-10 10:58:51.955  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (15 of 27)
-12-10 10:58:51.955  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (16 of 27)
-12-10 10:58:51.957  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (17 of 27)
-12-10 10:58:51.958  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (18 of 27)
-12-10 10:58:51.960  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (19 of 27)
-12-10 10:58:51.976  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (20 of 27)
-12-10 10:58:51.989  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (21 of 27)
-12-10 10:58:52.009  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (22 of 27)
-12-10 10:58:52.025  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (23 of 27)
-12-10 10:58:52.043  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (24 of 27)
-12-10 10:58:52.057  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (25 of 27)
-12-10 10:58:52.073  2596  2628 W QueryController: AccessibilityNodeInfo returned a null child (26 of 27)
-12-10 10:58:52.149  2225  2245 D EGL_emulation: app_time_stats: avg=71.39ms min=15.52ms max=750.04ms count=14
-12-10 10:58:52.160  2596  2628 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$]
-12-10 10:58:52.160  2596  2628 I appium  : Matched 1 element including possible duplicates
-12-10 10:58:52.160  2596  2628 I appium  : 1 element(s) left after deduplication
-12-10 10:58:52.160  2596  2628 I appium  : Caching 1 found element
-12-10 10:58:52.161  2596  2628 I appium  : Cached 1 element
-12-10 10:58:52.163  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[{"ELEMENT":"00000000-0000-0085-ffff-ffff000005cd","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0085-ffff-ffff000005cd"}]}
-12-10 10:58:52.170  2596  2628 I appium  : channel read: GET /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/element/00000000-0000-0085-ffff-ffff000005cd/attribute/displayed
-12-10 10:58:52.170  2596  2628 I appium  : GetElementAttribute command
-12-10 10:58:52.186   563   601 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@eaecd0f
-12-10 10:58:52.560  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:52.560  2596  2628 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$].
-12-10 10:58:52.560  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:52.562  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:52.562  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":"true"}
-12-10 10:58:52.565  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/elements
-12-10 10:58:52.565  2596  2628 I appium  : FindElements command
-12-10 10:58:52.566  2596  2628 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?chatbot-close-btn$")'
-12-10 10:58:52.566  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:52.569  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:52.574  2596  2628 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$]
-12-10 10:58:52.574  2596  2628 I appium  : Matched 1 element including possible duplicates
-12-10 10:58:52.574  2596  2628 I appium  : 1 element(s) left after deduplication
-12-10 10:58:52.574  2596  2628 I appium  : Caching 1 found element
-12-10 10:58:52.575  2596  2628 I appium  : Cached 1 element
-12-10 10:58:52.575  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":[{"ELEMENT":"00000000-0000-0085-ffff-ffff000005cd","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0085-ffff-ffff000005cd"}]}
-12-10 10:58:52.579  2596  2628 I appium  : channel read: GET /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/element/00000000-0000-0085-ffff-ffff000005cd/attribute/displayed
-12-10 10:58:52.579  2596  2628 I appium  : GetElementAttribute command
-12-10 10:58:52.580  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:52.580  2596  2628 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$].
-12-10 10:58:52.581  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:52.582  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:52.583  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":"true"}
-12-10 10:58:52.586  2596  2628 I appium  : channel read: POST /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/element/00000000-0000-0085-ffff-ffff000005cd/click
-12-10 10:58:52.586  2596  2628 I appium  : Click command
-12-10 10:58:52.587  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:52.588  2596  2628 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?chatbot-close-btn$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@163b52; boundsInParent: Rect(0, 0 - 34, 34); boundsInScreen: Rect(272, 37 - 306, 71); packageName: com.orphaai.app; className: android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Close Assistant; tooltipText: null; viewIdResName: chatbot-close-btn; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
-12-10 10:58:52.630  2596  2628 W GestureController: Gestures took longer than expected (41ms >> 16ms), device might be in a busy state.
-12-10 10:58:52.630  2596  2628 I appium  : Waiting up to 10000ms for the device to idle
-12-10 10:58:52.631  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":null}
-12-10 10:58:52.634  2596  2628 I appium  : channel read: GET /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a/screenshot
-12-10 10:58:52.634  2596  2628 I appium  : CaptureScreenshot command
-12-10 10:58:52.635   387   449 D goldfish-address-space: claimShared: Ask to claim region [0x3ff484000 0x3ff54c000]
-12-10 10:58:52.641   563   598 W InputManager-JNI: Input channel object 'a1828da com.orphaai.app/com.orphaai.app.MainActivity (client)' was disposed without first being removed with the input manager!
-12-10 10:58:52.648  2596  2628 I appium  : Got screenshot with resolution: 320x640
-12-10 10:58:52.663  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnXVYVFkbwN87wQRDDp0CSiOIgZgodiO2rrF2t6uua+3q2u3a3V2YWKCACFIijXQz5HTd74/rzo5TDKzFt/f38PDcOfW+59z73pP3HARFUcDBwWmeEL63Ajg4OE0HN2AcnGYMbsA4OM0Y0vd…
-12-10 10:58:52.670  2596  2628 I appium  : channel read: DELETE /session/24f5fe14-59b7-45b4-b7d1-04e39688f15a
-12-10 10:58:52.670  2596  2628 I appium  : DeleteSession command
-12-10 10:58:52.670  2596  2628 I appium  : AppiumResponse: {"sessionId":"24f5fe14-59b7-45b4-b7d1-04e39688f15a","value":null}
-12-10 10:58:52.675  2477  2477 I UnicodeIME: onFinishInput: 
-12-10 10:58:52.675  2477  2477 I UnicodeIME: onStartInput
-12-10 10:58:52.685  2596  2596 I appium  : Stopping ServerInstrumentation
-12-10 10:58:52.685  2596  2596 I appium  : Stopping MJPEG Server
-12-10 10:58:52.686  2596  2617 E appium  : Socket Server failed to open connection.
-12-10 10:58:52.686  2596  2617 E appium  : java.net.SocketException: Socket closed
-12-10 10:58:52.686  2596  2617 E appium  : 	at java.net.PlainSocketImpl.socketAccept(PlainSocketImpl.java:213)
-12-10 10:58:52.686  2596  2617 E appium  : 	at java.net.AbstractPlainSocketImpl.accept(AbstractPlainSocketImpl.java:451)
-12-10 10:58:52.686  2596  2617 E appium  : 	at java.net.ServerSocket.implAccept(ServerSocket.java:547)
-12-10 10:58:52.686  2596  2617 E appium  : 	at java.net.ServerSocket.accept(ServerSocket.java:515)
-12-10 10:58:52.686  2596  2617 E appium  : 	at io.appium.uiautomator2.server.mjpeg.MjpegScreenshotServer.run(MjpegScreenshotServer.java:72)
-12-10 10:58:52.686  2596  2596 I appium  : MJPEG Server stopped
-12-10 10:58:52.687  2596  2596 I appium  : ServerInstrumentation stopped
-12-10 10:58:52.687  2596  2613 I appium  : >>>Entry point finish<<<
-12-10 10:58:52.687  2596  2613 I TestRunner: finished: startServer(io.appium.uiautomator2.server.test.AppiumUiAutomator2Server)
-12-10 10:58:52.690  2596  2613 I TestRunner: run finished: 1 tests, 0 failed, 0 ignored
-12-10 10:58:52.704   563   563 D BatterySaverPolicy: accessibility changed to false, updating policy.
-12-10 10:58:52.709   563   993 I ActivityManager: Force stopping io.appium.uiautomator2.server appid=10108 user=0: finished inst
-12-10 10:58:52.709   563   993 I ActivityManager: Killing 2596:io.appium.uiautomator2.server/u0a108 (adj 0): stop io.appium.uiautomator2.server due to finished inst
-12-10 10:58:52.712  2578  2578 I app_process: System.exit called, status: 0
-12-10 10:58:52.715  2578  2578 I AndroidRuntime: VM exiting with result code 0.
-12-10 10:58:52.738   563  1417 V ActivityManager: Got obituary of 2596:io.appium.uiautomator2.server
-12-10 10:58:52.937     0     0 I binder  : undelivered TRANSACTION_COMPLETE
-12-10 10:58:52.940     0     0 I binder  : undelivered transaction 2060958, process died.
-12-10 10:58:52.739   367   367 I Zygote  : Process 2596 exited due to signal 9 (Killed)
-12-10 10:58:52.754   563   614 I libprocessgroup: Successfully killed process cgroup uid 10108 pid 2596 in 43ms
-12-10 10:58:52.756   563   598 I ActivityManager: Force stopping io.appium.uiautomator2.server appid=10108 user=0: from pid 3260
-12-10 10:58:52.757   563   992 I ActivityManager: Force stopping io.appium.uiautomator2.server.test appid=10107 user=0: from pid 3261
-12-10 10:58:52.760  1022  1022 D CarrierSvcBindHelper: No carrier app for: 0
-12-10 10:58:52.761  1022  1022 D CarrierSvcBindHelper: No carrier app for: 0
-12-10 10:58:53.032     0     0 I logd    : logdr: UID=2000 GID=2000 PID=3286 n tail=180 logMask=99 pid=0 start=0ns deadline=0ns
+12-10 11:42:32.676   559   868 I ActivityManager: Force stopping io.appium.uiautomator2.server appid=10108 user=0: finished inst
+12-10 11:42:32.678   559   868 I ActivityManager: Killing 2586:io.appium.uiautomator2.server/u0a108 (adj 0): stop io.appium.uiautomator2.server due to finished inst
+12-10 11:42:32.683   559   868 W ProcessStats: Tracking association SourceState{83134f8 system/1000 BTopFgs #797} whose proc state 2 is better than process ProcessState{ae74dd1 io.appium.settings/10106 pkg=io.appium.settings} proc state 3 (2 skipped)
+12-10 11:42:32.686  2568  2568 I app_process: System.exit called, status: 0
+12-10 11:42:32.686  2568  2568 I AndroidRuntime: VM exiting with result code 0.
+12-10 11:42:32.698  2461  2461 I UnicodeIME: onFinishInput: 
+12-10 11:42:32.698  2461  2461 I UnicodeIME: onStartInput
+12-10 11:42:32.708   559   559 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-10 11:42:32.726   559   610 I libprocessgroup: Successfully killed process cgroup uid 10108 pid 2586 in 42ms
+12-10 11:42:32.936     0     0 I binder  : undelivered TRANSACTION_COMPLETE
+12-10 11:42:32.939     0     0 I binder  : undelivered transaction 2655589, process died.
+12-10 11:42:32.733   559   869 V ActivityManager: Got obituary of 2586:io.appium.uiautomator2.server
+12-10 11:42:32.737   368   368 I Zygote  : Process 2586 exited due to signal 9 (Killed)
+12-10 11:42:32.744   559   935 I ActivityManager: Force stopping io.appium.uiautomator2.server appid=10108 user=0: from pid 3158
+12-10 11:42:32.748  1015  1015 D CarrierSvcBindHelper: No carrier app for: 0
+12-10 11:42:32.751   559   731 I ActivityManager: Force stopping io.appium.uiautomator2.server.test appid=10107 user=0: from pid 3162
+12-10 11:42:32.753  1015  1015 D CarrierSvcBindHelper: No carrier app for: 0
+12-10 11:42:33.050     0     0 I logd    : logdr: UID=2000 GID=2000 PID=3185 n tail=180 logMask=99 pid=0 start=0ns deadline=0ns

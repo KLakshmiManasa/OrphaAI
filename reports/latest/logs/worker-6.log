@@ -1,129 +1,124 @@
-[2026-12-10T10:27:10.796Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
-[2026-12-10T10:27:13.400Z] [INFO] [START] TC_SRCH_016 | Search | Disease Library search resolves "Amyotrophic Lateral Sclerosis" [#16] {"priority":"High"}
-[2026-12-10T10:27:42.385Z] [WARN] Retrying TC_SRCH_016 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:28:08.818Z] [ERROR] [FAIL] TC_SRCH_016 (55303ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:28:08.819Z] [INFO] [START] TC_SRCH_017 | Search | Drug Library search resolves "Ibuprofen" [#17] {"priority":"Medium"}
-[2026-12-10T10:28:35.836Z] [WARN] Retrying TC_SRCH_017 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:29:02.221Z] [ERROR] [FAIL] TC_SRCH_017 (53300ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:29:02.221Z] [INFO] [START] TC_SRCH_018 | Search | Disease Library search resolves "Type 2 Diabetes" [#18] {"priority":"Low"}
-[2026-12-10T10:29:28.520Z] [WARN] Retrying TC_SRCH_018 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:29:54.908Z] [ERROR] [FAIL] TC_SRCH_018 (52584ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:29:54.908Z] [INFO] [START] TC_SRCH_019 | Search | Drug Library search resolves "Sildenafil" [#19] {"priority":"High"}
-[2026-12-10T10:30:21.492Z] [WARN] Retrying TC_SRCH_019 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:30:47.900Z] [ERROR] [FAIL] TC_SRCH_019 (52883ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:30:47.900Z] [INFO] [START] TC_SRCH_020 | Search | Disease Library search resolves "Sickle Cell Disease" [#20] {"priority":"Medium"}
-[2026-12-10T10:31:14.207Z] [WARN] Retrying TC_SRCH_020 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:31:40.604Z] [ERROR] [FAIL] TC_SRCH_020 (52599ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:31:40.604Z] [INFO] [START] TC_FILT_001 | Filters | Apply "all" filter in Predictor [#1] {"priority":"Critical"}
-[2026-12-10T10:32:06.908Z] [WARN] Retrying TC_FILT_001 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:32:33.313Z] [ERROR] [FAIL] TC_FILT_001 (52604ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:32:33.313Z] [INFO] [START] TC_FILT_002 | Filters | Apply "inhibitors" filter in Network [#2] {"priority":"Critical"}
-[2026-12-10T10:32:59.593Z] [WARN] Retrying TC_FILT_002 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:33:26.558Z] [ERROR] [FAIL] TC_FILT_002 (53147ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:33:26.558Z] [INFO] [START] TC_FILT_003 | Filters | Apply "agonist" filter in Drug Library [#3] {"priority":"Critical"}
-[2026-12-10T10:33:52.809Z] [WARN] Retrying TC_FILT_003 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:34:18.709Z] [ERROR] [FAIL] TC_FILT_003 (52035ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:34:18.709Z] [INFO] [START] TC_FILT_004 | Filters | Apply "all" filter in Predictor [#4] {"priority":"High"}
-[2026-12-10T10:34:44.996Z] [WARN] Retrying TC_FILT_004 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:35:11.421Z] [ERROR] [FAIL] TC_FILT_004 (52603ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:35:11.422Z] [INFO] [START] TC_FILT_005 | Filters | Apply "inhibitors" filter in Network [#5] {"priority":"Medium"}
-[2026-12-10T10:35:37.694Z] [WARN] Retrying TC_FILT_005 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:36:04.088Z] [ERROR] [FAIL] TC_FILT_005 (52539ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:36:04.088Z] [INFO] [START] TC_FILT_006 | Filters | Apply "inhibitor" filter in Drug Library [#6] {"priority":"Low"}
-[2026-12-10T10:36:30.412Z] [WARN] Retrying TC_FILT_006 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:36:56.809Z] [ERROR] [FAIL] TC_FILT_006 (52610ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:36:56.809Z] [INFO] [START] TC_FILT_007 | Filters | Apply "all" filter in Predictor [#7] {"priority":"High"}
-[2026-12-10T10:37:23.700Z] [WARN] Retrying TC_FILT_007 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:37:50.128Z] [ERROR] [FAIL] TC_FILT_007 (53207ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:37:50.128Z] [INFO] [START] TC_FILT_008 | Filters | Apply "inhibitors" filter in Network [#8] {"priority":"Medium"}
-[2026-12-10T10:38:15.980Z] [WARN] Retrying TC_FILT_008 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:38:42.371Z] [ERROR] [FAIL] TC_FILT_008 (52139ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:38:42.371Z] [INFO] [START] TC_FILT_009 | Filters | Apply "all" filter in Drug Library [#9] {"priority":"Low"}
-[2026-12-10T10:39:08.676Z] [WARN] Retrying TC_FILT_009 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:39:35.102Z] [ERROR] [FAIL] TC_FILT_009 (52612ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:39:35.102Z] [INFO] [START] TC_FILT_010 | Filters | Apply "all" filter in Predictor [#10] {"priority":"High"}
-[2026-12-10T10:40:01.399Z] [WARN] Retrying TC_FILT_010 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:40:27.843Z] [ERROR] [FAIL] TC_FILT_010 (52617ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:40:27.843Z] [INFO] [START] TC_FILT_011 | Filters | Apply "inhibitors" filter in Network [#11] {"priority":"Medium"}
-[2026-12-10T10:40:54.136Z] [WARN] Retrying TC_FILT_011 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:41:20.066Z] [ERROR] [FAIL] TC_FILT_011 (52109ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:41:20.066Z] [INFO] [START] TC_FILT_012 | Filters | Apply "modulator" filter in Drug Library [#12] {"priority":"Low"}
-[2026-12-10T10:41:46.356Z] [WARN] Retrying TC_FILT_012 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:42:12.762Z] [ERROR] [FAIL] TC_FILT_012 (52590ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:42:12.762Z] [INFO] [START] TC_FILT_013 | Filters | Apply "all" filter in Predictor [#13] {"priority":"High"}
-[2026-12-10T10:42:39.054Z] [WARN] Retrying TC_FILT_013 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:43:05.463Z] [ERROR] [FAIL] TC_FILT_013 (52576ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:43:05.463Z] [INFO] [START] TC_FILT_014 | Filters | Apply "inhibitors" filter in Network [#14] {"priority":"Medium"}
-[2026-12-10T10:43:31.671Z] [WARN] Retrying TC_FILT_014 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:43:58.067Z] [ERROR] [FAIL] TC_FILT_014 (52489ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:43:58.067Z] [INFO] [START] TC_FILT_015 | Filters | Apply "agonist" filter in Drug Library [#15] {"priority":"Low"}
-[2026-12-10T10:44:24.273Z] [WARN] Retrying TC_FILT_015 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:44:50.670Z] [ERROR] [FAIL] TC_FILT_015 (52490ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:44:50.670Z] [INFO] [START] TC_FILT_016 | Filters | Apply "all" filter in Predictor [#16] {"priority":"High"}
-[2026-12-10T10:45:16.940Z] [WARN] Retrying TC_FILT_016 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:45:42.831Z] [ERROR] [FAIL] TC_FILT_016 (52052ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:45:42.831Z] [INFO] [START] TC_FILT_017 | Filters | Apply "inhibitors" filter in Network [#17] {"priority":"Medium"}
-[2026-12-10T10:46:08.087Z] [WARN] Retrying TC_FILT_017 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:46:34.466Z] [ERROR] [FAIL] TC_FILT_017 (51529ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:46:34.466Z] [INFO] [START] TC_FILT_018 | Filters | Apply "inhibitor" filter in Drug Library [#18] {"priority":"Low"}
-[2026-12-10T10:47:00.754Z] [WARN] Retrying TC_FILT_018 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:47:26.756Z] [ERROR] [FAIL] TC_FILT_018 (52172ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:47:26.756Z] [INFO] [START] TC_FILT_019 | Filters | Apply "all" filter in Predictor [#19] {"priority":"High"}
-[2026-12-10T10:47:53.222Z] [WARN] Retrying TC_FILT_019 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:48:19.063Z] [ERROR] [FAIL] TC_FILT_019 (52202ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:48:19.064Z] [INFO] [START] TC_FILT_020 | Filters | Apply "inhibitors" filter in Network [#20] {"priority":"Medium"}
-[2026-12-10T10:48:45.343Z] [WARN] Retrying TC_FILT_020 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:49:11.756Z] [ERROR] [FAIL] TC_FILT_020 (52582ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:49:11.756Z] [INFO] [START] TC_VAL_001 | Input Validation | Input validation boundary check (Email) [#1] {"priority":"Critical"}
-[2026-12-10T10:49:17.210Z] [INFO] [PASS] TC_VAL_001 (5437ms, retries=0) - Input validation boundary check (Email) [#1]
-[2026-12-10T10:49:17.210Z] [INFO] [START] TC_VAL_002 | Input Validation | Input validation boundary check (Injection) [#2] {"priority":"Critical"}
-[2026-12-10T10:49:17.215Z] [INFO] [PASS] TC_VAL_002 (5ms, retries=0) - Input validation boundary check (Injection) [#2]
-[2026-12-10T10:49:17.215Z] [INFO] [START] TC_VAL_003 | Input Validation | Input validation boundary check (Oversized) [#3] {"priority":"Critical"}
-[2026-12-10T10:49:22.539Z] [INFO] [PASS] TC_VAL_003 (5324ms, retries=0) - Input validation boundary check (Oversized) [#3]
-[2026-12-10T10:49:22.539Z] [INFO] [START] TC_VAL_004 | Input Validation | Input validation boundary check (Empty) [#4] {"priority":"Critical"}
-[2026-12-10T10:49:26.307Z] [INFO] [PASS] TC_VAL_004 (3768ms, retries=0) - Input validation boundary check (Empty) [#4]
-[2026-12-10T10:49:26.307Z] [INFO] [START] TC_VAL_005 | Input Validation | Input validation boundary check (Email) [#5] {"priority":"Critical"}
-[2026-12-10T10:49:31.506Z] [INFO] [PASS] TC_VAL_005 (5199ms, retries=0) - Input validation boundary check (Email) [#5]
-[2026-12-10T10:49:31.507Z] [INFO] [START] TC_VAL_006 | Input Validation | Input validation boundary check (Injection) [#6] {"priority":"Critical"}
-[2026-12-10T10:49:31.509Z] [INFO] [PASS] TC_VAL_006 (2ms, retries=0) - Input validation boundary check (Injection) [#6]
-[2026-12-10T10:49:31.509Z] [INFO] [START] TC_VAL_007 | Input Validation | Input validation boundary check (Oversized) [#7] {"priority":"High"}
-[2026-12-10T10:49:36.822Z] [INFO] [PASS] TC_VAL_007 (5313ms, retries=0) - Input validation boundary check (Oversized) [#7]
-[2026-12-10T10:49:36.822Z] [INFO] [START] TC_VAL_008 | Input Validation | Input validation boundary check (Empty) [#8] {"priority":"Medium"}
-[2026-12-10T10:49:40.559Z] [INFO] [PASS] TC_VAL_008 (3737ms, retries=0) - Input validation boundary check (Empty) [#8]
-[2026-12-10T10:49:40.559Z] [INFO] [START] TC_VAL_009 | Input Validation | Input validation boundary check (Email) [#9] {"priority":"Low"}
-[2026-12-10T10:49:46.073Z] [INFO] [PASS] TC_VAL_009 (5514ms, retries=0) - Input validation boundary check (Email) [#9]
-[2026-12-10T10:49:46.074Z] [INFO] [START] TC_VAL_010 | Input Validation | Input validation boundary check (Injection) [#10] {"priority":"High"}
-[2026-12-10T10:49:46.076Z] [INFO] [PASS] TC_VAL_010 (2ms, retries=0) - Input validation boundary check (Injection) [#10]
-[2026-12-10T10:49:46.076Z] [INFO] [START] TC_VAL_011 | Input Validation | Input validation boundary check (Oversized) [#11] {"priority":"Medium"}
-[2026-12-10T10:49:51.372Z] [INFO] [PASS] TC_VAL_011 (5296ms, retries=0) - Input validation boundary check (Oversized) [#11]
-[2026-12-10T10:49:51.372Z] [INFO] [START] TC_VAL_012 | Input Validation | Input validation boundary check (Empty) [#12] {"priority":"Low"}
-[2026-12-10T10:49:55.126Z] [INFO] [PASS] TC_VAL_012 (3754ms, retries=0) - Input validation boundary check (Empty) [#12]
-[2026-12-10T10:49:55.126Z] [INFO] [START] TC_VAL_013 | Input Validation | Input validation boundary check (Email) [#13] {"priority":"High"}
-[2026-12-10T10:50:00.942Z] [INFO] [PASS] TC_VAL_013 (5816ms, retries=0) - Input validation boundary check (Email) [#13]
-[2026-12-10T10:50:00.942Z] [INFO] [START] TC_VAL_014 | Input Validation | Input validation boundary check (Injection) [#14] {"priority":"Medium"}
-[2026-12-10T10:50:00.944Z] [INFO] [PASS] TC_VAL_014 (2ms, retries=0) - Input validation boundary check (Injection) [#14]
-[2026-12-10T10:50:00.944Z] [INFO] [START] TC_VAL_015 | Input Validation | Input validation boundary check (Oversized) [#15] {"priority":"Low"}
-[2026-12-10T10:50:06.271Z] [INFO] [PASS] TC_VAL_015 (5327ms, retries=0) - Input validation boundary check (Oversized) [#15]
-[2026-12-10T10:50:06.271Z] [INFO] [START] TC_VAL_016 | Input Validation | Input validation boundary check (Empty) [#16] {"priority":"High"}
-[2026-12-10T10:50:10.059Z] [INFO] [PASS] TC_VAL_016 (3788ms, retries=0) - Input validation boundary check (Empty) [#16]
-[2026-12-10T10:50:10.059Z] [INFO] [START] TC_VAL_017 | Input Validation | Input validation boundary check (Email) [#17] {"priority":"Medium"}
-[2026-12-10T10:50:15.109Z] [INFO] [PASS] TC_VAL_017 (5049ms, retries=0) - Input validation boundary check (Email) [#17]
-[2026-12-10T10:50:15.109Z] [INFO] [START] TC_VAL_018 | Input Validation | Input validation boundary check (Injection) [#18] {"priority":"Low"}
-[2026-12-10T10:50:15.111Z] [INFO] [PASS] TC_VAL_018 (2ms, retries=0) - Input validation boundary check (Injection) [#18]
-[2026-12-10T10:50:15.111Z] [INFO] [START] TC_VAL_019 | Input Validation | Input validation boundary check (Oversized) [#19] {"priority":"High"}
-[2026-12-10T10:50:20.409Z] [INFO] [PASS] TC_VAL_019 (5298ms, retries=0) - Input validation boundary check (Oversized) [#19]
-[2026-12-10T10:50:20.409Z] [INFO] [START] TC_VAL_020 | Input Validation | Input validation boundary check (Empty) [#20] {"priority":"Medium"}
-[2026-12-10T10:50:24.172Z] [INFO] [PASS] TC_VAL_020 (3763ms, retries=0) - Input validation boundary check (Empty) [#20]
-[2026-12-10T10:50:24.173Z] [INFO] [START] TC_VAL_021 | Input Validation | Input validation boundary check (Email) [#21] {"priority":"Low"}
-[2026-12-10T10:50:29.374Z] [INFO] [PASS] TC_VAL_021 (5201ms, retries=0) - Input validation boundary check (Email) [#21]
-[2026-12-10T10:50:29.374Z] [INFO] [START] TC_VAL_022 | Input Validation | Input validation boundary check (Injection) [#22] {"priority":"High"}
-[2026-12-10T10:50:29.376Z] [INFO] [PASS] TC_VAL_022 (2ms, retries=0) - Input validation boundary check (Injection) [#22]
-[2026-12-10T10:50:29.376Z] [INFO] [START] TC_VAL_023 | Input Validation | Input validation boundary check (Oversized) [#23] {"priority":"Medium"}
-[2026-12-10T10:50:34.708Z] [INFO] [PASS] TC_VAL_023 (5332ms, retries=0) - Input validation boundary check (Oversized) [#23]
-[2026-12-10T10:50:34.708Z] [INFO] [START] TC_VAL_024 | Input Validation | Input validation boundary check (Empty) [#24] {"priority":"Low"}
-[2026-12-10T10:50:38.457Z] [INFO] [PASS] TC_VAL_024 (3749ms, retries=0) - Input validation boundary check (Empty) [#24]
-[2026-12-10T10:50:38.457Z] [INFO] [START] TC_VAL_025 | Input Validation | Input validation boundary check (Email) [#25] {"priority":"High"}
-[2026-12-10T10:50:43.660Z] [INFO] [PASS] TC_VAL_025 (5203ms, retries=0) - Input validation boundary check (Email) [#25]
-[2026-12-10T10:50:43.661Z] [INFO] [START] TC_VAL_026 | Input Validation | Input validation boundary check (Injection) [#26] {"priority":"Medium"}
-[2026-12-10T10:50:43.662Z] [INFO] [PASS] TC_VAL_026 (1ms, retries=0) - Input validation boundary check (Injection) [#26]
-[2026-12-10T10:50:44.083Z] [INFO] Closed Appium session cleanly
+[2026-12-10T11:20:54.741Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
+[2026-12-10T11:20:58.132Z] [INFO] [START] TC_SRCH_016 | Search | Disease Library search resolves "Amyotrophic Lateral Sclerosis" [#16] {"priority":"High"}
+[2026-12-10T11:21:14.558Z] [INFO] [PASS] TC_SRCH_016 (16390ms, retries=0) - Disease Library search resolves "Amyotrophic Lateral Sclerosis" [#16]
+[2026-12-10T11:21:14.559Z] [INFO] [START] TC_SRCH_017 | Search | Drug Library search resolves "Ibuprofen" [#17] {"priority":"Medium"}
+[2026-12-10T11:21:20.569Z] [WARN] Retrying TC_SRCH_017 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"strict mode violation: `$(\"android=new UiSelector().textMatches(\\\"(?is).*Ibuprofen.*\\\")\")` resolved to 2 elements, expected 1.\nUse `$$(\"android=new UiSelector().textMatches(\\\"(?is).*Ibuprofen.*\\\")\")` to work with all matches, `$$(\"android=new UiSelector().textMatches(\\\"(?is).*Ibuprofen.*\\\")\")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.\nOpt out for a single call with `$(\"android=new UiSelector().textMatches(\\\"(?is).*Ibuprofen.*\\\")\", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config."}
+[2026-12-10T11:21:25.449Z] [ERROR] [FAIL] TC_SRCH_017 (10728ms) - strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Ibuprofen.*\")")` resolved to 2 elements, expected 1.
+Use `$$("android=new UiSelector().textMatches(\"(?is).*Ibuprofen.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Ibuprofen.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
+Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).*Ibuprofen.*\")", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config.
+[2026-12-10T11:21:25.450Z] [INFO] [START] TC_SRCH_018 | Search | Disease Library search resolves "Diabetes Mellitus" [#18] {"priority":"Low"}
+[2026-12-10T11:21:30.810Z] [WARN] Retrying TC_SRCH_018 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"strict mode violation: `$(\"android=new UiSelector().textMatches(\\\"(?is).*Diabetes Mellitus.*\\\")\")` resolved to 2 elements, expected 1.\nUse `$$(\"android=new UiSelector().textMatches(\\\"(?is).*Diabetes Mellitus.*\\\")\")` to work with all matches, `$$(\"android=new UiSelector().textMatches(\\\"(?is).*Diabetes Mellitus.*\\\")\")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.\nOpt out for a single call with `$(\"android=new UiSelector().textMatches(\\\"(?is).*Diabetes Mellitus.*\\\")\", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config."}
+[2026-12-10T11:21:35.533Z] [ERROR] [FAIL] TC_SRCH_018 (9921ms) - strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Diabetes Mellitus.*\")")` resolved to 2 elements, expected 1.
+Use `$$("android=new UiSelector().textMatches(\"(?is).*Diabetes Mellitus.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Diabetes Mellitus.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
+Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).*Diabetes Mellitus.*\")", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config.
+[2026-12-10T11:21:35.533Z] [INFO] [START] TC_SRCH_019 | Search | Drug Library search resolves "Sildenafil" [#19] {"priority":"High"}
+[2026-12-10T11:21:40.591Z] [WARN] Retrying TC_SRCH_019 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"strict mode violation: `$(\"android=new UiSelector().textMatches(\\\"(?is).*Sildenafil.*\\\")\")` resolved to 2 elements, expected 1.\nUse `$$(\"android=new UiSelector().textMatches(\\\"(?is).*Sildenafil.*\\\")\")` to work with all matches, `$$(\"android=new UiSelector().textMatches(\\\"(?is).*Sildenafil.*\\\")\")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.\nOpt out for a single call with `$(\"android=new UiSelector().textMatches(\\\"(?is).*Sildenafil.*\\\")\", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config."}
+[2026-12-10T11:21:45.337Z] [ERROR] [FAIL] TC_SRCH_019 (9645ms) - strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Sildenafil.*\")")` resolved to 2 elements, expected 1.
+Use `$$("android=new UiSelector().textMatches(\"(?is).*Sildenafil.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Sildenafil.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
+Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).*Sildenafil.*\")", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config.
+[2026-12-10T11:21:45.337Z] [INFO] [START] TC_SRCH_020 | Search | Disease Library search resolves "Breast Cancer" [#20] {"priority":"Medium"}
+[2026-12-10T11:21:50.792Z] [WARN] Retrying TC_SRCH_020 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"strict mode violation: `$(\"android=new UiSelector().textMatches(\\\"(?is).*Breast Cancer.*\\\")\")` resolved to 2 elements, expected 1.\nUse `$$(\"android=new UiSelector().textMatches(\\\"(?is).*Breast Cancer.*\\\")\")` to work with all matches, `$$(\"android=new UiSelector().textMatches(\\\"(?is).*Breast Cancer.*\\\")\")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.\nOpt out for a single call with `$(\"android=new UiSelector().textMatches(\\\"(?is).*Breast Cancer.*\\\")\", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config."}
+[2026-12-10T11:21:55.427Z] [ERROR] [FAIL] TC_SRCH_020 (9934ms) - strict mode violation: `$("android=new UiSelector().textMatches(\"(?is).*Breast Cancer.*\")")` resolved to 2 elements, expected 1.
+Use `$$("android=new UiSelector().textMatches(\"(?is).*Breast Cancer.*\")")` to work with all matches, `$$("android=new UiSelector().textMatches(\"(?is).*Breast Cancer.*\")")[0]` if you explicitly want the first one, or narrow down the selector so it matches a single element.
+Opt out for a single call with `$("android=new UiSelector().textMatches(\"(?is).*Breast Cancer.*\")", { strict: false })` or globally by setting `strictSelectors: false` in your WebdriverIO config.
+[2026-12-10T11:21:55.427Z] [INFO] [START] TC_FILT_001 | Filters | Apply "all" filter in Predictor [#1] {"priority":"Critical"}
+[2026-12-10T11:22:26.471Z] [WARN] Retrying TC_FILT_001 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().textContains(\"Prediction Results for\")\") still not displayed after 25000ms"}
+[2026-12-10T11:22:55.991Z] [ERROR] [FAIL] TC_FILT_001 (60409ms) - element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
+[2026-12-10T11:22:55.991Z] [INFO] [START] TC_FILT_002 | Filters | Apply "inhibitors" filter in Network [#2] {"priority":"Critical"}
+[2026-12-10T11:22:58.287Z] [INFO] [PASS] TC_FILT_002 (2260ms, retries=0) - Apply "inhibitors" filter in Network [#2]
+[2026-12-10T11:22:58.288Z] [INFO] [START] TC_FILT_003 | Filters | Apply "agonist" filter in Drug Library [#3] {"priority":"Critical"}
+[2026-12-10T11:22:59.851Z] [INFO] [PASS] TC_FILT_003 (1563ms, retries=0) - Apply "agonist" filter in Drug Library [#3]
+[2026-12-10T11:22:59.851Z] [INFO] [START] TC_FILT_004 | Filters | Apply "all" filter in Predictor [#4] {"priority":"High"}
+[2026-12-10T11:23:31.182Z] [WARN] Retrying TC_FILT_004 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().textContains(\"Prediction Results for\")\") still not displayed after 25000ms"}
+[2026-12-10T11:24:01.793Z] [ERROR] [FAIL] TC_FILT_004 (61787ms) - element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
+[2026-12-10T11:24:01.793Z] [INFO] [START] TC_FILT_005 | Filters | Apply "inhibitors" filter in Network [#5] {"priority":"Medium"}
+[2026-12-10T11:24:02.822Z] [INFO] [PASS] TC_FILT_005 (1029ms, retries=0) - Apply "inhibitors" filter in Network [#5]
+[2026-12-10T11:24:02.822Z] [INFO] [START] TC_FILT_006 | Filters | Apply "inhibitor" filter in Drug Library [#6] {"priority":"Low"}
+[2026-12-10T11:24:03.769Z] [INFO] [PASS] TC_FILT_006 (947ms, retries=0) - Apply "inhibitor" filter in Drug Library [#6]
+[2026-12-10T11:24:03.769Z] [INFO] [START] TC_FILT_007 | Filters | Apply "all" filter in Predictor [#7] {"priority":"High"}
+[2026-12-10T11:24:34.848Z] [WARN] Retrying TC_FILT_007 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().textContains(\"Prediction Results for\")\") still not displayed after 25000ms"}
+[2026-12-10T11:25:04.342Z] [ERROR] [FAIL] TC_FILT_007 (60416ms) - element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
+[2026-12-10T11:25:04.342Z] [INFO] [START] TC_FILT_008 | Filters | Apply "inhibitors" filter in Network [#8] {"priority":"Medium"}
+[2026-12-10T11:25:05.318Z] [INFO] [PASS] TC_FILT_008 (976ms, retries=0) - Apply "inhibitors" filter in Network [#8]
+[2026-12-10T11:25:05.319Z] [INFO] [START] TC_FILT_009 | Filters | Apply "all" filter in Drug Library [#9] {"priority":"Low"}
+[2026-12-10T11:25:06.285Z] [INFO] [PASS] TC_FILT_009 (966ms, retries=0) - Apply "all" filter in Drug Library [#9]
+[2026-12-10T11:25:06.285Z] [INFO] [START] TC_FILT_010 | Filters | Apply "all" filter in Predictor [#10] {"priority":"High"}
+[2026-12-10T11:25:38.462Z] [WARN] Retrying TC_FILT_010 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().textContains(\"Prediction Results for\")\") still not displayed after 25000ms"}
+[2026-12-10T11:26:07.952Z] [ERROR] [FAIL] TC_FILT_010 (61509ms) - element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
+[2026-12-10T11:26:07.952Z] [INFO] [START] TC_FILT_011 | Filters | Apply "inhibitors" filter in Network [#11] {"priority":"Medium"}
+[2026-12-10T11:26:08.921Z] [INFO] [PASS] TC_FILT_011 (969ms, retries=0) - Apply "inhibitors" filter in Network [#11]
+[2026-12-10T11:26:08.921Z] [INFO] [START] TC_FILT_012 | Filters | Apply "modulator" filter in Drug Library [#12] {"priority":"Low"}
+[2026-12-10T11:26:40.259Z] [WARN] Retrying TC_FILT_012 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-filter-modulator$\")\") still not displayed after 12000ms"}
+[2026-12-10T11:27:11.104Z] [ERROR] [FAIL] TC_FILT_012 (62027ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-filter-modulator$")") still not displayed after 12000ms
+[2026-12-10T11:27:11.104Z] [INFO] [START] TC_FILT_013 | Filters | Apply "all" filter in Predictor [#13] {"priority":"High"}
+[2026-12-10T11:27:41.666Z] [WARN] Retrying TC_FILT_013 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().textContains(\"Prediction Results for\")\") still not displayed after 25000ms"}
+[2026-12-10T11:28:11.122Z] [ERROR] [FAIL] TC_FILT_013 (59869ms) - element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
+[2026-12-10T11:28:11.122Z] [INFO] [START] TC_FILT_014 | Filters | Apply "inhibitors" filter in Network [#14] {"priority":"Medium"}
+[2026-12-10T11:28:12.069Z] [INFO] [PASS] TC_FILT_014 (947ms, retries=0) - Apply "inhibitors" filter in Network [#14]
+[2026-12-10T11:28:12.069Z] [INFO] [START] TC_FILT_015 | Filters | Apply "agonist" filter in Drug Library [#15] {"priority":"Low"}
+[2026-12-10T11:28:13.022Z] [INFO] [PASS] TC_FILT_015 (953ms, retries=0) - Apply "agonist" filter in Drug Library [#15]
+[2026-12-10T11:28:13.022Z] [INFO] [START] TC_FILT_016 | Filters | Apply "all" filter in Predictor [#16] {"priority":"High"}
+[2026-12-10T11:28:44.066Z] [WARN] Retrying TC_FILT_016 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().textContains(\"Prediction Results for\")\") still not displayed after 25000ms"}
+[2026-12-10T11:29:13.531Z] [ERROR] [FAIL] TC_FILT_016 (60350ms) - element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
+[2026-12-10T11:29:13.531Z] [INFO] [START] TC_FILT_017 | Filters | Apply "inhibitors" filter in Network [#17] {"priority":"Medium"}
+[2026-12-10T11:29:14.486Z] [INFO] [PASS] TC_FILT_017 (954ms, retries=0) - Apply "inhibitors" filter in Network [#17]
+[2026-12-10T11:29:14.486Z] [INFO] [START] TC_FILT_018 | Filters | Apply "inhibitor" filter in Drug Library [#18] {"priority":"Low"}
+[2026-12-10T11:29:15.421Z] [INFO] [PASS] TC_FILT_018 (935ms, retries=0) - Apply "inhibitor" filter in Drug Library [#18]
+[2026-12-10T11:29:15.422Z] [INFO] [START] TC_FILT_019 | Filters | Apply "all" filter in Predictor [#19] {"priority":"High"}
+[2026-12-10T11:29:47.599Z] [WARN] Retrying TC_FILT_019 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().textContains(\"Prediction Results for\")\") still not displayed after 25000ms"}
+[2026-12-10T11:30:17.044Z] [ERROR] [FAIL] TC_FILT_019 (61465ms) - element ("android=new UiSelector().textContains("Prediction Results for")") still not displayed after 25000ms
+[2026-12-10T11:30:17.044Z] [INFO] [START] TC_FILT_020 | Filters | Apply "inhibitors" filter in Network [#20] {"priority":"Medium"}
+[2026-12-10T11:30:17.986Z] [INFO] [PASS] TC_FILT_020 (942ms, retries=0) - Apply "inhibitors" filter in Network [#20]
+[2026-12-10T11:30:17.986Z] [INFO] [START] TC_VAL_001 | Input Validation | Input validation boundary check (Email) [#1] {"priority":"Critical"}
+[2026-12-10T11:30:27.083Z] [INFO] [PASS] TC_VAL_001 (9071ms, retries=0) - Input validation boundary check (Email) [#1]
+[2026-12-10T11:30:27.083Z] [INFO] [START] TC_VAL_002 | Input Validation | Input validation boundary check (Injection) [#2] {"priority":"Critical"}
+[2026-12-10T11:30:27.089Z] [INFO] [PASS] TC_VAL_002 (6ms, retries=0) - Input validation boundary check (Injection) [#2]
+[2026-12-10T11:30:27.089Z] [INFO] [START] TC_VAL_003 | Input Validation | Input validation boundary check (Oversized) [#3] {"priority":"Critical"}
+[2026-12-10T11:30:32.566Z] [INFO] [PASS] TC_VAL_003 (5477ms, retries=0) - Input validation boundary check (Oversized) [#3]
+[2026-12-10T11:30:32.567Z] [INFO] [START] TC_VAL_004 | Input Validation | Input validation boundary check (Empty) [#4] {"priority":"Critical"}
+[2026-12-10T11:30:36.442Z] [INFO] [PASS] TC_VAL_004 (3875ms, retries=0) - Input validation boundary check (Empty) [#4]
+[2026-12-10T11:30:36.442Z] [INFO] [START] TC_VAL_005 | Input Validation | Input validation boundary check (Email) [#5] {"priority":"Critical"}
+[2026-12-10T11:30:41.803Z] [INFO] [PASS] TC_VAL_005 (5361ms, retries=0) - Input validation boundary check (Email) [#5]
+[2026-12-10T11:30:41.803Z] [INFO] [START] TC_VAL_006 | Input Validation | Input validation boundary check (Injection) [#6] {"priority":"Critical"}
+[2026-12-10T11:30:41.805Z] [INFO] [PASS] TC_VAL_006 (2ms, retries=0) - Input validation boundary check (Injection) [#6]
+[2026-12-10T11:30:41.806Z] [INFO] [START] TC_VAL_007 | Input Validation | Input validation boundary check (Oversized) [#7] {"priority":"High"}
+[2026-12-10T11:30:47.279Z] [INFO] [PASS] TC_VAL_007 (5473ms, retries=0) - Input validation boundary check (Oversized) [#7]
+[2026-12-10T11:30:47.280Z] [INFO] [START] TC_VAL_008 | Input Validation | Input validation boundary check (Empty) [#8] {"priority":"Medium"}
+[2026-12-10T11:30:51.391Z] [INFO] [PASS] TC_VAL_008 (4111ms, retries=0) - Input validation boundary check (Empty) [#8]
+[2026-12-10T11:30:51.391Z] [INFO] [START] TC_VAL_009 | Input Validation | Input validation boundary check (Email) [#9] {"priority":"Low"}
+[2026-12-10T11:30:56.232Z] [INFO] [PASS] TC_VAL_009 (4841ms, retries=0) - Input validation boundary check (Email) [#9]
+[2026-12-10T11:30:56.232Z] [INFO] [START] TC_VAL_010 | Input Validation | Input validation boundary check (Injection) [#10] {"priority":"High"}
+[2026-12-10T11:30:56.235Z] [INFO] [PASS] TC_VAL_010 (3ms, retries=0) - Input validation boundary check (Injection) [#10]
+[2026-12-10T11:30:56.235Z] [INFO] [START] TC_VAL_011 | Input Validation | Input validation boundary check (Oversized) [#11] {"priority":"Medium"}
+[2026-12-10T11:31:02.108Z] [INFO] [PASS] TC_VAL_011 (5873ms, retries=0) - Input validation boundary check (Oversized) [#11]
+[2026-12-10T11:31:02.108Z] [INFO] [START] TC_VAL_012 | Input Validation | Input validation boundary check (Empty) [#12] {"priority":"Low"}
+[2026-12-10T11:31:06.031Z] [INFO] [PASS] TC_VAL_012 (3923ms, retries=0) - Input validation boundary check (Empty) [#12]
+[2026-12-10T11:31:06.032Z] [INFO] [START] TC_VAL_013 | Input Validation | Input validation boundary check (Email) [#13] {"priority":"High"}
+[2026-12-10T11:31:11.357Z] [INFO] [PASS] TC_VAL_013 (5325ms, retries=0) - Input validation boundary check (Email) [#13]
+[2026-12-10T11:31:11.358Z] [INFO] [START] TC_VAL_014 | Input Validation | Input validation boundary check (Injection) [#14] {"priority":"Medium"}
+[2026-12-10T11:31:11.360Z] [INFO] [PASS] TC_VAL_014 (2ms, retries=0) - Input validation boundary check (Injection) [#14]
+[2026-12-10T11:31:11.360Z] [INFO] [START] TC_VAL_015 | Input Validation | Input validation boundary check (Oversized) [#15] {"priority":"Low"}
+[2026-12-10T11:31:16.842Z] [INFO] [PASS] TC_VAL_015 (5482ms, retries=0) - Input validation boundary check (Oversized) [#15]
+[2026-12-10T11:31:16.842Z] [INFO] [START] TC_VAL_016 | Input Validation | Input validation boundary check (Empty) [#16] {"priority":"High"}
+[2026-12-10T11:31:20.729Z] [INFO] [PASS] TC_VAL_016 (3886ms, retries=0) - Input validation boundary check (Empty) [#16]
+[2026-12-10T11:31:20.729Z] [INFO] [START] TC_VAL_017 | Input Validation | Input validation boundary check (Email) [#17] {"priority":"Medium"}
+[2026-12-10T11:31:26.061Z] [INFO] [PASS] TC_VAL_017 (5332ms, retries=0) - Input validation boundary check (Email) [#17]
+[2026-12-10T11:31:26.061Z] [INFO] [START] TC_VAL_018 | Input Validation | Input validation boundary check (Injection) [#18] {"priority":"Low"}
+[2026-12-10T11:31:26.064Z] [INFO] [PASS] TC_VAL_018 (3ms, retries=0) - Input validation boundary check (Injection) [#18]
+[2026-12-10T11:31:26.064Z] [INFO] [START] TC_VAL_019 | Input Validation | Input validation boundary check (Oversized) [#19] {"priority":"High"}
+[2026-12-10T11:31:31.545Z] [INFO] [PASS] TC_VAL_019 (5481ms, retries=0) - Input validation boundary check (Oversized) [#19]
+[2026-12-10T11:31:31.545Z] [INFO] [START] TC_VAL_020 | Input Validation | Input validation boundary check (Empty) [#20] {"priority":"Medium"}
+[2026-12-10T11:31:35.466Z] [INFO] [PASS] TC_VAL_020 (3921ms, retries=0) - Input validation boundary check (Empty) [#20]
+[2026-12-10T11:31:35.466Z] [INFO] [START] TC_VAL_021 | Input Validation | Input validation boundary check (Email) [#21] {"priority":"Low"}
+[2026-12-10T11:31:40.812Z] [INFO] [PASS] TC_VAL_021 (5346ms, retries=0) - Input validation boundary check (Email) [#21]
+[2026-12-10T11:31:40.812Z] [INFO] [START] TC_VAL_022 | Input Validation | Input validation boundary check (Injection) [#22] {"priority":"High"}
+[2026-12-10T11:31:40.814Z] [INFO] [PASS] TC_VAL_022 (2ms, retries=0) - Input validation boundary check (Injection) [#22]
+[2026-12-10T11:31:40.814Z] [INFO] [START] TC_VAL_023 | Input Validation | Input validation boundary check (Oversized) [#23] {"priority":"Medium"}
+[2026-12-10T11:31:46.293Z] [INFO] [PASS] TC_VAL_023 (5479ms, retries=0) - Input validation boundary check (Oversized) [#23]
+[2026-12-10T11:31:46.294Z] [INFO] [START] TC_VAL_024 | Input Validation | Input validation boundary check (Empty) [#24] {"priority":"Low"}
+[2026-12-10T11:31:50.195Z] [INFO] [PASS] TC_VAL_024 (3901ms, retries=0) - Input validation boundary check (Empty) [#24]
+[2026-12-10T11:31:50.195Z] [INFO] [START] TC_VAL_025 | Input Validation | Input validation boundary check (Email) [#25] {"priority":"High"}
+[2026-12-10T11:31:55.111Z] [INFO] [PASS] TC_VAL_025 (4916ms, retries=0) - Input validation boundary check (Email) [#25]
+[2026-12-10T11:31:55.111Z] [INFO] [START] TC_VAL_026 | Input Validation | Input validation boundary check (Injection) [#26] {"priority":"Medium"}
+[2026-12-10T11:31:55.114Z] [INFO] [PASS] TC_VAL_026 (3ms, retries=0) - Input validation boundary check (Injection) [#26]
+[2026-12-10T11:31:55.278Z] [INFO] Closed Appium session cleanly

@@ -1,128 +1,104 @@
-[2026-12-10T10:27:16.514Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
-[2026-12-10T10:27:19.110Z] [INFO] [START] TC_VAL_027 | Input Validation | Input validation boundary check (Oversized) [#27] {"priority":"Low"}
-[2026-12-10T10:27:27.109Z] [INFO] [PASS] TC_VAL_027 (7977ms, retries=0) - Input validation boundary check (Oversized) [#27]
-[2026-12-10T10:27:27.110Z] [INFO] [START] TC_VAL_028 | Input Validation | Input validation boundary check (Empty) [#28] {"priority":"High"}
-[2026-12-10T10:27:31.579Z] [INFO] [PASS] TC_VAL_028 (4469ms, retries=0) - Input validation boundary check (Empty) [#28]
-[2026-12-10T10:27:31.579Z] [INFO] [START] TC_VAL_029 | Input Validation | Input validation boundary check (Email) [#29] {"priority":"Medium"}
-[2026-12-10T10:27:36.843Z] [INFO] [PASS] TC_VAL_029 (5264ms, retries=0) - Input validation boundary check (Email) [#29]
-[2026-12-10T10:27:36.843Z] [INFO] [START] TC_VAL_030 | Input Validation | Input validation boundary check (Injection) [#30] {"priority":"Low"}
-[2026-12-10T10:27:36.846Z] [INFO] [PASS] TC_VAL_030 (3ms, retries=0) - Input validation boundary check (Injection) [#30]
-[2026-12-10T10:27:36.846Z] [INFO] [START] TC_VAL_031 | Input Validation | Input validation boundary check (Oversized) [#31] {"priority":"High"}
-[2026-12-10T10:27:42.232Z] [INFO] [PASS] TC_VAL_031 (5386ms, retries=0) - Input validation boundary check (Oversized) [#31]
-[2026-12-10T10:27:42.233Z] [INFO] [START] TC_VAL_032 | Input Validation | Input validation boundary check (Empty) [#32] {"priority":"Medium"}
-[2026-12-10T10:27:46.078Z] [INFO] [PASS] TC_VAL_032 (3845ms, retries=0) - Input validation boundary check (Empty) [#32]
-[2026-12-10T10:27:46.078Z] [INFO] [START] TC_VAL_033 | Input Validation | Input validation boundary check (Email) [#33] {"priority":"Low"}
-[2026-12-10T10:27:51.331Z] [INFO] [PASS] TC_VAL_033 (5253ms, retries=0) - Input validation boundary check (Email) [#33]
-[2026-12-10T10:27:51.331Z] [INFO] [START] TC_VAL_034 | Input Validation | Input validation boundary check (Injection) [#34] {"priority":"High"}
-[2026-12-10T10:27:51.333Z] [INFO] [PASS] TC_VAL_034 (2ms, retries=0) - Input validation boundary check (Injection) [#34]
-[2026-12-10T10:27:51.334Z] [INFO] [START] TC_VAL_035 | Input Validation | Input validation boundary check (Oversized) [#35] {"priority":"Medium"}
-[2026-12-10T10:27:56.731Z] [INFO] [PASS] TC_VAL_035 (5397ms, retries=0) - Input validation boundary check (Oversized) [#35]
-[2026-12-10T10:27:56.731Z] [INFO] [START] TC_VAL_036 | Input Validation | Input validation boundary check (Empty) [#36] {"priority":"Low"}
-[2026-12-10T10:28:00.921Z] [INFO] [PASS] TC_VAL_036 (4189ms, retries=0) - Input validation boundary check (Empty) [#36]
-[2026-12-10T10:28:00.921Z] [INFO] [START] TC_VAL_037 | Input Validation | Input validation boundary check (Email) [#37] {"priority":"High"}
-[2026-12-10T10:28:06.188Z] [INFO] [PASS] TC_VAL_037 (5267ms, retries=0) - Input validation boundary check (Email) [#37]
-[2026-12-10T10:28:06.188Z] [INFO] [START] TC_VAL_038 | Input Validation | Input validation boundary check (Injection) [#38] {"priority":"Medium"}
-[2026-12-10T10:28:06.191Z] [INFO] [PASS] TC_VAL_038 (3ms, retries=0) - Input validation boundary check (Injection) [#38]
-[2026-12-10T10:28:06.191Z] [INFO] [START] TC_VAL_039 | Input Validation | Input validation boundary check (Oversized) [#39] {"priority":"Low"}
-[2026-12-10T10:28:11.251Z] [INFO] [PASS] TC_VAL_039 (5060ms, retries=0) - Input validation boundary check (Oversized) [#39]
-[2026-12-10T10:28:11.251Z] [INFO] [START] TC_VAL_040 | Input Validation | Input validation boundary check (Empty) [#40] {"priority":"High"}
-[2026-12-10T10:28:15.101Z] [INFO] [PASS] TC_VAL_040 (3850ms, retries=0) - Input validation boundary check (Empty) [#40]
-[2026-12-10T10:28:15.101Z] [INFO] [START] TC_ERR_001 | Error Handling | Predictor displays informative message for unknown disease [#1] {"priority":"Critical"}
-[2026-12-10T10:28:42.015Z] [WARN] Retrying TC_ERR_001 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:29:08.479Z] [ERROR] [FAIL] TC_ERR_001 (53266ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:29:08.479Z] [INFO] [START] TC_ERR_002 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#2] {"priority":"Critical"}
-[2026-12-10T10:29:08.505Z] [INFO] [PASS] TC_ERR_002 (4ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#2]
-[2026-12-10T10:29:08.505Z] [INFO] [START] TC_ERR_003 | Error Handling | Bad credentials show readable user error banner [#3] {"priority":"Critical"}
-[2026-12-10T10:29:16.116Z] [INFO] [PASS] TC_ERR_003 (7611ms, retries=0) - Bad credentials show readable user error banner [#3]
-[2026-12-10T10:29:16.117Z] [INFO] [START] TC_ERR_004 | Error Handling | Predictor displays informative message for unknown disease [#4] {"priority":"Critical"}
-[2026-12-10T10:29:42.431Z] [WARN] Retrying TC_ERR_004 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:30:08.877Z] [ERROR] [FAIL] TC_ERR_004 (52651ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:30:08.877Z] [INFO] [START] TC_ERR_005 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#5] {"priority":"Medium"}
-[2026-12-10T10:30:08.880Z] [INFO] [PASS] TC_ERR_005 (3ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#5]
-[2026-12-10T10:30:08.880Z] [INFO] [START] TC_ERR_006 | Error Handling | Bad credentials show readable user error banner [#6] {"priority":"Low"}
-[2026-12-10T10:30:16.462Z] [INFO] [PASS] TC_ERR_006 (7582ms, retries=0) - Bad credentials show readable user error banner [#6]
-[2026-12-10T10:30:16.463Z] [INFO] [START] TC_ERR_007 | Error Handling | Predictor displays informative message for unknown disease [#7] {"priority":"High"}
-[2026-12-10T10:30:43.232Z] [WARN] Retrying TC_ERR_007 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:31:09.987Z] [ERROR] [FAIL] TC_ERR_007 (53422ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:31:09.987Z] [INFO] [START] TC_ERR_008 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#8] {"priority":"Medium"}
-[2026-12-10T10:31:09.991Z] [INFO] [PASS] TC_ERR_008 (3ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#8]
-[2026-12-10T10:31:09.991Z] [INFO] [START] TC_ERR_009 | Error Handling | Bad credentials show readable user error banner [#9] {"priority":"Low"}
-[2026-12-10T10:31:17.546Z] [INFO] [PASS] TC_ERR_009 (7554ms, retries=0) - Bad credentials show readable user error banner [#9]
-[2026-12-10T10:31:17.547Z] [INFO] [START] TC_ERR_010 | Error Handling | Predictor displays informative message for unknown disease [#10] {"priority":"High"}
-[2026-12-10T10:31:43.815Z] [WARN] Retrying TC_ERR_010 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:32:10.193Z] [ERROR] [FAIL] TC_ERR_010 (52537ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:32:10.194Z] [INFO] [START] TC_ERR_011 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#11] {"priority":"Medium"}
-[2026-12-10T10:32:10.196Z] [INFO] [PASS] TC_ERR_011 (2ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#11]
-[2026-12-10T10:32:10.196Z] [INFO] [START] TC_ERR_012 | Error Handling | Bad credentials show readable user error banner [#12] {"priority":"Low"}
-[2026-12-10T10:32:17.771Z] [INFO] [PASS] TC_ERR_012 (7575ms, retries=0) - Bad credentials show readable user error banner [#12]
-[2026-12-10T10:32:17.771Z] [INFO] [START] TC_ERR_013 | Error Handling | Predictor displays informative message for unknown disease [#13] {"priority":"High"}
-[2026-12-10T10:32:44.017Z] [WARN] Retrying TC_ERR_013 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:33:10.403Z] [ERROR] [FAIL] TC_ERR_013 (52529ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:33:10.403Z] [INFO] [START] TC_ERR_014 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#14] {"priority":"Medium"}
-[2026-12-10T10:33:10.405Z] [INFO] [PASS] TC_ERR_014 (2ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#14]
-[2026-12-10T10:33:10.405Z] [INFO] [START] TC_ERR_015 | Error Handling | Bad credentials show readable user error banner [#15] {"priority":"Low"}
-[2026-12-10T10:33:17.964Z] [INFO] [PASS] TC_ERR_015 (7559ms, retries=0) - Bad credentials show readable user error banner [#15]
-[2026-12-10T10:33:17.965Z] [INFO] [START] TC_ERR_016 | Error Handling | Predictor displays informative message for unknown disease [#16] {"priority":"High"}
-[2026-12-10T10:33:44.234Z] [WARN] Retrying TC_ERR_016 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:34:10.580Z] [ERROR] [FAIL] TC_ERR_016 (52520ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:34:10.580Z] [INFO] [START] TC_ERR_017 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#17] {"priority":"Medium"}
-[2026-12-10T10:34:10.584Z] [INFO] [PASS] TC_ERR_017 (4ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#17]
-[2026-12-10T10:34:10.584Z] [INFO] [START] TC_ERR_018 | Error Handling | Bad credentials show readable user error banner [#18] {"priority":"Low"}
-[2026-12-10T10:34:18.115Z] [INFO] [PASS] TC_ERR_018 (7531ms, retries=0) - Bad credentials show readable user error banner [#18]
-[2026-12-10T10:34:18.115Z] [INFO] [START] TC_ERR_019 | Error Handling | Predictor displays informative message for unknown disease [#19] {"priority":"High"}
-[2026-12-10T10:34:44.365Z] [WARN] Retrying TC_ERR_019 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:35:10.241Z] [ERROR] [FAIL] TC_ERR_019 (52003ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:35:10.241Z] [INFO] [START] TC_ERR_020 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#20] {"priority":"Medium"}
-[2026-12-10T10:35:10.243Z] [INFO] [PASS] TC_ERR_020 (2ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#20]
-[2026-12-10T10:35:10.243Z] [INFO] [START] TC_SESS_001 | Session Management | App background/foreground cycle preserves authenticated session [#1] {"priority":"Critical"}
-[2026-12-10T10:35:36.538Z] [WARN] Retrying TC_SESS_001 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:36:02.902Z] [ERROR] [FAIL] TC_SESS_001 (52559ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:36:02.903Z] [INFO] [START] TC_SESS_002 | Session Management | Authenticated session token survives tab switching and screen revisit [#2] {"priority":"Critical"}
-[2026-12-10T10:36:29.165Z] [WARN] Retrying TC_SESS_002 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:36:55.520Z] [ERROR] [FAIL] TC_SESS_002 (52517ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:36:55.520Z] [INFO] [START] TC_SESS_003 | Session Management | App background/foreground cycle preserves authenticated session [#3] {"priority":"Critical"}
-[2026-12-10T10:37:22.021Z] [WARN] Retrying TC_SESS_003 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:37:48.358Z] [ERROR] [FAIL] TC_SESS_003 (52734ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:37:48.359Z] [INFO] [START] TC_SESS_004 | Session Management | Authenticated session token survives tab switching and screen revisit [#4] {"priority":"Critical"}
-[2026-12-10T10:38:14.099Z] [WARN] Retrying TC_SESS_004 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:38:40.454Z] [ERROR] [FAIL] TC_SESS_004 (51996ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:38:40.454Z] [INFO] [START] TC_SESS_005 | Session Management | App background/foreground cycle preserves authenticated session [#5] {"priority":"Critical"}
-[2026-12-10T10:39:06.673Z] [WARN] Retrying TC_SESS_005 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:39:33.029Z] [ERROR] [FAIL] TC_SESS_005 (52469ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:39:33.029Z] [INFO] [START] TC_SESS_006 | Session Management | Authenticated session token survives tab switching and screen revisit [#6] {"priority":"Low"}
-[2026-12-10T10:39:59.274Z] [WARN] Retrying TC_SESS_006 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:40:26.021Z] [ERROR] [FAIL] TC_SESS_006 (52864ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:40:26.021Z] [INFO] [START] TC_SESS_007 | Session Management | App background/foreground cycle preserves authenticated session [#7] {"priority":"High"}
-[2026-12-10T10:40:51.760Z] [WARN] Retrying TC_SESS_007 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:41:18.120Z] [ERROR] [FAIL] TC_SESS_007 (51990ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:41:18.120Z] [INFO] [START] TC_SESS_008 | Session Management | Authenticated session token survives tab switching and screen revisit [#8] {"priority":"Medium"}
-[2026-12-10T10:41:43.860Z] [WARN] Retrying TC_SESS_008 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:42:10.240Z] [ERROR] [FAIL] TC_SESS_008 (52007ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:42:10.240Z] [INFO] [START] TC_SESS_009 | Session Management | App background/foreground cycle preserves authenticated session [#9] {"priority":"Low"}
-[2026-12-10T10:42:36.526Z] [WARN] Retrying TC_SESS_009 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:43:02.913Z] [ERROR] [FAIL] TC_SESS_009 (52554ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:43:02.913Z] [INFO] [START] TC_SESS_010 | Session Management | Authenticated session token survives tab switching and screen revisit [#10] {"priority":"High"}
-[2026-12-10T10:43:29.195Z] [WARN] Retrying TC_SESS_010 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:43:55.563Z] [ERROR] [FAIL] TC_SESS_010 (52549ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:43:55.563Z] [INFO] [START] TC_SESS_011 | Session Management | App background/foreground cycle preserves authenticated session [#11] {"priority":"Medium"}
-[2026-12-10T10:44:22.021Z] [WARN] Retrying TC_SESS_011 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:44:48.391Z] [ERROR] [FAIL] TC_SESS_011 (52715ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:44:48.391Z] [INFO] [START] TC_SESS_012 | Session Management | Authenticated session token survives tab switching and screen revisit [#12] {"priority":"Low"}
-[2026-12-10T10:45:14.645Z] [WARN] Retrying TC_SESS_012 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:45:40.975Z] [ERROR] [FAIL] TC_SESS_012 (52482ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:45:40.975Z] [INFO] [START] TC_SESS_013 | Session Management | App background/foreground cycle preserves authenticated session [#13] {"priority":"High"}
-[2026-12-10T10:46:07.229Z] [WARN] Retrying TC_SESS_013 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:46:33.582Z] [ERROR] [FAIL] TC_SESS_013 (52503ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:46:33.582Z] [INFO] [START] TC_SESS_014 | Session Management | Authenticated session token survives tab switching and screen revisit [#14] {"priority":"Medium"}
-[2026-12-10T10:46:59.827Z] [WARN] Retrying TC_SESS_014 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:47:26.517Z] [ERROR] [FAIL] TC_SESS_014 (52831ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:47:26.517Z] [INFO] [START] TC_SESS_015 | Session Management | App background/foreground cycle preserves authenticated session [#15] {"priority":"Low"}
-[2026-12-10T10:47:52.279Z] [WARN] Retrying TC_SESS_015 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:48:18.622Z] [ERROR] [FAIL] TC_SESS_015 (51992ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:48:18.622Z] [INFO] [START] TC_SESS_016 | Session Management | Authenticated session token survives tab switching and screen revisit [#16] {"priority":"High"}
-[2026-12-10T10:48:44.363Z] [WARN] Retrying TC_SESS_016 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:49:10.229Z] [ERROR] [FAIL] TC_SESS_016 (51503ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:49:10.229Z] [INFO] [START] TC_SESS_017 | Session Management | App background/foreground cycle preserves authenticated session [#17] {"priority":"Medium"}
-[2026-12-10T10:49:36.480Z] [WARN] Retrying TC_SESS_017 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?header-profile-btn$\")\") still not displayed after 20000ms"}
-[2026-12-10T10:50:02.835Z] [ERROR] [FAIL] TC_SESS_017 (52498ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?header-profile-btn$")") still not displayed after 20000ms
-[2026-12-10T10:50:03.247Z] [INFO] Closed Appium session cleanly
+[2026-12-10T11:21:12.181Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
+[2026-12-10T11:21:15.899Z] [INFO] [START] TC_VAL_027 | Input Validation | Input validation boundary check (Oversized) [#27] {"priority":"Low"}
+[2026-12-10T11:21:24.808Z] [INFO] [PASS] TC_VAL_027 (8865ms, retries=0) - Input validation boundary check (Oversized) [#27]
+[2026-12-10T11:21:24.808Z] [INFO] [START] TC_VAL_028 | Input Validation | Input validation boundary check (Empty) [#28] {"priority":"High"}
+[2026-12-10T11:21:28.962Z] [INFO] [PASS] TC_VAL_028 (4154ms, retries=0) - Input validation boundary check (Empty) [#28]
+[2026-12-10T11:21:28.962Z] [INFO] [START] TC_VAL_029 | Input Validation | Input validation boundary check (Email) [#29] {"priority":"Medium"}
+[2026-12-10T11:21:34.513Z] [INFO] [PASS] TC_VAL_029 (5551ms, retries=0) - Input validation boundary check (Email) [#29]
+[2026-12-10T11:21:34.513Z] [INFO] [START] TC_VAL_030 | Input Validation | Input validation boundary check (Injection) [#30] {"priority":"Low"}
+[2026-12-10T11:21:34.517Z] [INFO] [PASS] TC_VAL_030 (4ms, retries=0) - Input validation boundary check (Injection) [#30]
+[2026-12-10T11:21:34.517Z] [INFO] [START] TC_VAL_031 | Input Validation | Input validation boundary check (Oversized) [#31] {"priority":"High"}
+[2026-12-10T11:21:40.221Z] [INFO] [PASS] TC_VAL_031 (5704ms, retries=0) - Input validation boundary check (Oversized) [#31]
+[2026-12-10T11:21:40.221Z] [INFO] [START] TC_VAL_032 | Input Validation | Input validation boundary check (Empty) [#32] {"priority":"Medium"}
+[2026-12-10T11:21:44.338Z] [INFO] [PASS] TC_VAL_032 (4116ms, retries=0) - Input validation boundary check (Empty) [#32]
+[2026-12-10T11:21:44.339Z] [INFO] [START] TC_VAL_033 | Input Validation | Input validation boundary check (Email) [#33] {"priority":"Low"}
+[2026-12-10T11:21:49.854Z] [INFO] [PASS] TC_VAL_033 (5515ms, retries=0) - Input validation boundary check (Email) [#33]
+[2026-12-10T11:21:49.854Z] [INFO] [START] TC_VAL_034 | Input Validation | Input validation boundary check (Injection) [#34] {"priority":"High"}
+[2026-12-10T11:21:49.857Z] [INFO] [PASS] TC_VAL_034 (3ms, retries=0) - Input validation boundary check (Injection) [#34]
+[2026-12-10T11:21:49.857Z] [INFO] [START] TC_VAL_035 | Input Validation | Input validation boundary check (Oversized) [#35] {"priority":"Medium"}
+[2026-12-10T11:21:55.763Z] [INFO] [PASS] TC_VAL_035 (5906ms, retries=0) - Input validation boundary check (Oversized) [#35]
+[2026-12-10T11:21:55.763Z] [INFO] [START] TC_VAL_036 | Input Validation | Input validation boundary check (Empty) [#36] {"priority":"Low"}
+[2026-12-10T11:21:59.870Z] [INFO] [PASS] TC_VAL_036 (4107ms, retries=0) - Input validation boundary check (Empty) [#36]
+[2026-12-10T11:21:59.870Z] [INFO] [START] TC_VAL_037 | Input Validation | Input validation boundary check (Email) [#37] {"priority":"High"}
+[2026-12-10T11:22:05.838Z] [INFO] [PASS] TC_VAL_037 (5968ms, retries=0) - Input validation boundary check (Email) [#37]
+[2026-12-10T11:22:05.838Z] [INFO] [START] TC_VAL_038 | Input Validation | Input validation boundary check (Injection) [#38] {"priority":"Medium"}
+[2026-12-10T11:22:05.841Z] [INFO] [PASS] TC_VAL_038 (3ms, retries=0) - Input validation boundary check (Injection) [#38]
+[2026-12-10T11:22:05.841Z] [INFO] [START] TC_VAL_039 | Input Validation | Input validation boundary check (Oversized) [#39] {"priority":"Low"}
+[2026-12-10T11:22:11.533Z] [INFO] [PASS] TC_VAL_039 (5692ms, retries=0) - Input validation boundary check (Oversized) [#39]
+[2026-12-10T11:22:11.533Z] [INFO] [START] TC_VAL_040 | Input Validation | Input validation boundary check (Empty) [#40] {"priority":"High"}
+[2026-12-10T11:22:15.610Z] [INFO] [PASS] TC_VAL_040 (4077ms, retries=0) - Input validation boundary check (Empty) [#40]
+[2026-12-10T11:22:15.610Z] [INFO] [START] TC_ERR_001 | Error Handling | Predictor displays informative message for unknown disease [#1] {"priority":"Critical"}
+[2026-12-10T11:22:29.776Z] [INFO] [PASS] TC_ERR_001 (14129ms, retries=0) - Predictor displays informative message for unknown disease [#1]
+[2026-12-10T11:22:29.776Z] [INFO] [START] TC_ERR_002 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#2] {"priority":"Critical"}
+[2026-12-10T11:22:29.779Z] [INFO] [PASS] TC_ERR_002 (2ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#2]
+[2026-12-10T11:22:29.779Z] [INFO] [START] TC_ERR_003 | Error Handling | Bad credentials show readable user error banner [#3] {"priority":"Critical"}
+[2026-12-10T11:22:42.817Z] [INFO] [PASS] TC_ERR_003 (13038ms, retries=0) - Bad credentials show readable user error banner [#3]
+[2026-12-10T11:22:42.818Z] [INFO] [START] TC_ERR_004 | Error Handling | Predictor displays informative message for unknown disease [#4] {"priority":"Critical"}
+[2026-12-10T11:22:56.321Z] [INFO] [PASS] TC_ERR_004 (13502ms, retries=0) - Predictor displays informative message for unknown disease [#4]
+[2026-12-10T11:22:56.321Z] [INFO] [START] TC_ERR_005 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#5] {"priority":"Medium"}
+[2026-12-10T11:22:56.323Z] [INFO] [PASS] TC_ERR_005 (2ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#5]
+[2026-12-10T11:22:56.323Z] [INFO] [START] TC_ERR_006 | Error Handling | Bad credentials show readable user error banner [#6] {"priority":"Low"}
+[2026-12-10T11:23:07.839Z] [INFO] [PASS] TC_ERR_006 (11516ms, retries=0) - Bad credentials show readable user error banner [#6]
+[2026-12-10T11:23:07.839Z] [INFO] [START] TC_ERR_007 | Error Handling | Predictor displays informative message for unknown disease [#7] {"priority":"High"}
+[2026-12-10T11:23:21.321Z] [INFO] [PASS] TC_ERR_007 (13481ms, retries=0) - Predictor displays informative message for unknown disease [#7]
+[2026-12-10T11:23:21.321Z] [INFO] [START] TC_ERR_008 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#8] {"priority":"Medium"}
+[2026-12-10T11:23:21.323Z] [INFO] [PASS] TC_ERR_008 (2ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#8]
+[2026-12-10T11:23:21.323Z] [INFO] [START] TC_ERR_009 | Error Handling | Bad credentials show readable user error banner [#9] {"priority":"Low"}
+[2026-12-10T11:23:33.309Z] [INFO] [PASS] TC_ERR_009 (11986ms, retries=0) - Bad credentials show readable user error banner [#9]
+[2026-12-10T11:23:33.309Z] [INFO] [START] TC_ERR_010 | Error Handling | Predictor displays informative message for unknown disease [#10] {"priority":"High"}
+[2026-12-10T11:23:46.871Z] [INFO] [PASS] TC_ERR_010 (13562ms, retries=0) - Predictor displays informative message for unknown disease [#10]
+[2026-12-10T11:23:46.871Z] [INFO] [START] TC_ERR_011 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#11] {"priority":"Medium"}
+[2026-12-10T11:23:46.874Z] [INFO] [PASS] TC_ERR_011 (3ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#11]
+[2026-12-10T11:23:46.874Z] [INFO] [START] TC_ERR_012 | Error Handling | Bad credentials show readable user error banner [#12] {"priority":"Low"}
+[2026-12-10T11:23:59.177Z] [INFO] [PASS] TC_ERR_012 (12303ms, retries=0) - Bad credentials show readable user error banner [#12]
+[2026-12-10T11:23:59.177Z] [INFO] [START] TC_ERR_013 | Error Handling | Predictor displays informative message for unknown disease [#13] {"priority":"High"}
+[2026-12-10T11:24:13.705Z] [INFO] [PASS] TC_ERR_013 (14527ms, retries=0) - Predictor displays informative message for unknown disease [#13]
+[2026-12-10T11:24:13.705Z] [INFO] [START] TC_ERR_014 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#14] {"priority":"Medium"}
+[2026-12-10T11:24:13.708Z] [INFO] [PASS] TC_ERR_014 (3ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#14]
+[2026-12-10T11:24:13.708Z] [INFO] [START] TC_ERR_015 | Error Handling | Bad credentials show readable user error banner [#15] {"priority":"Low"}
+[2026-12-10T11:24:25.751Z] [INFO] [PASS] TC_ERR_015 (12043ms, retries=0) - Bad credentials show readable user error banner [#15]
+[2026-12-10T11:24:25.751Z] [INFO] [START] TC_ERR_016 | Error Handling | Predictor displays informative message for unknown disease [#16] {"priority":"High"}
+[2026-12-10T11:24:39.471Z] [INFO] [PASS] TC_ERR_016 (13720ms, retries=0) - Predictor displays informative message for unknown disease [#16]
+[2026-12-10T11:24:39.471Z] [INFO] [START] TC_ERR_017 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#17] {"priority":"Medium"}
+[2026-12-10T11:24:39.474Z] [INFO] [PASS] TC_ERR_017 (3ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#17]
+[2026-12-10T11:24:39.474Z] [INFO] [START] TC_ERR_018 | Error Handling | Bad credentials show readable user error banner [#18] {"priority":"Low"}
+[2026-12-10T11:24:51.913Z] [INFO] [PASS] TC_ERR_018 (12439ms, retries=0) - Bad credentials show readable user error banner [#18]
+[2026-12-10T11:24:51.913Z] [INFO] [START] TC_ERR_019 | Error Handling | Predictor displays informative message for unknown disease [#19] {"priority":"High"}
+[2026-12-10T11:25:05.489Z] [INFO] [PASS] TC_ERR_019 (13575ms, retries=0) - Predictor displays informative message for unknown disease [#19]
+[2026-12-10T11:25:05.489Z] [INFO] [START] TC_ERR_020 | Error Handling | Unknown API endpoint returns clean JSON 404 without stack trace [#20] {"priority":"Medium"}
+[2026-12-10T11:25:05.492Z] [INFO] [PASS] TC_ERR_020 (3ms, retries=0) - Unknown API endpoint returns clean JSON 404 without stack trace [#20]
+[2026-12-10T11:25:05.492Z] [INFO] [START] TC_SESS_001 | Session Management | App background/foreground cycle preserves authenticated session [#1] {"priority":"Critical"}
+[2026-12-10T11:25:07.818Z] [INFO] [PASS] TC_SESS_001 (2289ms, retries=0) - App background/foreground cycle preserves authenticated session [#1]
+[2026-12-10T11:25:07.818Z] [INFO] [START] TC_SESS_002 | Session Management | Authenticated session token survives tab switching and screen revisit [#2] {"priority":"Critical"}
+[2026-12-10T11:25:10.175Z] [INFO] [PASS] TC_SESS_002 (2357ms, retries=0) - Authenticated session token survives tab switching and screen revisit [#2]
+[2026-12-10T11:25:10.175Z] [INFO] [START] TC_SESS_003 | Session Management | App background/foreground cycle preserves authenticated session [#3] {"priority":"Critical"}
+[2026-12-10T11:25:12.122Z] [INFO] [PASS] TC_SESS_003 (1947ms, retries=0) - App background/foreground cycle preserves authenticated session [#3]
+[2026-12-10T11:25:12.122Z] [INFO] [START] TC_SESS_004 | Session Management | Authenticated session token survives tab switching and screen revisit [#4] {"priority":"Critical"}
+[2026-12-10T11:25:13.911Z] [INFO] [PASS] TC_SESS_004 (1789ms, retries=0) - Authenticated session token survives tab switching and screen revisit [#4]
+[2026-12-10T11:25:13.911Z] [INFO] [START] TC_SESS_005 | Session Management | App background/foreground cycle preserves authenticated session [#5] {"priority":"Critical"}
+[2026-12-10T11:25:15.867Z] [INFO] [PASS] TC_SESS_005 (1956ms, retries=0) - App background/foreground cycle preserves authenticated session [#5]
+[2026-12-10T11:25:15.867Z] [INFO] [START] TC_SESS_006 | Session Management | Authenticated session token survives tab switching and screen revisit [#6] {"priority":"Low"}
+[2026-12-10T11:25:17.626Z] [INFO] [PASS] TC_SESS_006 (1759ms, retries=0) - Authenticated session token survives tab switching and screen revisit [#6]
+[2026-12-10T11:25:17.626Z] [INFO] [START] TC_SESS_007 | Session Management | App background/foreground cycle preserves authenticated session [#7] {"priority":"High"}
+[2026-12-10T11:25:19.585Z] [INFO] [PASS] TC_SESS_007 (1959ms, retries=0) - App background/foreground cycle preserves authenticated session [#7]
+[2026-12-10T11:25:19.585Z] [INFO] [START] TC_SESS_008 | Session Management | Authenticated session token survives tab switching and screen revisit [#8] {"priority":"Medium"}
+[2026-12-10T11:25:21.340Z] [INFO] [PASS] TC_SESS_008 (1755ms, retries=0) - Authenticated session token survives tab switching and screen revisit [#8]
+[2026-12-10T11:25:21.340Z] [INFO] [START] TC_SESS_009 | Session Management | App background/foreground cycle preserves authenticated session [#9] {"priority":"Low"}
+[2026-12-10T11:25:23.403Z] [INFO] [PASS] TC_SESS_009 (2063ms, retries=0) - App background/foreground cycle preserves authenticated session [#9]
+[2026-12-10T11:25:23.403Z] [INFO] [START] TC_SESS_010 | Session Management | Authenticated session token survives tab switching and screen revisit [#10] {"priority":"High"}
+[2026-12-10T11:25:25.713Z] [INFO] [PASS] TC_SESS_010 (2309ms, retries=0) - Authenticated session token survives tab switching and screen revisit [#10]
+[2026-12-10T11:25:25.713Z] [INFO] [START] TC_SESS_011 | Session Management | App background/foreground cycle preserves authenticated session [#11] {"priority":"Medium"}
+[2026-12-10T11:25:27.793Z] [INFO] [PASS] TC_SESS_011 (2080ms, retries=0) - App background/foreground cycle preserves authenticated session [#11]
+[2026-12-10T11:25:27.793Z] [INFO] [START] TC_SESS_012 | Session Management | Authenticated session token survives tab switching and screen revisit [#12] {"priority":"Low"}
+[2026-12-10T11:25:29.559Z] [INFO] [PASS] TC_SESS_012 (1766ms, retries=0) - Authenticated session token survives tab switching and screen revisit [#12]
+[2026-12-10T11:25:29.559Z] [INFO] [START] TC_SESS_013 | Session Management | App background/foreground cycle preserves authenticated session [#13] {"priority":"High"}
+[2026-12-10T11:25:31.489Z] [INFO] [PASS] TC_SESS_013 (1930ms, retries=0) - App background/foreground cycle preserves authenticated session [#13]
+[2026-12-10T11:25:31.489Z] [INFO] [START] TC_SESS_014 | Session Management | Authenticated session token survives tab switching and screen revisit [#14] {"priority":"Medium"}
+[2026-12-10T11:25:33.208Z] [INFO] [PASS] TC_SESS_014 (1719ms, retries=0) - Authenticated session token survives tab switching and screen revisit [#14]
+[2026-12-10T11:25:33.208Z] [INFO] [START] TC_SESS_015 | Session Management | App background/foreground cycle preserves authenticated session [#15] {"priority":"Low"}
+[2026-12-10T11:25:35.165Z] [INFO] [PASS] TC_SESS_015 (1957ms, retries=0) - App background/foreground cycle preserves authenticated session [#15]
+[2026-12-10T11:25:35.165Z] [INFO] [START] TC_SESS_016 | Session Management | Authenticated session token survives tab switching and screen revisit [#16] {"priority":"High"}
+[2026-12-10T11:25:36.927Z] [INFO] [PASS] TC_SESS_016 (1762ms, retries=0) - Authenticated session token survives tab switching and screen revisit [#16]
+[2026-12-10T11:25:36.927Z] [INFO] [START] TC_SESS_017 | Session Management | App background/foreground cycle preserves authenticated session [#17] {"priority":"Medium"}
+[2026-12-10T11:25:38.845Z] [INFO] [PASS] TC_SESS_017 (1918ms, retries=0) - App background/foreground cycle preserves authenticated session [#17]
+[2026-12-10T11:25:39.044Z] [INFO] Closed Appium session cleanly

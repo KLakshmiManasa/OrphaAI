@@ -5,64 +5,2035 @@ Database seeded with drugs and diseases.
 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on all addresses (0.0.0.0)
  * Running on http://127.0.0.1:5000
- * Running on http://10.1.1.144:5000
+ * Running on http://10.1.0.210:5000
 [33mPress CTRL+C to quit[0m
-127.0.0.1 - - [10/Dec/2026 10:25:53] "GET /api/v1/health HTTP/1.1" 200 -
-127.0.0.1 - - [10/Dec/2026 10:27:06] "GET /api/v1/meta/stats HTTP/1.1" 200 -
-127.0.0.1 - - [10/Dec/2026 10:27:22] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:27:48] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:28:15] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:28:42] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:29:08] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:29:34] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:30:01] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:30:27] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:30:54] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:31:20] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:31:46] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:32:13] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:32:39] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:33:06] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:33:32] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:33:58] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:34:24] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:34:51] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:35:17] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:35:43] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:36:10] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:36:36] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:37:03] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:37:29] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:37:55] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:38:22] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:38:48] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:39:14] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:39:41] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:40:07] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:40:34] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:40:59] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:41:26] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:41:52] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:42:19] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:42:45] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:43:11] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:43:37] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:44:04] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:44:30] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:44:56] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:45:22] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:45:48] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:46:14] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:46:40] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:47:06] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:47:33] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:47:58] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:48:25] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:48:51] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
-127.0.0.1 - - [10/Dec/2026 10:49:17] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
-127.0.0.1 - - [10/Dec/2026 10:49:31] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
-127.0.0.1 - - [10/Dec/2026 10:49:46] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
-127.0.0.1 - - [10/Dec/2026 10:50:00] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
-127.0.0.1 - - [10/Dec/2026 10:50:15] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
-127.0.0.1 - - [10/Dec/2026 10:50:29] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
-127.0.0.1 - - [10/Dec/2026 10:50:43] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
+127.0.0.1 - - [10/Dec/2026 11:19:29] "GET /api/v1/health HTTP/1.1" 200 -
+[2026-12-10 11:20:56,085] ERROR in app: Exception on /api/v1/meta/stats [GET]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2675, in meta_stats
+    total_records = db.session.query(RepurposingRecord).count()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 3207, in count
+    self._legacy_from_self(col).enable_eagerloads(False).scalar()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2899, in scalar
+    ret = self.one()
+          ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2872, in one
+    return self._iter().one()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records) AS anon_1]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:20:56] "[35m[1mGET /api/v1/meta/stats HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:21:07] "POST /api/v1/auth/login HTTP/1.1" 200 -
+[2026-12-10 11:21:08,101] ERROR in app: Exception on /api/v1/meta/stats [GET]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2675, in meta_stats
+    total_records = db.session.query(RepurposingRecord).count()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 3207, in count
+    self._legacy_from_self(col).enable_eagerloads(False).scalar()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2899, in scalar
+    ret = self.one()
+          ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2872, in one
+    return self._iter().one()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records) AS anon_1]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:21:08] "[35m[1mGET /api/v1/meta/stats HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:21:09] "GET /api/v1/diseases/types HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:21:09] "GET /api/v1/diseases?per_page=60&q= HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:21:13] "GET /api/v1/diseases?per_page=60&q=Amyotrophic%20Lateral%20Sclerosis HTTP/1.1" 200 -
+[11:21:14] SMILES Parse Error: syntax error while parsing: prednisone
+[11:21:14] SMILES Parse Error: check for mistakes around position 2:
+[11:21:14] prednisone
+[11:21:14] ~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'prednisone' for input: 'prednisone'
+[11:21:14] SMILES Parse Error: syntax error while parsing: prednisolone-sodium-phosphate
+[11:21:14] SMILES Parse Error: check for mistakes around position 2:
+[11:21:14] prednisolone-sodium-phosphate
+[11:21:14] ~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'prednisolone-sodium-phosphate' for input: 'prednisolone-sodium-phosphate'
+[11:21:14] SMILES Parse Error: syntax error while parsing: demeclocycline
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] demeclocycline
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'demeclocycline' for input: 'demeclocycline'
+[11:21:14] SMILES Parse Error: syntax error while parsing: methylprednisolone
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] methylprednisolone
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone' for input: 'methylprednisolone'
+[11:21:14] SMILES Parse Error: syntax error while parsing: methylprednisolone-aceponate
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] methylprednisolone-aceponate
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone-aceponate' for input: 'methylprednisolone-aceponate'
+[11:21:14] SMILES Parse Error: syntax error while parsing: methylprednisolone-sodium-succinate
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] methylprednisolone-sodium-succinate
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone-sodium-succinate' for input: 'methylprednisolone-sodium-succinate'
+[11:21:14] SMILES Parse Error: syntax error while parsing: cyclophosphamide
+[11:21:14] SMILES Parse Error: check for mistakes around position 2:
+[11:21:14] cyclophosphamide
+[11:21:14] ~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'cyclophosphamide' for input: 'cyclophosphamide'
+[11:21:14] SMILES Parse Error: syntax error while parsing: dexamethasone
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] dexamethasone
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'dexamethasone' for input: 'dexamethasone'
+[11:21:14] SMILES Parse Error: syntax error while parsing: dexamethasone-acetate
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] dexamethasone-acetate
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'dexamethasone-acetate' for input: 'dexamethasone-acetate'
+[11:21:14] SMILES Parse Error: syntax error while parsing: ceftriaxone
+[11:21:14] SMILES Parse Error: check for mistakes around position 2:
+[11:21:14] ceftriaxone
+[11:21:14] ~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'ceftriaxone' for input: 'ceftriaxone'
+[11:21:14] SMILES Parse Error: syntax error while parsing: inositol-hexanicotinate
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] inositol-hexanicotinate
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'inositol-hexanicotinate' for input: 'inositol-hexanicotinate'
+[11:21:14] SMILES Parse Error: syntax error while parsing: minocycline
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] minocycline
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'minocycline' for input: 'minocycline'
+[11:21:14] SMILES Parse Error: syntax error while parsing: L-glutamine
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] L-glutamine
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'L-glutamine' for input: 'L-glutamine'
+[11:21:14] SMILES Parse Error: syntax error while parsing: cefotaxime
+[11:21:14] SMILES Parse Error: check for mistakes around position 2:
+[11:21:14] cefotaxime
+[11:21:14] ~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'cefotaxime' for input: 'cefotaxime'
+[11:21:14] SMILES Parse Error: syntax error while parsing: ceftizoxim
+[11:21:14] SMILES Parse Error: check for mistakes around position 2:
+[11:21:14] ceftizoxim
+[11:21:14] ~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'ceftizoxim' for input: 'ceftizoxim'
+[11:21:14] SMILES Parse Error: syntax error while parsing: cortisone-acetate
+[11:21:14] SMILES Parse Error: check for mistakes around position 3:
+[11:21:14] cortisone-acetate
+[11:21:14] ~~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'cortisone-acetate' for input: 'cortisone-acetate'
+[11:21:14] SMILES Parse Error: syntax error while parsing: erythromycin
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] erythromycin
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'erythromycin' for input: 'erythromycin'
+[11:21:14] SMILES Parse Error: syntax error while parsing: erythromycin-estolate
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] erythromycin-estolate
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'erythromycin-estolate' for input: 'erythromycin-estolate'
+[11:21:14] SMILES Parse Error: syntax error while parsing: erythromycin-ethylsuccinate
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] erythromycin-ethylsuccinate
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'erythromycin-ethylsuccinate' for input: 'erythromycin-ethylsuccinate'
+[11:21:14] SMILES Parse Error: syntax error while parsing: flucloxacillin
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] flucloxacillin
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'flucloxacillin' for input: 'flucloxacillin'
+[11:21:14] SMILES Parse Error: syntax error while parsing: levofloxacin
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] levofloxacin
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'levofloxacin' for input: 'levofloxacin'
+[11:21:14] SMILES Parse Error: syntax error while parsing: L-arginine
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] L-arginine
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'L-arginine' for input: 'L-arginine'
+[11:21:14] SMILES Parse Error: syntax error while parsing: carmustine
+[11:21:14] SMILES Parse Error: check for mistakes around position 2:
+[11:21:14] carmustine
+[11:21:14] ~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'carmustine' for input: 'carmustine'
+[11:21:14] SMILES Parse Error: syntax error while parsing: cefotetan
+[11:21:14] SMILES Parse Error: check for mistakes around position 2:
+[11:21:14] cefotetan
+[11:21:14] ~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'cefotetan' for input: 'cefotetan'
+[11:21:14] SMILES Parse Error: syntax error while parsing: cefpodoxime
+[11:21:14] SMILES Parse Error: check for mistakes around position 2:
+[11:21:14] cefpodoxime
+[11:21:14] ~^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'cefpodoxime' for input: 'cefpodoxime'
+[11:21:14] SMILES Parse Error: syntax error while parsing: doxorubicin
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] doxorubicin
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'doxorubicin' for input: 'doxorubicin'
+[11:21:14] SMILES Parse Error: syntax error while parsing: hyoscyamine
+[11:21:14] SMILES Parse Error: check for mistakes around position 1:
+[11:21:14] hyoscyamine
+[11:21:14] ^
+[11:21:14] SMILES Parse Error: Failed parsing SMILES 'hyoscyamine' for input: 'hyoscyamine'
+[11:21:15] SMILES Parse Error: syntax error while parsing: ibuprofen
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] ibuprofen
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'ibuprofen' for input: 'ibuprofen'
+[11:21:15] SMILES Parse Error: syntax error while parsing: imatinib
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] imatinib
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'imatinib' for input: 'imatinib'
+[11:21:15] SMILES Parse Error: syntax error while parsing: imipenem
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] imipenem
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'imipenem' for input: 'imipenem'
+[11:21:15] SMILES Parse Error: syntax error while parsing: naproxen
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] naproxen
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'naproxen' for input: 'naproxen'
+[11:21:15] SMILES Parse Error: syntax error while parsing: ofloxacin
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] ofloxacin
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'ofloxacin' for input: 'ofloxacin'
+[11:21:15] SMILES Parse Error: syntax error while parsing: amoxicillin
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] amoxicillin
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'amoxicillin' for input: 'amoxicillin'
+[11:21:15] SMILES Parse Error: syntax error while parsing: cefdinir
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] cefdinir
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'cefdinir' for input: 'cefdinir'
+[11:21:15] SMILES Parse Error: syntax error while parsing: cefoxitin
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] cefoxitin
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'cefoxitin' for input: 'cefoxitin'
+[11:21:15] SMILES Parse Error: syntax error while parsing: cefprozil
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] cefprozil
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'cefprozil' for input: 'cefprozil'
+[11:21:15] SMILES Parse Error: syntax error while parsing: cefradine
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] cefradine
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'cefradine' for input: 'cefradine'
+[11:21:15] SMILES Parse Error: syntax error while parsing: ceftazidime
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] ceftazidime
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'ceftazidime' for input: 'ceftazidime'
+[11:21:15] SMILES Parse Error: syntax error while parsing: chlorthalidone
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] chlorthalidone
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'chlorthalidone' for input: 'chlorthalidone'
+[11:21:15] SMILES Parse Error: syntax error while parsing: clarithromycin
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] clarithromycin
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'clarithromycin' for input: 'clarithromycin'
+[11:21:15] SMILES Parse Error: syntax error while parsing: clindamycin
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] clindamycin
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'clindamycin' for input: 'clindamycin'
+[11:21:15] SMILES Parse Error: syntax error while parsing: gentamycin
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] gentamycin
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'gentamycin' for input: 'gentamycin'
+[11:21:15] SMILES Parse Error: syntax error while parsing: hydrocortisone-phosphate
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] hydrocortisone-phosphate
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'hydrocortisone-phosphate' for input: 'hydrocortisone-phosphate'
+[11:21:15] SMILES Parse Error: syntax error while parsing: hydroflumethiazide
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] hydroflumethiazide
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'hydroflumethiazide' for input: 'hydroflumethiazide'
+[11:21:15] SMILES Parse Error: syntax error while parsing: levosulpiride
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] levosulpiride
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'levosulpiride' for input: 'levosulpiride'
+[11:21:15] SMILES Parse Error: syntax error while parsing: moxalactam
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] moxalactam
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'moxalactam' for input: 'moxalactam'
+[11:21:15] SMILES Parse Error: syntax error while parsing: oxytetracycline
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] oxytetracycline
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'oxytetracycline' for input: 'oxytetracycline'
+[11:21:15] SMILES Parse Error: syntax error while parsing: polythiazide
+[11:21:15] SMILES Parse Error: check for mistakes around position 3:
+[11:21:15] polythiazide
+[11:21:15] ~~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'polythiazide' for input: 'polythiazide'
+[11:21:15] SMILES Parse Error: syntax error while parsing: tetracycline
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] tetracycline
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'tetracycline' for input: 'tetracycline'
+[11:21:15] SMILES Parse Error: syntax error while parsing: tilorone
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] tilorone
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'tilorone' for input: 'tilorone'
+[11:21:15] SMILES Parse Error: syntax error while parsing: aceclofenac
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] aceclofenac
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'aceclofenac' for input: 'aceclofenac'
+[11:21:15] SMILES Parse Error: syntax error while parsing: ampicillin
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] ampicillin
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'ampicillin' for input: 'ampicillin'
+[11:21:15] SMILES Parse Error: syntax error while parsing: aztreonam
+[11:21:15] SMILES Parse Error: check for mistakes around position 1:
+[11:21:15] aztreonam
+[11:21:15] ^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'aztreonam' for input: 'aztreonam'
+[11:21:15] SMILES Parse Error: syntax error while parsing: benzylpenicillin
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] benzylpenicillin
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'benzylpenicillin' for input: 'benzylpenicillin'
+[11:21:15] SMILES Parse Error: syntax error while parsing: cefaclor
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] cefaclor
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'cefaclor' for input: 'cefaclor'
+[11:21:15] SMILES Parse Error: syntax error while parsing: cefazolin
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] cefazolin
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'cefazolin' for input: 'cefazolin'
+[11:21:15] SMILES Parse Error: syntax error while parsing: cefetamet
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] cefetamet
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'cefetamet' for input: 'cefetamet'
+[11:21:15] SMILES Parse Error: syntax error while parsing: cefixime
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] cefixime
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'cefixime' for input: 'cefixime'
+[11:21:15] SMILES Parse Error: syntax error while parsing: cimetidine
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] cimetidine
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'cimetidine' for input: 'cimetidine'
+[11:21:15] SMILES Parse Error: syntax error while parsing: citicoline
+[11:21:15] SMILES Parse Error: check for mistakes around position 2:
+[11:21:15] citicoline
+[11:21:15] ~^
+[11:21:15] SMILES Parse Error: Failed parsing SMILES 'citicoline' for input: 'citicoline'
+127.0.0.1 - - [10/Dec/2026 11:21:15] "GET /api/v1/drugs?per_page=60&q= HTTP/1.1" 200 -
+[11:21:19] SMILES Parse Error: syntax error while parsing: ibuprofen
+[11:21:19] SMILES Parse Error: check for mistakes around position 1:
+[11:21:19] ibuprofen
+[11:21:19] ^
+[11:21:19] SMILES Parse Error: Failed parsing SMILES 'ibuprofen' for input: 'ibuprofen'
+[11:21:19] SMILES Parse Error: syntax error while parsing: ibuprofen-(S)
+[11:21:19] SMILES Parse Error: check for mistakes around position 1:
+[11:21:19] ibuprofen-(S)
+[11:21:19] ^
+[11:21:19] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-(S)' for input: 'ibuprofen-(S)'
+[11:21:19] SMILES Parse Error: syntax error while parsing: ibuprofen-lysine
+[11:21:19] SMILES Parse Error: check for mistakes around position 1:
+[11:21:19] ibuprofen-lysine
+[11:21:19] ^
+[11:21:19] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-lysine' for input: 'ibuprofen-lysine'
+[11:21:19] SMILES Parse Error: syntax error while parsing: ibuprofen-piconol
+[11:21:19] SMILES Parse Error: check for mistakes around position 1:
+[11:21:19] ibuprofen-piconol
+[11:21:19] ^
+[11:21:19] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-piconol' for input: 'ibuprofen-piconol'
+127.0.0.1 - - [10/Dec/2026 11:21:19] "GET /api/v1/drugs?per_page=60&q=Ibuprofen HTTP/1.1" 200 -
+[11:21:24] SMILES Parse Error: syntax error while parsing: ibuprofen
+[11:21:24] SMILES Parse Error: check for mistakes around position 1:
+[11:21:24] ibuprofen
+[11:21:24] ^
+[11:21:24] SMILES Parse Error: Failed parsing SMILES 'ibuprofen' for input: 'ibuprofen'
+[11:21:24] SMILES Parse Error: syntax error while parsing: ibuprofen-(S)
+[11:21:24] SMILES Parse Error: check for mistakes around position 1:
+[11:21:24] ibuprofen-(S)
+[11:21:24] ^
+[11:21:24] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-(S)' for input: 'ibuprofen-(S)'
+[11:21:24] SMILES Parse Error: syntax error while parsing: ibuprofen-lysine
+[11:21:24] SMILES Parse Error: check for mistakes around position 1:
+[11:21:24] ibuprofen-lysine
+[11:21:24] ^
+[11:21:24] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-lysine' for input: 'ibuprofen-lysine'
+[11:21:24] SMILES Parse Error: syntax error while parsing: ibuprofen-piconol
+[11:21:24] SMILES Parse Error: check for mistakes around position 1:
+[11:21:24] ibuprofen-piconol
+[11:21:24] ^
+[11:21:24] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-piconol' for input: 'ibuprofen-piconol'
+127.0.0.1 - - [10/Dec/2026 11:21:24] "GET /api/v1/drugs?per_page=60&q=Ibuprofen HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:21:29] "GET /api/v1/diseases?per_page=60&q=Diabetes%20Mellitus HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:21:34] "GET /api/v1/diseases?per_page=60&q=Diabetes%20Mellitus HTTP/1.1" 200 -
+[11:21:39] SMILES Parse Error: syntax error while parsing: sildenafil
+[11:21:39] SMILES Parse Error: check for mistakes around position 2:
+[11:21:39] sildenafil
+[11:21:39] ~^
+[11:21:39] SMILES Parse Error: Failed parsing SMILES 'sildenafil' for input: 'sildenafil'
+127.0.0.1 - - [10/Dec/2026 11:21:39] "GET /api/v1/drugs?per_page=60&q=Sildenafil HTTP/1.1" 200 -
+[11:21:44] SMILES Parse Error: syntax error while parsing: sildenafil
+[11:21:44] SMILES Parse Error: check for mistakes around position 2:
+[11:21:44] sildenafil
+[11:21:44] ~^
+[11:21:44] SMILES Parse Error: Failed parsing SMILES 'sildenafil' for input: 'sildenafil'
+127.0.0.1 - - [10/Dec/2026 11:21:44] "GET /api/v1/drugs?per_page=60&q=Sildenafil HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:21:49] "GET /api/v1/diseases?per_page=60&q=Breast%20Cancer HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:21:54] "GET /api/v1/diseases?per_page=60&q=Breast%20Cancer HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:21:55] "GET /api/v1/diseases?per_page=100 HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:21:59] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:22:00,321] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:22:00] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:22:29] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:22:30,804] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:22:30] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+[2026-12-10 11:22:56,297] ERROR in app: Exception on /api/v1/network/disease [GET]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_jwt_extended/view_decorators.py", line 170, in decorator
+    return current_app.ensure_sync(fn)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2778, in network_disease
+    success, pred_data, _ = run_repurposing_prediction(target_dis_name, top_n=10)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('alzheimer',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:22:56] "[35m[1mGET /api/v1/network/disease?name=Alzheimer's%20Disease HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:22:56] "GET /api/v1/network/diseases HTTP/1.1" 200 -
+[11:22:56] SMILES Parse Error: syntax error while parsing: prednisone
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] prednisone
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'prednisone' for input: 'prednisone'
+[11:22:56] SMILES Parse Error: syntax error while parsing: prednisolone-sodium-phosphate
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] prednisolone-sodium-phosphate
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'prednisolone-sodium-phosphate' for input: 'prednisolone-sodium-phosphate'
+[11:22:56] SMILES Parse Error: syntax error while parsing: demeclocycline
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] demeclocycline
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'demeclocycline' for input: 'demeclocycline'
+[11:22:56] SMILES Parse Error: syntax error while parsing: methylprednisolone
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] methylprednisolone
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone' for input: 'methylprednisolone'
+[11:22:56] SMILES Parse Error: syntax error while parsing: methylprednisolone-aceponate
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] methylprednisolone-aceponate
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone-aceponate' for input: 'methylprednisolone-aceponate'
+[11:22:56] SMILES Parse Error: syntax error while parsing: methylprednisolone-sodium-succinate
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] methylprednisolone-sodium-succinate
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone-sodium-succinate' for input: 'methylprednisolone-sodium-succinate'
+[11:22:56] SMILES Parse Error: syntax error while parsing: cyclophosphamide
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] cyclophosphamide
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'cyclophosphamide' for input: 'cyclophosphamide'
+[11:22:56] SMILES Parse Error: syntax error while parsing: dexamethasone
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] dexamethasone
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'dexamethasone' for input: 'dexamethasone'
+[11:22:56] SMILES Parse Error: syntax error while parsing: dexamethasone-acetate
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] dexamethasone-acetate
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'dexamethasone-acetate' for input: 'dexamethasone-acetate'
+[11:22:56] SMILES Parse Error: syntax error while parsing: ceftriaxone
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] ceftriaxone
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'ceftriaxone' for input: 'ceftriaxone'
+[11:22:56] SMILES Parse Error: syntax error while parsing: inositol-hexanicotinate
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] inositol-hexanicotinate
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'inositol-hexanicotinate' for input: 'inositol-hexanicotinate'
+[11:22:56] SMILES Parse Error: syntax error while parsing: minocycline
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] minocycline
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'minocycline' for input: 'minocycline'
+[11:22:56] SMILES Parse Error: syntax error while parsing: L-glutamine
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] L-glutamine
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'L-glutamine' for input: 'L-glutamine'
+[11:22:56] SMILES Parse Error: syntax error while parsing: cefotaxime
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] cefotaxime
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'cefotaxime' for input: 'cefotaxime'
+[11:22:56] SMILES Parse Error: syntax error while parsing: ceftizoxim
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] ceftizoxim
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'ceftizoxim' for input: 'ceftizoxim'
+[11:22:56] SMILES Parse Error: syntax error while parsing: cortisone-acetate
+[11:22:56] SMILES Parse Error: check for mistakes around position 3:
+[11:22:56] cortisone-acetate
+[11:22:56] ~~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'cortisone-acetate' for input: 'cortisone-acetate'
+[11:22:56] SMILES Parse Error: syntax error while parsing: erythromycin
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] erythromycin
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'erythromycin' for input: 'erythromycin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: erythromycin-estolate
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] erythromycin-estolate
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'erythromycin-estolate' for input: 'erythromycin-estolate'
+[11:22:56] SMILES Parse Error: syntax error while parsing: erythromycin-ethylsuccinate
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] erythromycin-ethylsuccinate
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'erythromycin-ethylsuccinate' for input: 'erythromycin-ethylsuccinate'
+[11:22:56] SMILES Parse Error: syntax error while parsing: flucloxacillin
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] flucloxacillin
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'flucloxacillin' for input: 'flucloxacillin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: levofloxacin
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] levofloxacin
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'levofloxacin' for input: 'levofloxacin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: L-arginine
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] L-arginine
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'L-arginine' for input: 'L-arginine'
+[11:22:56] SMILES Parse Error: syntax error while parsing: carmustine
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] carmustine
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'carmustine' for input: 'carmustine'
+[11:22:56] SMILES Parse Error: syntax error while parsing: cefotetan
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] cefotetan
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'cefotetan' for input: 'cefotetan'
+[11:22:56] SMILES Parse Error: syntax error while parsing: cefpodoxime
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] cefpodoxime
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'cefpodoxime' for input: 'cefpodoxime'
+[11:22:56] SMILES Parse Error: syntax error while parsing: doxorubicin
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] doxorubicin
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'doxorubicin' for input: 'doxorubicin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: hyoscyamine
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] hyoscyamine
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'hyoscyamine' for input: 'hyoscyamine'
+[11:22:56] SMILES Parse Error: syntax error while parsing: ibuprofen
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] ibuprofen
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'ibuprofen' for input: 'ibuprofen'
+[11:22:56] SMILES Parse Error: syntax error while parsing: imatinib
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] imatinib
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'imatinib' for input: 'imatinib'
+[11:22:56] SMILES Parse Error: syntax error while parsing: imipenem
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] imipenem
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'imipenem' for input: 'imipenem'
+[11:22:56] SMILES Parse Error: syntax error while parsing: naproxen
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] naproxen
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'naproxen' for input: 'naproxen'
+[11:22:56] SMILES Parse Error: syntax error while parsing: ofloxacin
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] ofloxacin
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'ofloxacin' for input: 'ofloxacin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: amoxicillin
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] amoxicillin
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'amoxicillin' for input: 'amoxicillin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: cefdinir
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] cefdinir
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'cefdinir' for input: 'cefdinir'
+[11:22:56] SMILES Parse Error: syntax error while parsing: cefoxitin
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] cefoxitin
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'cefoxitin' for input: 'cefoxitin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: cefprozil
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] cefprozil
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'cefprozil' for input: 'cefprozil'
+[11:22:56] SMILES Parse Error: syntax error while parsing: cefradine
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] cefradine
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'cefradine' for input: 'cefradine'
+[11:22:56] SMILES Parse Error: syntax error while parsing: ceftazidime
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] ceftazidime
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'ceftazidime' for input: 'ceftazidime'
+[11:22:56] SMILES Parse Error: syntax error while parsing: chlorthalidone
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] chlorthalidone
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'chlorthalidone' for input: 'chlorthalidone'
+[11:22:56] SMILES Parse Error: syntax error while parsing: clarithromycin
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] clarithromycin
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'clarithromycin' for input: 'clarithromycin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: clindamycin
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] clindamycin
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'clindamycin' for input: 'clindamycin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: gentamycin
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] gentamycin
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'gentamycin' for input: 'gentamycin'
+[11:22:56] SMILES Parse Error: syntax error while parsing: hydrocortisone-phosphate
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] hydrocortisone-phosphate
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'hydrocortisone-phosphate' for input: 'hydrocortisone-phosphate'
+[11:22:56] SMILES Parse Error: syntax error while parsing: hydroflumethiazide
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] hydroflumethiazide
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'hydroflumethiazide' for input: 'hydroflumethiazide'
+[11:22:56] SMILES Parse Error: syntax error while parsing: levosulpiride
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] levosulpiride
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'levosulpiride' for input: 'levosulpiride'
+[11:22:56] SMILES Parse Error: syntax error while parsing: moxalactam
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] moxalactam
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'moxalactam' for input: 'moxalactam'
+[11:22:56] SMILES Parse Error: syntax error while parsing: oxytetracycline
+[11:22:56] SMILES Parse Error: check for mistakes around position 2:
+[11:22:56] oxytetracycline
+[11:22:56] ~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'oxytetracycline' for input: 'oxytetracycline'
+[11:22:56] SMILES Parse Error: syntax error while parsing: polythiazide
+[11:22:56] SMILES Parse Error: check for mistakes around position 3:
+[11:22:56] polythiazide
+[11:22:56] ~~^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'polythiazide' for input: 'polythiazide'
+[11:22:56] SMILES Parse Error: syntax error while parsing: tetracycline
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] tetracycline
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'tetracycline' for input: 'tetracycline'
+[11:22:56] SMILES Parse Error: syntax error while parsing: tilorone
+[11:22:56] SMILES Parse Error: check for mistakes around position 1:
+[11:22:56] tilorone
+[11:22:56] ^
+[11:22:56] SMILES Parse Error: Failed parsing SMILES 'tilorone' for input: 'tilorone'
+127.0.0.1 - - [10/Dec/2026 11:22:56] "GET /api/v1/drugs?per_page=50 HTTP/1.1" 200 -
+[2026-12-10 11:22:56,875] ERROR in app: Exception on /api/v1/network/disease [GET]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_jwt_extended/view_decorators.py", line 170, in decorator
+    return current_app.ensure_sync(fn)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2778, in network_disease
+    success, pred_data, _ = run_repurposing_prediction(target_dis_name, top_n=10)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('alzheimer',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:22:56] "[35m[1mGET /api/v1/network/disease?name=Alzheimer's%20Disease HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:22:59] "GET /api/v1/drugs?per_page=60&q=Sildenafil&action_type=Agonist HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:23:04] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:23:06,159] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:23:06] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:23:14] "[33mGET /api/v1/external/drug/Sildenafil HTTP/1.1[0m" 404 -
+127.0.0.1 - - [10/Dec/2026 11:23:34] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:23:35,483] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:23:35] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+[11:24:03] SMILES Parse Error: syntax error while parsing: sildenafil
+[11:24:03] SMILES Parse Error: check for mistakes around position 2:
+[11:24:03] sildenafil
+[11:24:03] ~^
+[11:24:03] SMILES Parse Error: Failed parsing SMILES 'sildenafil' for input: 'sildenafil'
+127.0.0.1 - - [10/Dec/2026 11:24:03] "GET /api/v1/drugs?per_page=60&q=Sildenafil&action_type=Inhibitor HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:24:08] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:24:09,830] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:24:09] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:24:37] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:24:39,169] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:24:39] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+[11:25:06] SMILES Parse Error: syntax error while parsing: sildenafil
+[11:25:06] SMILES Parse Error: check for mistakes around position 2:
+[11:25:06] sildenafil
+[11:25:06] ~^
+[11:25:06] SMILES Parse Error: Failed parsing SMILES 'sildenafil' for input: 'sildenafil'
+127.0.0.1 - - [10/Dec/2026 11:25:06] "GET /api/v1/drugs?per_page=60&q=Sildenafil HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:25:11] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:25:12,327] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:25:12] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:25:41] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:25:42,770] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:25:42] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:27:14] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:27:15,519] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:27:15] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:27:44] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:27:45,942] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:27:45] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:28:13] "GET /api/v1/drugs?per_page=60&q=Sildenafil&action_type=Agonist HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:28:17] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:28:19,047] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:28:19] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:28:21] "GET /api/v1/external/drug/Sildenafil HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:28:47] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:28:48,346] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:28:48] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+[11:29:15] SMILES Parse Error: syntax error while parsing: sildenafil
+[11:29:15] SMILES Parse Error: check for mistakes around position 2:
+[11:29:15] sildenafil
+[11:29:15] ~^
+[11:29:15] SMILES Parse Error: Failed parsing SMILES 'sildenafil' for input: 'sildenafil'
+127.0.0.1 - - [10/Dec/2026 11:29:15] "GET /api/v1/drugs?per_page=60&q=Sildenafil&action_type=Inhibitor HTTP/1.1" 200 -
+127.0.0.1 - - [10/Dec/2026 11:29:20] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:29:21,458] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:29:21] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:29:50] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[2026-12-10 11:29:51,853] ERROR in app: Exception on /api/v1/predictions/run [POST]
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: no such column: repurposing_records.trial_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask_cors/extension.py", line 206, in wrapped_function
+    return cors_after_request(app_any.make_response(f(*args, **kwargs)))
+                                                    ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2544, in predictions_run
+    success, payload, status_code = run_repurposing_prediction(query_disease, top_n)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 2139, in run_repurposing_prediction
+    matched_disease, match_score, records = find_disease_records(query_disease)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/OrphaAI/OrphaAI/backend/backend/app.py", line 1885, in find_disease_records
+    ).all()
+      ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2768, in all
+    return self._iter().all()  # type: ignore[return-value]
+           ^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 2921, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2555, in execute
+    return self._execute_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2445, in _execute_internal
+    compile_state_cls.orm_execute_statement(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/orm/context.py", line 367, in orm_execute_statement
+    result = conn.execute(
+             ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1494, in execute
+    return meth(
+           ^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: repurposing_records.trial_id
+[SQL: SELECT repurposing_records.id AS repurposing_records_id, repurposing_records.disease AS repurposing_records_disease, repurposing_records.drug_name AS repurposing_records_drug_name, repurposing_records.clinical_phase AS repurposing_records_clinical_phase, repurposing_records.disease_area AS repurposing_records_disease_area, repurposing_records.mechanism_of_action AS repurposing_records_mechanism_of_action, repurposing_records.target_genes AS repurposing_records_target_genes, repurposing_records.evidence_strength AS repurposing_records_evidence_strength, repurposing_records.action_type AS repurposing_records_action_type, repurposing_records.therapeutic_direction AS repurposing_records_therapeutic_direction, repurposing_records.trial_id AS repurposing_records_trial_id, repurposing_records.failure_reason AS repurposing_records_failure_reason, repurposing_records.is_negative_control AS repurposing_records_is_negative_control 
+FROM repurposing_records 
+WHERE lower(repurposing_records.disease) = ?]
+[parameters: ('fever',)]
+(Background on this error at: https://sqlalche.me/e/21/e3q8)
+127.0.0.1 - - [10/Dec/2026 11:29:51] "[35m[1mPOST /api/v1/predictions/run HTTP/1.1[0m" 500 -
+127.0.0.1 - - [10/Dec/2026 11:30:27] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
+127.0.0.1 - - [10/Dec/2026 11:30:41] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
+127.0.0.1 - - [10/Dec/2026 11:30:56] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
+127.0.0.1 - - [10/Dec/2026 11:31:11] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
+127.0.0.1 - - [10/Dec/2026 11:31:26] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
+127.0.0.1 - - [10/Dec/2026 11:31:40] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
+127.0.0.1 - - [10/Dec/2026 11:31:55] "[31m[1mGET /api/v1/pubchem/..%2F..%2Fetc%2Fpasswd HTTP/1.1[0m" 400 -
