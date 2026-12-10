@@ -33,7 +33,7 @@ except ImportError:
     except ImportError:
         CANONICAL_DB_PATH = os.path.abspath(os.path.join(PROJECT_ROOT, "instance", "orphaai.db"))
 
-from sqlalchemy import create_engine, Column, Integer, String, Text
+from sqlalchemy import Boolean, create_engine, Column, Integer, String, Text
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 Base = declarative_base()
@@ -51,6 +51,9 @@ class RepurposingRecord(Base):
     evidence_strength   = Column(String(100), default="Investigational")
     action_type         = Column(String(50), default="Unknown", index=True)
     therapeutic_direction = Column(String(30), default="Modulation", index=True)
+    trial_id            = Column(String(100), default="")
+    failure_reason      = Column(Text, default="")
+    is_negative_control = Column(Boolean, default=False, index=True)
 
     def to_dict(self):
         return {
@@ -344,6 +347,9 @@ def seed_database(custom_file=None):
                 evidence_strength=rec["evidence_strength"],
                 action_type=rec["action_type"],
                 therapeutic_direction=rec["therapeutic_direction"],
+                trial_id="",
+                failure_reason="",
+                is_negative_control=False,
             )
             session.add(item)
 
