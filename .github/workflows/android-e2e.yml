@@ -108,7 +108,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - name: Stage 1 — Checkout Repository
         uses: actions/checkout@v6
@@ -134,7 +134,7 @@ jobs:
           fi
 
       - name: Download Built Android APK
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           name: orphaai-android-apk
           path: ${{ github.workspace }}/OrphaAI/android/app/build/outputs/apk/release
@@ -195,7 +195,7 @@ jobs:
           HOST_API_BASE: http://127.0.0.1:5000/api/v1
           ORPHAAI_API_BASE: http://10.0.2.2:5000/api/v1
           SHARD_INDEX: ${{ matrix.shard }}
-          SHARD_TOTAL: '5'
+          SHARD_TOTAL: '10'
           SKIP_HIDE_KEYBOARD: 'true'
           SKIP_APPIUM_APK_INSTALL: 'true'
         with:
@@ -245,7 +245,7 @@ jobs:
           npm run build
 
       - name: Download All Shard Results
-        uses: actions/download-artifact@v5
+        uses: actions/download-artifact@v8
         with:
           pattern: android-e2e-shard-*
           path: ${{ env.TEST_RESULTS_DIR }}
@@ -265,9 +265,11 @@ jobs:
         working-directory: automation
         env:
           APK_VERSION: ${{ needs.build-android-apk.outputs.apk_version }}
-          SHARD_TOTAL: '5'
+          SHARD_TOTAL: '10'
           ANDROID_API_LEVEL: ${{ github.event.inputs.api_level || '31' }}
-        run: node dist/runners/mergeAndroidShardsCli.js
+        run: |
+          ls -la "${{ env.TEST_RESULTS_DIR }}/JSON" || true
+          node dist/runners/mergeAndroidShardsCli.js
 
       # Stage 18: Always Upload Artifacts (30 Days Retention)
       - name: Stage 18 — Upload All Test Reports, Screenshots & Logs
