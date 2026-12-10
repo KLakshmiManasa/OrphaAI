@@ -12,13 +12,20 @@ export class PredictPage extends BasePage {
 
   async runPrediction(diseaseName: string): Promise<void> {
     await this.openTab();
+    if (!(await this.isTestIdVisible(this.selectors.predict.diseaseInput, 0))) {
+      await this.scrollToTopSafe();
+    }
+    if (await this.isTestIdVisible(this.selectors.predict.diseaseClear, 0)) {
+      await this.tapTestId(this.selectors.predict.diseaseClear);
+    }
     await this.typeTestId(this.selectors.predict.diseaseInput, diseaseName);
+    await this.driver.pause(450);
     await this.tapTestId(this.selectors.predict.runButton);
     await this.waitForText('Prediction Results for', 25000);
   }
 
   async clearDiseaseInput(): Promise<void> {
-    if (await this.isTestIdVisible(this.selectors.predict.diseaseClear, 1500)) {
+    if (await this.isTestIdVisible(this.selectors.predict.diseaseClear, 0)) {
       await this.tapTestId(this.selectors.predict.diseaseClear);
     } else {
       await this.typeTestId(this.selectors.predict.diseaseInput, '');

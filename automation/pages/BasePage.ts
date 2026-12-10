@@ -23,16 +23,68 @@ export class BasePage {
     return this.driver.$(`android=new UiSelector().textContains("${safe}")`);
   }
 
+  private async findFirstDisplayedNow(selector: string) {
+    try {
+      const els = await this.driver.$$(selector);
+      for (const el of els) {
+        if (await el.isDisplayed().catch(() => false)) {
+          return el;
+        }
+      }
+    } catch {
+      // Ignore transient stale element errors while React Native renders
+    }
+    return undefined;
+  }
+
+  private async waitFirstDisplayed(
+    selector: string,
+    timeout = APPIUM_CONFIG.defaultTimeoutMs
+  ) {
+    let found = await this.findFirstDisplayedNow(selector);
+    if (found) return found;
+
+    await this.driver.waitUntil(
+      async () => {
+        found = await this.findFirstDisplayedNow(selector);
+        return Boolean(found);
+      },
+      {
+        timeout,
+        interval: 250,
+        timeoutMsg: `element ("${selector}") still not displayed after ${timeout}ms`,
+      }
+    );
+    return found!;
+  }
+
+  private async scrollIntoViewSafe(uiSelectorExpr: string): Promise<void> {
+    try {
+      await this.driver.$$(
+        `android=new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(${uiSelectorExpr})`
+      );
+    } catch {
+      // Ignore if screen is not scrollable or target wasn't found during forward scroll
+    }
+  }
+
   async waitForTestId(id: string, timeout = APPIUM_CONFIG.defaultTimeoutMs) {
-    const el = await this.byTestId(id);
-    await el.waitForDisplayed({ timeout });
-    return el;
+    return this.waitFirstDisplayed(
+      `android=new UiSelector().resourceIdMatches("(.*:id/)?${id}$")`,
+      timeout
+    );
   }
 
   async waitForText(snippet: string, timeout = APPIUM_CONFIG.defaultTimeoutMs) {
-    const el = await this.byTextContains(snippet);
-    await el.waitForDisplayed({ timeout });
-    return el;
+    const safe = snippet.replace(/"/g, '\\"');
+    const selector = `android=new UiSelector().textContains("${safe}")`;
+    const initialTimeout = Math.min(timeout, 6500);
+    try {
+      return await this.waitFirstDisplayed(selector, initialTimeout);
+    } catch {
+      await this.scrollIntoViewSafe(`new UiSelector().textContains("${safe}")`);
+      return this.waitFirstDisplayed(selector, Math.max(timeout - initialTimeout, 4000));
+    }
   }
 
   async waitForTextCaseInsensitive(snippet: string, timeout = APPIUM_CONFIG.defaultTimeoutMs) {
@@ -40,18 +92,23 @@ export class BasePage {
     if (!clean) {
       return this.waitForText(snippet, timeout);
     }
-    const el = await this.driver.$(`android=new UiSelector().textMatches("(?is).*${clean}.*")`);
-    await el.waitForDisplayed({ timeout });
-    return el;
+    const selector = `android=new UiSelector().textMatches("(?is).*${clean}.*")`;
+    const initialTimeout = Math.min(timeout, 6500);
+    try {
+      return await this.waitFirstDisplayed(selector, initialTimeout);
+    } catch {
+      await this.scrollIntoViewSafe(`new UiSelector().textMatches("(?is).*${clean}.*")`);
+      return this.waitFirstDisplayed(selector, Math.max(timeout - initialTimeout, 4000));
+    }
   }
 
   async isTestIdVisible(id: string, timeout = APPIUM_CONFIG.shortTimeoutMs): Promise<boolean> {
+    const selector = `android=new UiSelector().resourceIdMatches("(.*:id/)?${id}$")`;
+    if (timeout <= 0) {
+      return Boolean(await this.findFirstDisplayedNow(selector));
+    }
     try {
-      const el = await this.byTestId(id);
-      if (timeout <= 0) {
-        return await el.isDisplayed().catch(() => false);
-      }
-      await el.waitForDisplayed({ timeout });
+      await this.waitFirstDisplayed(selector, timeout);
       return true;
     } catch {
       return false;
@@ -59,46 +116,42 @@ export class BasePage {
   }
 
   async tapTestIdPrefix(prefix: string, timeout = APPIUM_CONFIG.defaultTimeoutMs): Promise<void> {
+    const selector = `android=new UiSelector().resourceIdMatches("(.*:id/)?${prefix}.*")`;
     try {
-      const el = await this.byTestIdPrefix(prefix);
-      await el.waitForDisplayed({ timeout: Math.min(timeout, 4500) });
+      const el = await this.waitFirstDisplayed(selector, Math.min(timeout, 4500));
       await el.click();
     } catch {
-      const scrolled = await this.driver.$(
-        `android=new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().resourceIdMatches("(.*:id/)?${prefix}.*"))`
-      );
-      await scrolled.waitForDisplayed({ timeout });
-      await scrolled.click();
+      await this.scrollIntoViewSafe(`new UiSelector().resourceIdMatches("(.*:id/)?${prefix}.*")`);
+      const el = await this.waitFirstDisplayed(selector, timeout);
+      await el.click();
     }
   }
 
-  private async scrollToTopSafe(): Promise<void> {
+  async scrollToTopSafe(): Promise<void> {
     try {
-      const topScroll = await this.driver.$(
+      await this.driver.$$(
         'android=new UiScrollable(new UiSelector().scrollable(true)).scrollToBeginning(4)'
       );
-      await topScroll.isExisting().catch(() => false);
     } catch {
       // Non-fatal when container is not scrollable or already at top
     }
   }
 
   async tapTestId(id: string, timeout = APPIUM_CONFIG.defaultTimeoutMs): Promise<void> {
+    const selector = `android=new UiSelector().resourceIdMatches("(.*:id/)?${id}$")`;
     try {
-      const el = await this.waitForTestId(id, Math.min(timeout, 4500));
+      const el = await this.waitFirstDisplayed(selector, Math.min(timeout, 4500));
       await el.click();
     } catch {
-      try {
-        const scrolled = await this.driver.$(
-          `android=new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().resourceIdMatches("(.*:id/)?${id}$"))`
-        );
-        await scrolled.waitForDisplayed({ timeout: Math.min(timeout, 5000) });
-        await scrolled.click();
-      } catch {
-        await this.scrollToTopSafe();
-        const el = await this.waitForTestId(id, timeout);
-        await el.click();
+      await this.scrollIntoViewSafe(`new UiSelector().resourceIdMatches("(.*:id/)?${id}$")`);
+      const foundDown = await this.findFirstDisplayedNow(selector);
+      if (foundDown) {
+        await foundDown.click();
+        return;
       }
+      await this.scrollToTopSafe();
+      const el = await this.waitFirstDisplayed(selector, timeout);
+      await el.click();
     }
   }
 
