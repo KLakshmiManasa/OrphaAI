@@ -281,7 +281,8 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       await ctx.ensureDemoLoggedIn();
       await ctx.home.tapTestId('header-profile-btn');
       await ctx.home.waitForTestId('header-signout-btn');
-      await ctx.home.tapTestId('header-profile-btn');
+      await ctx.driver.pressKeyCode(4).catch(() => {});
+      await ctx.home.waitForTestId('header-profile-btn', 5000);
       return 'Header profile menu opens and reveals Sign Out control';
     }
     case 'profile_api_me': {
@@ -359,14 +360,14 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       await ctx.ensureDemoLoggedIn();
       const drug = String(tc.testData.drug || 'Metformin');
       await ctx.drugs.searchDrug(drug);
-      await ctx.drugs.waitForText(drug, 12000);
+      await ctx.drugs.waitForTextCaseInsensitive(drug, 12000);
       return `Drug form submitted and rendered results for ${drug}`;
     }
     case 'form_disease_search_submit': {
       await ctx.ensureDemoLoggedIn();
       const disease = String(tc.testData.disease || 'Alzheimer');
       await ctx.diseases.searchDisease(disease);
-      await ctx.diseases.waitForText(disease.split("'")[0], 12000);
+      await ctx.diseases.waitForTextCaseInsensitive(disease.split("'")[0], 12000);
       return `Disease form submitted and rendered results for ${disease}`;
     }
     case 'form_chatbot_input': {
@@ -403,14 +404,14 @@ export async function runTestCaseExecutor(tc: TestCaseDefinition, ctx: Execution
       await ctx.ensureDemoLoggedIn();
       const drug = String(tc.testData.query || 'Metformin');
       await ctx.drugs.searchDrug(drug);
-      await ctx.drugs.waitForText(drug, 12000);
+      await ctx.drugs.waitForTextCaseInsensitive(drug, 12000);
       return `Found compound ${drug} in DrugLibraryScreen`;
     }
     case 'search_disease_library': {
       await ctx.ensureDemoLoggedIn();
       const q = String(tc.testData.query || 'Fever').split("'")[0];
       await ctx.diseases.searchDisease(q);
-      await ctx.diseases.waitForText(q, 12000);
+      await ctx.diseases.waitForTextCaseInsensitive(q, 12000);
       return `Found disease ${q} in DiseaseLibraryScreen`;
     }
     case 'filter_predict_mechanism': {

@@ -142,7 +142,21 @@ async function main(): Promise<void> {
     htmlReport: pagesInfo.latestHtmlPath,
   });
 
+  console.log(
+    `::notice title=Android E2E Summary::Executed=${fullReport.metrics.executed}/${fullReport.metrics.totalTests}, Passed=${fullReport.metrics.passed}, Failed=${fullReport.metrics.failed}, PassRate=${fullReport.metrics.passPercentage}%, CriticalFail=${fullReport.metrics.criticalFailureRatePct}%`
+  );
+
   if (!fullReport.metrics.qualityGatePassed) {
+    const sanitize = (s: string) => String(s || '').replace(/[\r\n]+/g, ' ').slice(0, 240);
+    console.log(
+      `::error title=Quality Gate Failed::${sanitize(fullReport.metrics.gateFailureReasons.join(' | '))}`
+    );
+    const failedCases = mergedRecords.filter((r) => r.status === 'FAILED' || r.status === 'BLOCKED');
+    for (const f of failedCases.slice(0, 8)) {
+      console.log(
+        `::error title=${sanitize(f.testCaseId)} (${sanitize(f.module)})::${sanitize(f.failureReason || f.actualResult || f.testName)}`
+      );
+    }
     logger.error('Unified Quality Gate Failed', {
       reasons: fullReport.metrics.gateFailureReasons,
     });

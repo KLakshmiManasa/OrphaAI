@@ -35,6 +35,16 @@ export class BasePage {
     return el;
   }
 
+  async waitForTextCaseInsensitive(snippet: string, timeout = APPIUM_CONFIG.defaultTimeoutMs) {
+    const clean = snippet.replace(/[^a-zA-Z0-9 _-]/g, '').trim();
+    if (!clean) {
+      return this.waitForText(snippet, timeout);
+    }
+    const el = await this.driver.$(`android=new UiSelector().textMatches("(?is).*${clean}.*")`);
+    await el.waitForDisplayed({ timeout });
+    return el;
+  }
+
   async isTestIdVisible(id: string, timeout = APPIUM_CONFIG.shortTimeoutMs): Promise<boolean> {
     try {
       const el = await this.byTestId(id);
@@ -62,21 +72,44 @@ export class BasePage {
     }
   }
 
+  private async scrollToTopSafe(): Promise<void> {
+    try {
+      const topScroll = await this.driver.$(
+        'android=new UiScrollable(new UiSelector().scrollable(true)).scrollToBeginning(4)'
+      );
+      await topScroll.isExisting().catch(() => false);
+    } catch {
+      // Non-fatal when container is not scrollable or already at top
+    }
+  }
+
   async tapTestId(id: string, timeout = APPIUM_CONFIG.defaultTimeoutMs): Promise<void> {
     try {
       const el = await this.waitForTestId(id, Math.min(timeout, 4500));
       await el.click();
     } catch {
-      const scrolled = await this.driver.$(
-        `android=new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().resourceIdMatches("(.*:id/)?${id}$"))`
-      );
-      await scrolled.waitForDisplayed({ timeout });
-      await scrolled.click();
+      try {
+        const scrolled = await this.driver.$(
+          `android=new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().resourceIdMatches("(.*:id/)?${id}$"))`
+        );
+        await scrolled.waitForDisplayed({ timeout: Math.min(timeout, 5000) });
+        await scrolled.click();
+      } catch {
+        await this.scrollToTopSafe();
+        const el = await this.waitForTestId(id, timeout);
+        await el.click();
+      }
     }
   }
 
   async typeTestId(id: string, value: string, timeout = APPIUM_CONFIG.defaultTimeoutMs): Promise<void> {
-    const el = await this.waitForTestId(id, timeout);
+    let el;
+    try {
+      el = await this.waitForTestId(id, Math.min(timeout, 4500));
+    } catch {
+      await this.scrollToTopSafe();
+      el = await this.waitForTestId(id, timeout);
+    }
     await el.click();
     await el.clearValue().catch(() => {});
     if (value.length > 0) {

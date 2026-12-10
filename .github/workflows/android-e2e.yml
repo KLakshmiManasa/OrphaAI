@@ -167,13 +167,16 @@ jobs:
         env:
           SECRET_KEY: ci-ephemeral-secret-key-for-android-e2e-runner-only
           JWT_SECRET_KEY: ci-ephemeral-jwt-key-for-android-e2e-runner-only
+          DEMO_EMAIL: demo@orphaai.com
+          DEMO_PASSWORD: Demo1234
           FLASK_ENV: development
           FLASK_HOST: '0.0.0.0'
           PORT: '5000'
-          DATABASE_URL: sqlite:////tmp/orphaai-android-ci.db
+          DATABASE_URL: sqlite:///${{ github.workspace }}/instance/orphaai.db
         run: |
-          mkdir -p "${{ env.TEST_RESULTS_DIR }}/Logs"
+          mkdir -p "${{ env.TEST_RESULTS_DIR }}/Logs" "${{ github.workspace }}/instance"
           pip install -r requirements.txt
+          python ../scripts/seed_db.py
           nohup python app.py > "${{ env.TEST_RESULTS_DIR }}/Logs/backend-server-shard-${{ matrix.shard }}.log" 2>&1 &
           for i in $(seq 1 30); do
             if curl -sf http://127.0.0.1:5000/api/v1/health; then
