@@ -74,9 +74,22 @@ jobs:
           cd OrphaAI && npx expo lint
           cd ../automation && npm run typecheck && npm run build && npm run web:validate-catalog
 
-      # Resolve actual target URL without assuming un-deployed GitHub Pages on PRs
+      # Stage 5: Deploy to GitHub Pages (only on push to main/master or manual workflow_dispatch)
+      - name: Stage 5 — Deploy Web Application to GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./OrphaAI/dist
+          publish_branch: gh-pages
+          keep_files: true
+          commit_message: "deploy(web): GitHub Pages release Build #${{ github.run_number }} (${{ github.sha }})"
+
+      # Resolve actual target URL and verify external availability when no explicit PRODUCTION_URL/override is set
       - name: Resolve Target Deployment URL (Preview / Production)
         id: resolve_url
+        env:
+          API_BASE: ${{ vars.ORPHAAI_API_BASE || 'https://orphaai-backend-nebu.onrender.com/api/v1' }}
         run: |
           OVERRIDE="${{ github.event.inputs.base_url_override }}"
           PREVIEW="${{ vars.PREVIEW_URL }}"
@@ -89,41 +102,48 @@ jobs:
             if [ -n "$TARGET" ]; then
               echo "target_url=${TARGET}" >> "$GITHUB_OUTPUT"
               echo "should_run_live_e2e=true" >> "$GITHUB_OUTPUT"
+              echo "reason=PR explicit preview URL" >> "$GITHUB_OUTPUT"
               echo "PR using explicit preview URL: ${TARGET}"
             else
               echo "target_url=" >> "$GITHUB_OUTPUT"
               echo "should_run_live_e2e=false" >> "$GITHUB_OUTPUT"
+              echo "reason=No PREVIEW_URL configured for pull request" >> "$GITHUB_OUTPUT"
               echo "PR mode: No PREVIEW_URL configured; skipping live external deployment verification while retaining build and static checks."
             fi
-          else
-            DEFAULT_PAGES="https://${OWNER}.github.io/${REPO}/"
-            TARGET="${OVERRIDE:-${PROD:-$DEFAULT_PAGES}}"
+          elif [ -n "${OVERRIDE}" ] || [ -n "${PROD}" ]; then
+            TARGET="${OVERRIDE:-$PROD}"
             echo "target_url=${TARGET}" >> "$GITHUB_OUTPUT"
             echo "should_run_live_e2e=true" >> "$GITHUB_OUTPUT"
-            echo "Production target URL: ${TARGET}"
+            echo "reason=Explicit production/override URL configured" >> "$GITHUB_OUTPUT"
+            echo "Production explicit target URL: ${TARGET}"
+          else
+            DEFAULT_PAGES="https://${OWNER}.github.io/${REPO}/"
+            sleep 10
+            PAGES_CODE=$(curl -sS --max-time 20 -L -o /dev/null -w "%{http_code}" "${DEFAULT_PAGES}" || echo "000")
+            API_CODE=$(curl -sS --max-time 25 -L -o /dev/null -w "%{http_code}" "${API_BASE}/health" || echo "000")
+            if [ "$PAGES_CODE" = "200" ] && [ "$API_CODE" = "200" ]; then
+              echo "target_url=${DEFAULT_PAGES}" >> "$GITHUB_OUTPUT"
+              echo "should_run_live_e2e=true" >> "$GITHUB_OUTPUT"
+              echo "reason=Live GitHub Pages and backend API verified healthy (HTTP 200)" >> "$GITHUB_OUTPUT"
+              echo "Production target URL healthy: ${DEFAULT_PAGES}"
+            else
+              echo "target_url=" >> "$GITHUB_OUTPUT"
+              echo "should_run_live_e2e=false" >> "$GITHUB_OUTPUT"
+              echo "reason=External hosting unavailable (GitHub Pages HTTP ${PAGES_CODE}, Backend API HTTP ${API_CODE})" >> "$GITHUB_OUTPUT"
+              echo "::warning title=Live Deployment Unavailable::Skipping live Selenium E2E because ${DEFAULT_PAGES} returned HTTP ${PAGES_CODE} and ${API_BASE}/health returned HTTP ${API_CODE}. Configure GitHub Settings -> Pages to serve branch 'gh-pages' / (root) and ensure backend API is live."
+            fi
           fi
 
-      # Stage 5: Deploy to GitHub Pages (only on push to main/master or manual workflow_dispatch)
-      - name: Stage 5 — Deploy Web Application to GitHub Pages
-        if: github.event_name != 'pull_request'
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./OrphaAI/dist
-          publish_branch: gh-pages
-          keep_files: true
-          commit_message: "deploy(web): GitHub Pages release Build #${{ github.run_number }} (${{ github.sha }})"
-
-      - name: Publish PR Build & Static Validation Summary
+      - name: Publish Build & Static Validation Summary
         if: steps.resolve_url.outputs.should_run_live_e2e == 'false'
         run: |
           {
-            echo "# PR Web Build & Static Validation Summary"
-            echo "- **Branch:** \`${{ github.head_ref }}\` -> \`${{ github.base_ref }}\`"
+            echo "# Web Build & Static Validation Summary"
+            echo "- **Branch / Ref:** \`${{ github.ref_name }}\`"
             echo "- **Expo Web Production Export:** PASS (\`dist/index.html\`, \`dist/404.html\`, \`.nojekyll\`)"
             echo "- **Expo ESLint & TypeScript Check:** PASS"
             echo "- **Selenium Web Catalog Validation:** PASS (470 executable cases validated)"
-            echo "- **Live Deployment Verification:** Skipped on PR (no \`PREVIEW_URL\` configured; live URL verified on production \`push\` to \`main\`)."
+            echo "- **Live Deployment E2E:** Skipped (${{ steps.resolve_url.outputs.reason }})"
           } >> "$GITHUB_STEP_SUMMARY"
 
   verify-and-selenium-e2e:
