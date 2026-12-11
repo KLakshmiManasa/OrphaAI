@@ -1,8 +1,8 @@
 # Android Appium E2E Execution Summary
 
-Build Number: 23
-Execution Date: 2026-12-11T07:41:18.428Z
-Git Commit: f1627c6bb8
+Build Number: 24
+Execution Date: 2026-12-11T08:16:20.617Z
+Git Commit: 416842531a
 Branch: main
 
 APK Version: 1.0.0 (code 1)
@@ -23,7 +23,7 @@ Pass Percentage: 96.08%
 Fail Percentage: 3.92%
 Quality Gate: PASSED (>= 95% pass, <= 5% critical failures)
 
-Execution Duration: 838.57s
+Execution Duration: 801.93s
 
 **Live HTML Report:** https://KLakshmiManasa.github.io/OrphaAI/reports/latest/execution-report.html
 
@@ -124,7 +124,7 @@ Execution Duration: 838.57s
 Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-filter-modulator$")") still not displayed after 12000ms
 
 ✗ TC_OFFL_001 - Unreachable API host override triggers graceful offline error & restores [#1]
-Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")") still not displayed after 12000ms
+Reason: Can't call setValue on element with selector "android=new UiSelector().resourceIdMatches("(.*:id/)?auth-api-url-input$")" at index 0 because element wasn't found
 
 ✗ TC_OFFL_002 - Unreachable API host override triggers graceful offline error & restores [#2]
 Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")") still not displayed after 12000ms

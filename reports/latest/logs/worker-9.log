@@ -1,106 +1,106 @@
-[2026-12-11T07:41:14.481Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
-[2026-12-11T07:41:18.459Z] [INFO] [START] TC_OFFL_009 | Offline Handling | Unreachable API host override triggers graceful offline error & restores [#9] {"priority":"Low"}
-[2026-12-11T07:41:59.573Z] [WARN] Retrying TC_OFFL_009 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?auth-email-input$\")\") still not displayed after 12000ms"}
-[2026-12-11T07:42:42.584Z] [ERROR] [FAIL] TC_OFFL_009 (83944ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")") still not displayed after 12000ms
-[2026-12-11T07:42:42.584Z] [INFO] [START] TC_OFFL_010 | Offline Handling | Unreachable API host override triggers graceful offline error & restores [#10] {"priority":"High"}
-[2026-12-11T07:43:24.842Z] [WARN] Retrying TC_OFFL_010 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?auth-email-input$\")\") still not displayed after 12000ms"}
-[2026-12-11T07:44:07.171Z] [ERROR] [FAIL] TC_OFFL_010 (84423ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")") still not displayed after 12000ms
-[2026-12-11T07:44:07.171Z] [INFO] [START] TC_A11Y_001 | Accessibility | Accessibility enabled/clickable & hit-target check on header-brand-home [#1] {"priority":"Critical"}
-[2026-12-11T07:44:07.396Z] [INFO] [PASS] TC_A11Y_001 (193ms, retries=0) - Accessibility enabled/clickable & hit-target check on header-brand-home [#1]
-[2026-12-11T07:44:07.396Z] [INFO] [START] TC_A11Y_002 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-home [#2] {"priority":"Critical"}
-[2026-12-11T07:44:07.588Z] [INFO] [PASS] TC_A11Y_002 (192ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-home [#2]
-[2026-12-11T07:44:07.588Z] [INFO] [START] TC_A11Y_003 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-predict [#3] {"priority":"Low"}
-[2026-12-11T07:44:07.792Z] [INFO] [PASS] TC_A11Y_003 (204ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-predict [#3]
-[2026-12-11T07:44:07.792Z] [INFO] [START] TC_A11Y_004 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-network [#4] {"priority":"High"}
-[2026-12-11T07:44:07.993Z] [INFO] [PASS] TC_A11Y_004 (201ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-network [#4]
-[2026-12-11T07:44:07.994Z] [INFO] [START] TC_A11Y_005 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-drugs [#5] {"priority":"Medium"}
-[2026-12-11T07:44:08.201Z] [INFO] [PASS] TC_A11Y_005 (207ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-drugs [#5]
-[2026-12-11T07:44:08.201Z] [INFO] [START] TC_A11Y_006 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-diseases [#6] {"priority":"Low"}
-[2026-12-11T07:44:08.393Z] [INFO] [PASS] TC_A11Y_006 (192ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-diseases [#6]
-[2026-12-11T07:44:08.393Z] [INFO] [START] TC_A11Y_007 | Accessibility | Accessibility enabled/clickable & hit-target check on chatbot-floating-launcher [#7] {"priority":"High"}
-[2026-12-11T07:44:08.592Z] [INFO] [PASS] TC_A11Y_007 (199ms, retries=0) - Accessibility enabled/clickable & hit-target check on chatbot-floating-launcher [#7]
-[2026-12-11T07:44:08.592Z] [INFO] [START] TC_A11Y_008 | Accessibility | Accessibility enabled/clickable & hit-target check on header-brand-home [#8] {"priority":"Medium"}
-[2026-12-11T07:44:08.782Z] [INFO] [PASS] TC_A11Y_008 (190ms, retries=0) - Accessibility enabled/clickable & hit-target check on header-brand-home [#8]
-[2026-12-11T07:44:08.782Z] [INFO] [START] TC_A11Y_009 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-home [#9] {"priority":"Low"}
-[2026-12-11T07:44:09.000Z] [INFO] [PASS] TC_A11Y_009 (218ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-home [#9]
-[2026-12-11T07:44:09.000Z] [INFO] [START] TC_A11Y_010 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-predict [#10] {"priority":"High"}
-[2026-12-11T07:44:09.216Z] [INFO] [PASS] TC_A11Y_010 (216ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-predict [#10]
-[2026-12-11T07:44:09.216Z] [INFO] [START] TC_A11Y_011 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-network [#11] {"priority":"Medium"}
-[2026-12-11T07:44:09.405Z] [INFO] [PASS] TC_A11Y_011 (189ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-network [#11]
-[2026-12-11T07:44:09.405Z] [INFO] [START] TC_A11Y_012 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-drugs [#12] {"priority":"Low"}
-[2026-12-11T07:44:09.597Z] [INFO] [PASS] TC_A11Y_012 (192ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-drugs [#12]
-[2026-12-11T07:44:09.597Z] [INFO] [START] TC_A11Y_013 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-diseases [#13] {"priority":"High"}
-[2026-12-11T07:44:09.784Z] [INFO] [PASS] TC_A11Y_013 (187ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-diseases [#13]
-[2026-12-11T07:44:09.785Z] [INFO] [START] TC_A11Y_014 | Accessibility | Accessibility enabled/clickable & hit-target check on chatbot-floating-launcher [#14] {"priority":"Medium"}
-[2026-12-11T07:44:09.979Z] [INFO] [PASS] TC_A11Y_014 (193ms, retries=0) - Accessibility enabled/clickable & hit-target check on chatbot-floating-launcher [#14]
-[2026-12-11T07:44:09.979Z] [INFO] [START] TC_A11Y_015 | Accessibility | Accessibility enabled/clickable & hit-target check on header-brand-home [#15] {"priority":"Low"}
-[2026-12-11T07:44:10.175Z] [INFO] [PASS] TC_A11Y_015 (196ms, retries=0) - Accessibility enabled/clickable & hit-target check on header-brand-home [#15]
-[2026-12-11T07:44:10.175Z] [INFO] [START] TC_A11Y_016 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-home [#16] {"priority":"High"}
-[2026-12-11T07:44:10.372Z] [INFO] [PASS] TC_A11Y_016 (197ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-home [#16]
-[2026-12-11T07:44:10.372Z] [INFO] [START] TC_A11Y_017 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-predict [#17] {"priority":"Medium"}
-[2026-12-11T07:44:10.560Z] [INFO] [PASS] TC_A11Y_017 (188ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-predict [#17]
-[2026-12-11T07:44:10.560Z] [INFO] [START] TC_A11Y_018 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-network [#18] {"priority":"Low"}
-[2026-12-11T07:44:10.749Z] [INFO] [PASS] TC_A11Y_018 (189ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-network [#18]
-[2026-12-11T07:44:10.749Z] [INFO] [START] TC_A11Y_019 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-drugs [#19] {"priority":"High"}
-[2026-12-11T07:44:10.946Z] [INFO] [PASS] TC_A11Y_019 (197ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-drugs [#19]
-[2026-12-11T07:44:10.946Z] [INFO] [START] TC_A11Y_020 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-diseases [#20] {"priority":"Medium"}
-[2026-12-11T07:44:11.141Z] [INFO] [PASS] TC_A11Y_020 (195ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-diseases [#20]
-[2026-12-11T07:44:11.141Z] [INFO] [START] TC_RESP_001 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#1] {"priority":"Critical"}
-[2026-12-11T07:44:12.851Z] [INFO] [PASS] TC_RESP_001 (1671ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#1]
-[2026-12-11T07:44:12.851Z] [INFO] [START] TC_RESP_002 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#2] {"priority":"Critical"}
-[2026-12-11T07:44:14.546Z] [INFO] [PASS] TC_RESP_002 (1695ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#2]
-[2026-12-11T07:44:14.546Z] [INFO] [START] TC_RESP_003 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#3] {"priority":"Critical"}
-[2026-12-11T07:44:16.220Z] [INFO] [PASS] TC_RESP_003 (1674ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#3]
-[2026-12-11T07:44:16.220Z] [INFO] [START] TC_RESP_004 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#4] {"priority":"High"}
-[2026-12-11T07:44:17.900Z] [INFO] [PASS] TC_RESP_004 (1680ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#4]
-[2026-12-11T07:44:17.900Z] [INFO] [START] TC_RESP_005 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#5] {"priority":"Medium"}
-[2026-12-11T07:44:19.578Z] [INFO] [PASS] TC_RESP_005 (1678ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#5]
-[2026-12-11T07:44:19.578Z] [INFO] [START] TC_RESP_006 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#6] {"priority":"Low"}
-[2026-12-11T07:44:21.252Z] [INFO] [PASS] TC_RESP_006 (1674ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#6]
-[2026-12-11T07:44:21.252Z] [INFO] [START] TC_RESP_007 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#7] {"priority":"High"}
-[2026-12-11T07:44:22.922Z] [INFO] [PASS] TC_RESP_007 (1670ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#7]
-[2026-12-11T07:44:22.922Z] [INFO] [START] TC_RESP_008 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#8] {"priority":"Medium"}
-[2026-12-11T07:44:24.614Z] [INFO] [PASS] TC_RESP_008 (1692ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#8]
-[2026-12-11T07:44:24.614Z] [INFO] [START] TC_RESP_009 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#9] {"priority":"Low"}
-[2026-12-11T07:44:26.281Z] [INFO] [PASS] TC_RESP_009 (1667ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#9]
-[2026-12-11T07:44:26.281Z] [INFO] [START] TC_RESP_010 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#10] {"priority":"High"}
-[2026-12-11T07:44:27.998Z] [INFO] [PASS] TC_RESP_010 (1717ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#10]
-[2026-12-11T07:44:27.998Z] [INFO] [START] TC_PERF_001 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#1] {"priority":"Critical"}
-[2026-12-11T07:44:28.039Z] [INFO] [PASS] TC_PERF_001 (9ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#1]
-[2026-12-11T07:44:28.040Z] [INFO] [START] TC_PERF_002 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#2] {"priority":"Critical"}
-[2026-12-11T07:44:30.066Z] [INFO] [PASS] TC_PERF_002 (2026ms, retries=0) - Native tab switch render latency < 2500ms [#2]
-[2026-12-11T07:44:30.066Z] [INFO] [START] TC_PERF_003 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#3] {"priority":"Critical"}
-[2026-12-11T07:44:30.069Z] [INFO] [PASS] TC_PERF_003 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#3]
-[2026-12-11T07:44:30.069Z] [INFO] [START] TC_PERF_004 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#4] {"priority":"Critical"}
-[2026-12-11T07:44:32.012Z] [INFO] [PASS] TC_PERF_004 (1943ms, retries=0) - Native tab switch render latency < 2500ms [#4]
-[2026-12-11T07:44:32.012Z] [INFO] [START] TC_PERF_005 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#5] {"priority":"Medium"}
-[2026-12-11T07:44:32.015Z] [INFO] [PASS] TC_PERF_005 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#5]
-[2026-12-11T07:44:32.015Z] [INFO] [START] TC_PERF_006 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#6] {"priority":"Low"}
-[2026-12-11T07:44:33.709Z] [INFO] [PASS] TC_PERF_006 (1694ms, retries=0) - Native tab switch render latency < 2500ms [#6]
-[2026-12-11T07:44:33.710Z] [INFO] [START] TC_PERF_007 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#7] {"priority":"High"}
-[2026-12-11T07:44:33.713Z] [INFO] [PASS] TC_PERF_007 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#7]
-[2026-12-11T07:44:33.713Z] [INFO] [START] TC_PERF_008 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#8] {"priority":"Medium"}
-[2026-12-11T07:44:35.476Z] [INFO] [PASS] TC_PERF_008 (1763ms, retries=0) - Native tab switch render latency < 2500ms [#8]
-[2026-12-11T07:44:35.477Z] [INFO] [START] TC_PERF_009 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#9] {"priority":"Low"}
-[2026-12-11T07:44:35.481Z] [INFO] [PASS] TC_PERF_009 (4ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#9]
-[2026-12-11T07:44:35.481Z] [INFO] [START] TC_PERF_010 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#10] {"priority":"High"}
-[2026-12-11T07:44:37.197Z] [INFO] [PASS] TC_PERF_010 (1716ms, retries=0) - Native tab switch render latency < 2500ms [#10]
-[2026-12-11T07:44:37.197Z] [INFO] [START] TC_PERF_011 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#11] {"priority":"Medium"}
-[2026-12-11T07:44:37.200Z] [INFO] [PASS] TC_PERF_011 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#11]
-[2026-12-11T07:44:37.200Z] [INFO] [START] TC_PERF_012 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#12] {"priority":"Low"}
-[2026-12-11T07:44:38.894Z] [INFO] [PASS] TC_PERF_012 (1694ms, retries=0) - Native tab switch render latency < 2500ms [#12]
-[2026-12-11T07:44:38.895Z] [INFO] [START] TC_PERF_013 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#13] {"priority":"High"}
-[2026-12-11T07:44:38.898Z] [INFO] [PASS] TC_PERF_013 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#13]
-[2026-12-11T07:44:38.898Z] [INFO] [START] TC_PERF_014 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#14] {"priority":"Medium"}
-[2026-12-11T07:44:40.577Z] [INFO] [PASS] TC_PERF_014 (1679ms, retries=0) - Native tab switch render latency < 2500ms [#14]
-[2026-12-11T07:44:40.577Z] [INFO] [START] TC_PERF_015 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#15] {"priority":"Low"}
-[2026-12-11T07:44:40.580Z] [INFO] [PASS] TC_PERF_015 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#15]
-[2026-12-11T07:44:40.580Z] [INFO] [START] TC_PERF_016 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#16] {"priority":"High"}
-[2026-12-11T07:44:42.296Z] [INFO] [PASS] TC_PERF_016 (1716ms, retries=0) - Native tab switch render latency < 2500ms [#16]
-[2026-12-11T07:44:42.296Z] [INFO] [START] TC_PERF_017 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#17] {"priority":"Medium"}
-[2026-12-11T07:44:42.300Z] [INFO] [PASS] TC_PERF_017 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#17]
-[2026-12-11T07:44:42.300Z] [INFO] [START] TC_PERF_018 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#18] {"priority":"Low"}
-[2026-12-11T07:44:43.979Z] [INFO] [PASS] TC_PERF_018 (1679ms, retries=0) - Native tab switch render latency < 2500ms [#18]
-[2026-12-11T07:44:43.979Z] [INFO] [START] TC_PERF_019 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#19] {"priority":"High"}
-[2026-12-11T07:44:43.983Z] [INFO] [PASS] TC_PERF_019 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#19]
-[2026-12-11T07:44:44.179Z] [INFO] Closed Appium session cleanly
+[2026-12-11T08:16:01.839Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
+[2026-12-11T08:16:04.975Z] [INFO] [START] TC_OFFL_009 | Offline Handling | Unreachable API host override triggers graceful offline error & restores [#9] {"priority":"Low"}
+[2026-12-11T08:16:45.750Z] [WARN] Retrying TC_OFFL_009 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?auth-email-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T08:17:27.482Z] [ERROR] [FAIL] TC_OFFL_009 (82404ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")") still not displayed after 12000ms
+[2026-12-11T08:17:27.483Z] [INFO] [START] TC_OFFL_010 | Offline Handling | Unreachable API host override triggers graceful offline error & restores [#10] {"priority":"High"}
+[2026-12-11T08:18:08.759Z] [WARN] Retrying TC_OFFL_010 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?auth-email-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T08:18:50.128Z] [ERROR] [FAIL] TC_OFFL_010 (82539ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")") still not displayed after 12000ms
+[2026-12-11T08:18:50.128Z] [INFO] [START] TC_A11Y_001 | Accessibility | Accessibility enabled/clickable & hit-target check on header-brand-home [#1] {"priority":"Critical"}
+[2026-12-11T08:18:50.251Z] [INFO] [PASS] TC_A11Y_001 (102ms, retries=0) - Accessibility enabled/clickable & hit-target check on header-brand-home [#1]
+[2026-12-11T08:18:50.252Z] [INFO] [START] TC_A11Y_002 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-home [#2] {"priority":"Critical"}
+[2026-12-11T08:18:50.378Z] [INFO] [PASS] TC_A11Y_002 (126ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-home [#2]
+[2026-12-11T08:18:50.378Z] [INFO] [START] TC_A11Y_003 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-predict [#3] {"priority":"Low"}
+[2026-12-11T08:18:50.486Z] [INFO] [PASS] TC_A11Y_003 (108ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-predict [#3]
+[2026-12-11T08:18:50.486Z] [INFO] [START] TC_A11Y_004 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-network [#4] {"priority":"High"}
+[2026-12-11T08:18:50.600Z] [INFO] [PASS] TC_A11Y_004 (114ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-network [#4]
+[2026-12-11T08:18:50.600Z] [INFO] [START] TC_A11Y_005 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-drugs [#5] {"priority":"Medium"}
+[2026-12-11T08:18:50.717Z] [INFO] [PASS] TC_A11Y_005 (117ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-drugs [#5]
+[2026-12-11T08:18:50.717Z] [INFO] [START] TC_A11Y_006 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-diseases [#6] {"priority":"Low"}
+[2026-12-11T08:18:50.854Z] [INFO] [PASS] TC_A11Y_006 (137ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-diseases [#6]
+[2026-12-11T08:18:50.854Z] [INFO] [START] TC_A11Y_007 | Accessibility | Accessibility enabled/clickable & hit-target check on chatbot-floating-launcher [#7] {"priority":"High"}
+[2026-12-11T08:18:50.963Z] [INFO] [PASS] TC_A11Y_007 (109ms, retries=0) - Accessibility enabled/clickable & hit-target check on chatbot-floating-launcher [#7]
+[2026-12-11T08:18:50.963Z] [INFO] [START] TC_A11Y_008 | Accessibility | Accessibility enabled/clickable & hit-target check on header-brand-home [#8] {"priority":"Medium"}
+[2026-12-11T08:18:51.082Z] [INFO] [PASS] TC_A11Y_008 (119ms, retries=0) - Accessibility enabled/clickable & hit-target check on header-brand-home [#8]
+[2026-12-11T08:18:51.082Z] [INFO] [START] TC_A11Y_009 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-home [#9] {"priority":"Low"}
+[2026-12-11T08:18:51.193Z] [INFO] [PASS] TC_A11Y_009 (111ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-home [#9]
+[2026-12-11T08:18:51.193Z] [INFO] [START] TC_A11Y_010 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-predict [#10] {"priority":"High"}
+[2026-12-11T08:18:51.299Z] [INFO] [PASS] TC_A11Y_010 (106ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-predict [#10]
+[2026-12-11T08:18:51.299Z] [INFO] [START] TC_A11Y_011 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-network [#11] {"priority":"Medium"}
+[2026-12-11T08:18:51.408Z] [INFO] [PASS] TC_A11Y_011 (109ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-network [#11]
+[2026-12-11T08:18:51.408Z] [INFO] [START] TC_A11Y_012 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-drugs [#12] {"priority":"Low"}
+[2026-12-11T08:18:51.505Z] [INFO] [PASS] TC_A11Y_012 (97ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-drugs [#12]
+[2026-12-11T08:18:51.505Z] [INFO] [START] TC_A11Y_013 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-diseases [#13] {"priority":"High"}
+[2026-12-11T08:18:51.605Z] [INFO] [PASS] TC_A11Y_013 (100ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-diseases [#13]
+[2026-12-11T08:18:51.606Z] [INFO] [START] TC_A11Y_014 | Accessibility | Accessibility enabled/clickable & hit-target check on chatbot-floating-launcher [#14] {"priority":"Medium"}
+[2026-12-11T08:18:51.721Z] [INFO] [PASS] TC_A11Y_014 (115ms, retries=0) - Accessibility enabled/clickable & hit-target check on chatbot-floating-launcher [#14]
+[2026-12-11T08:18:51.721Z] [INFO] [START] TC_A11Y_015 | Accessibility | Accessibility enabled/clickable & hit-target check on header-brand-home [#15] {"priority":"Low"}
+[2026-12-11T08:18:51.820Z] [INFO] [PASS] TC_A11Y_015 (99ms, retries=0) - Accessibility enabled/clickable & hit-target check on header-brand-home [#15]
+[2026-12-11T08:18:51.820Z] [INFO] [START] TC_A11Y_016 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-home [#16] {"priority":"High"}
+[2026-12-11T08:18:51.926Z] [INFO] [PASS] TC_A11Y_016 (106ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-home [#16]
+[2026-12-11T08:18:51.926Z] [INFO] [START] TC_A11Y_017 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-predict [#17] {"priority":"Medium"}
+[2026-12-11T08:18:52.029Z] [INFO] [PASS] TC_A11Y_017 (103ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-predict [#17]
+[2026-12-11T08:18:52.029Z] [INFO] [START] TC_A11Y_018 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-network [#18] {"priority":"Low"}
+[2026-12-11T08:18:52.132Z] [INFO] [PASS] TC_A11Y_018 (103ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-network [#18]
+[2026-12-11T08:18:52.132Z] [INFO] [START] TC_A11Y_019 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-drugs [#19] {"priority":"High"}
+[2026-12-11T08:18:52.239Z] [INFO] [PASS] TC_A11Y_019 (107ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-drugs [#19]
+[2026-12-11T08:18:52.239Z] [INFO] [START] TC_A11Y_020 | Accessibility | Accessibility enabled/clickable & hit-target check on tab-diseases [#20] {"priority":"Medium"}
+[2026-12-11T08:18:52.335Z] [INFO] [PASS] TC_A11Y_020 (96ms, retries=0) - Accessibility enabled/clickable & hit-target check on tab-diseases [#20]
+[2026-12-11T08:18:52.335Z] [INFO] [START] TC_RESP_001 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#1] {"priority":"Critical"}
+[2026-12-11T08:18:53.934Z] [INFO] [PASS] TC_RESP_001 (1581ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#1]
+[2026-12-11T08:18:53.935Z] [INFO] [START] TC_RESP_002 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#2] {"priority":"Critical"}
+[2026-12-11T08:18:55.534Z] [INFO] [PASS] TC_RESP_002 (1599ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#2]
+[2026-12-11T08:18:55.534Z] [INFO] [START] TC_RESP_003 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#3] {"priority":"Critical"}
+[2026-12-11T08:18:57.147Z] [INFO] [PASS] TC_RESP_003 (1613ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#3]
+[2026-12-11T08:18:57.147Z] [INFO] [START] TC_RESP_004 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#4] {"priority":"High"}
+[2026-12-11T08:18:58.745Z] [INFO] [PASS] TC_RESP_004 (1598ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#4]
+[2026-12-11T08:18:58.746Z] [INFO] [START] TC_RESP_005 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#5] {"priority":"Medium"}
+[2026-12-11T08:19:00.360Z] [INFO] [PASS] TC_RESP_005 (1614ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#5]
+[2026-12-11T08:19:00.360Z] [INFO] [START] TC_RESP_006 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#6] {"priority":"Low"}
+[2026-12-11T08:19:02.391Z] [INFO] [PASS] TC_RESP_006 (2031ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#6]
+[2026-12-11T08:19:02.391Z] [INFO] [START] TC_RESP_007 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#7] {"priority":"High"}
+[2026-12-11T08:19:03.985Z] [INFO] [PASS] TC_RESP_007 (1594ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#7]
+[2026-12-11T08:19:03.985Z] [INFO] [START] TC_RESP_008 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#8] {"priority":"Medium"}
+[2026-12-11T08:19:05.566Z] [INFO] [PASS] TC_RESP_008 (1581ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#8]
+[2026-12-11T08:19:05.566Z] [INFO] [START] TC_RESP_009 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#9] {"priority":"Low"}
+[2026-12-11T08:19:07.154Z] [INFO] [PASS] TC_RESP_009 (1588ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#9]
+[2026-12-11T08:19:07.154Z] [INFO] [START] TC_RESP_010 | Responsive UI | Mobile portrait viewport hides desktop top nav & fits within screen width [#10] {"priority":"High"}
+[2026-12-11T08:19:08.744Z] [INFO] [PASS] TC_RESP_010 (1590ms, retries=0) - Mobile portrait viewport hides desktop top nav & fits within screen width [#10]
+[2026-12-11T08:19:08.744Z] [INFO] [START] TC_PERF_001 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#1] {"priority":"Critical"}
+[2026-12-11T08:19:08.770Z] [INFO] [PASS] TC_PERF_001 (5ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#1]
+[2026-12-11T08:19:08.770Z] [INFO] [START] TC_PERF_002 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#2] {"priority":"Critical"}
+[2026-12-11T08:19:10.426Z] [INFO] [PASS] TC_PERF_002 (1656ms, retries=0) - Native tab switch render latency < 2500ms [#2]
+[2026-12-11T08:19:10.426Z] [INFO] [START] TC_PERF_003 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#3] {"priority":"Critical"}
+[2026-12-11T08:19:10.429Z] [INFO] [PASS] TC_PERF_003 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#3]
+[2026-12-11T08:19:10.429Z] [INFO] [START] TC_PERF_004 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#4] {"priority":"Critical"}
+[2026-12-11T08:19:11.912Z] [INFO] [PASS] TC_PERF_004 (1483ms, retries=0) - Native tab switch render latency < 2500ms [#4]
+[2026-12-11T08:19:11.913Z] [INFO] [START] TC_PERF_005 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#5] {"priority":"Medium"}
+[2026-12-11T08:19:11.915Z] [INFO] [PASS] TC_PERF_005 (2ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#5]
+[2026-12-11T08:19:11.915Z] [INFO] [START] TC_PERF_006 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#6] {"priority":"Low"}
+[2026-12-11T08:19:13.395Z] [INFO] [PASS] TC_PERF_006 (1480ms, retries=0) - Native tab switch render latency < 2500ms [#6]
+[2026-12-11T08:19:13.396Z] [INFO] [START] TC_PERF_007 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#7] {"priority":"High"}
+[2026-12-11T08:19:13.398Z] [INFO] [PASS] TC_PERF_007 (2ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#7]
+[2026-12-11T08:19:13.398Z] [INFO] [START] TC_PERF_008 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#8] {"priority":"Medium"}
+[2026-12-11T08:19:14.895Z] [INFO] [PASS] TC_PERF_008 (1497ms, retries=0) - Native tab switch render latency < 2500ms [#8]
+[2026-12-11T08:19:14.895Z] [INFO] [START] TC_PERF_009 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#9] {"priority":"Low"}
+[2026-12-11T08:19:14.897Z] [INFO] [PASS] TC_PERF_009 (2ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#9]
+[2026-12-11T08:19:14.897Z] [INFO] [START] TC_PERF_010 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#10] {"priority":"High"}
+[2026-12-11T08:19:16.380Z] [INFO] [PASS] TC_PERF_010 (1483ms, retries=0) - Native tab switch render latency < 2500ms [#10]
+[2026-12-11T08:19:16.380Z] [INFO] [START] TC_PERF_011 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#11] {"priority":"Medium"}
+[2026-12-11T08:19:16.382Z] [INFO] [PASS] TC_PERF_011 (2ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#11]
+[2026-12-11T08:19:16.383Z] [INFO] [START] TC_PERF_012 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#12] {"priority":"Low"}
+[2026-12-11T08:19:17.894Z] [INFO] [PASS] TC_PERF_012 (1511ms, retries=0) - Native tab switch render latency < 2500ms [#12]
+[2026-12-11T08:19:17.895Z] [INFO] [START] TC_PERF_013 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#13] {"priority":"High"}
+[2026-12-11T08:19:17.897Z] [INFO] [PASS] TC_PERF_013 (2ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#13]
+[2026-12-11T08:19:17.897Z] [INFO] [START] TC_PERF_014 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#14] {"priority":"Medium"}
+[2026-12-11T08:19:19.382Z] [INFO] [PASS] TC_PERF_014 (1485ms, retries=0) - Native tab switch render latency < 2500ms [#14]
+[2026-12-11T08:19:19.382Z] [INFO] [START] TC_PERF_015 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#15] {"priority":"Low"}
+[2026-12-11T08:19:19.385Z] [INFO] [PASS] TC_PERF_015 (3ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#15]
+[2026-12-11T08:19:19.385Z] [INFO] [START] TC_PERF_016 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#16] {"priority":"High"}
+[2026-12-11T08:19:20.876Z] [INFO] [PASS] TC_PERF_016 (1491ms, retries=0) - Native tab switch render latency < 2500ms [#16]
+[2026-12-11T08:19:20.876Z] [INFO] [START] TC_PERF_017 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#17] {"priority":"Medium"}
+[2026-12-11T08:19:20.878Z] [INFO] [PASS] TC_PERF_017 (2ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#17]
+[2026-12-11T08:19:20.878Z] [INFO] [START] TC_PERF_018 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#18] {"priority":"Low"}
+[2026-12-11T08:19:22.381Z] [INFO] [PASS] TC_PERF_018 (1503ms, retries=0) - Native tab switch render latency < 2500ms [#18]
+[2026-12-11T08:19:22.381Z] [INFO] [START] TC_PERF_019 | Performance Smoke Tests | Backend /api/v1/health response SLA < 1500ms [#19] {"priority":"High"}
+[2026-12-11T08:19:22.383Z] [INFO] [PASS] TC_PERF_019 (2ms, retries=0) - Backend /api/v1/health response SLA < 1500ms [#19]
+[2026-12-11T08:19:22.514Z] [INFO] Closed Appium session cleanly
