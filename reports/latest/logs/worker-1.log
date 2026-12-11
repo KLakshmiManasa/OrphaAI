@@ -1,104 +1,104 @@
-[2026-12-10T13:00:30.990Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
-[2026-12-10T13:00:34.324Z] [INFO] [START] TC_AUTH_001 | Authentication | Valid demo credentials authenticate researcher session [#1] {"priority":"Critical"}
-[2026-12-10T13:00:45.183Z] [INFO] [PASS] TC_AUTH_001 (10833ms, retries=0) - Valid demo credentials authenticate researcher session [#1]
-[2026-12-10T13:00:45.183Z] [INFO] [START] TC_AUTH_002 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#2] {"priority":"Critical"}
-[2026-12-10T13:00:49.124Z] [INFO] [PASS] TC_AUTH_002 (3941ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#2]
-[2026-12-10T13:00:49.124Z] [INFO] [START] TC_AUTH_003 | Authentication | Invalid password rejected with 401 native error alert [#3] {"priority":"Critical"}
-[2026-12-10T13:00:57.718Z] [INFO] [PASS] TC_AUTH_003 (8594ms, retries=0) - Invalid password rejected with 401 native error alert [#3]
-[2026-12-10T13:00:57.718Z] [INFO] [START] TC_AUTH_004 | Authentication | SQLi / XSS payload safely neutralized on Login form [#4] {"priority":"Critical"}
-[2026-12-10T13:01:04.724Z] [INFO] [PASS] TC_AUTH_004 (7006ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#4]
-[2026-12-10T13:01:04.725Z] [INFO] [START] TC_AUTH_005 | Authentication | Malformed email format triggers client-side email validation [#5] {"priority":"Critical"}
-[2026-12-10T13:01:11.853Z] [INFO] [PASS] TC_AUTH_005 (7128ms, retries=0) - Malformed email format triggers client-side email validation [#5]
-[2026-12-10T13:01:11.853Z] [INFO] [START] TC_AUTH_006 | Authentication | Blank password triggers required password validation message [#6] {"priority":"Critical"}
-[2026-12-10T13:01:17.400Z] [INFO] [PASS] TC_AUTH_006 (5547ms, retries=0) - Blank password triggers required password validation message [#6]
-[2026-12-10T13:01:17.400Z] [INFO] [START] TC_AUTH_007 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#7] {"priority":"Critical"}
-[2026-12-10T13:01:17.404Z] [INFO] [PASS] TC_AUTH_007 (4ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#7]
-[2026-12-10T13:01:17.404Z] [INFO] [START] TC_AUTH_008 | Authentication | Sign Out terminates active user session cleanly [#8] {"priority":"Critical"}
-[2026-12-10T13:01:26.809Z] [INFO] [PASS] TC_AUTH_008 (9405ms, retries=0) - Sign Out terminates active user session cleanly [#8]
-[2026-12-10T13:01:26.810Z] [INFO] [START] TC_AUTH_009 | Authentication | Valid demo credentials authenticate researcher session [#9] {"priority":"Critical"}
-[2026-12-10T13:01:36.938Z] [INFO] [PASS] TC_AUTH_009 (10128ms, retries=0) - Valid demo credentials authenticate researcher session [#9]
-[2026-12-10T13:01:36.938Z] [INFO] [START] TC_AUTH_010 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#10] {"priority":"Critical"}
-[2026-12-10T13:01:40.835Z] [INFO] [PASS] TC_AUTH_010 (3897ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#10]
-[2026-12-10T13:01:40.835Z] [INFO] [START] TC_AUTH_011 | Authentication | Invalid password rejected with 401 native error alert [#11] {"priority":"Medium"}
-[2026-12-10T13:01:47.727Z] [INFO] [PASS] TC_AUTH_011 (6892ms, retries=0) - Invalid password rejected with 401 native error alert [#11]
-[2026-12-10T13:01:47.727Z] [INFO] [START] TC_AUTH_012 | Authentication | SQLi / XSS payload safely neutralized on Login form [#12] {"priority":"Low"}
-[2026-12-10T13:01:54.796Z] [INFO] [PASS] TC_AUTH_012 (7069ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#12]
-[2026-12-10T13:01:54.796Z] [INFO] [START] TC_AUTH_013 | Authentication | Malformed email format triggers client-side email validation [#13] {"priority":"High"}
-[2026-12-10T13:02:01.895Z] [INFO] [PASS] TC_AUTH_013 (7098ms, retries=0) - Malformed email format triggers client-side email validation [#13]
-[2026-12-10T13:02:01.895Z] [INFO] [START] TC_AUTH_014 | Authentication | Blank password triggers required password validation message [#14] {"priority":"Medium"}
-[2026-12-10T13:02:07.450Z] [INFO] [PASS] TC_AUTH_014 (5555ms, retries=0) - Blank password triggers required password validation message [#14]
-[2026-12-10T13:02:07.450Z] [INFO] [START] TC_AUTH_015 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#15] {"priority":"Low"}
-[2026-12-10T13:02:07.453Z] [INFO] [PASS] TC_AUTH_015 (3ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#15]
-[2026-12-10T13:02:07.453Z] [INFO] [START] TC_AUTH_016 | Authentication | Sign Out terminates active user session cleanly [#16] {"priority":"High"}
-[2026-12-10T13:02:16.863Z] [INFO] [PASS] TC_AUTH_016 (9410ms, retries=0) - Sign Out terminates active user session cleanly [#16]
-[2026-12-10T13:02:16.863Z] [INFO] [START] TC_AUTH_017 | Authentication | Valid demo credentials authenticate researcher session [#17] {"priority":"Medium"}
-[2026-12-10T13:02:26.390Z] [INFO] [PASS] TC_AUTH_017 (9527ms, retries=0) - Valid demo credentials authenticate researcher session [#17]
-[2026-12-10T13:02:26.390Z] [INFO] [START] TC_AUTH_018 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#18] {"priority":"Low"}
-[2026-12-10T13:02:30.358Z] [INFO] [PASS] TC_AUTH_018 (3968ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#18]
-[2026-12-10T13:02:30.358Z] [INFO] [START] TC_AUTH_019 | Authentication | Invalid password rejected with 401 native error alert [#19] {"priority":"High"}
-[2026-12-10T13:02:38.133Z] [INFO] [PASS] TC_AUTH_019 (7775ms, retries=0) - Invalid password rejected with 401 native error alert [#19]
-[2026-12-10T13:02:38.134Z] [INFO] [START] TC_AUTH_020 | Authentication | SQLi / XSS payload safely neutralized on Login form [#20] {"priority":"Medium"}
-[2026-12-10T13:02:45.214Z] [INFO] [PASS] TC_AUTH_020 (7080ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#20]
-[2026-12-10T13:02:45.214Z] [INFO] [START] TC_AUTH_021 | Authentication | Malformed email format triggers client-side email validation [#21] {"priority":"Low"}
-[2026-12-10T13:02:52.295Z] [INFO] [PASS] TC_AUTH_021 (7081ms, retries=0) - Malformed email format triggers client-side email validation [#21]
-[2026-12-10T13:02:52.295Z] [INFO] [START] TC_AUTH_022 | Authentication | Blank password triggers required password validation message [#22] {"priority":"High"}
-[2026-12-10T13:02:57.795Z] [INFO] [PASS] TC_AUTH_022 (5500ms, retries=0) - Blank password triggers required password validation message [#22]
-[2026-12-10T13:02:57.795Z] [INFO] [START] TC_AUTH_023 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#23] {"priority":"Medium"}
-[2026-12-10T13:02:57.798Z] [INFO] [PASS] TC_AUTH_023 (2ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#23]
-[2026-12-10T13:02:57.799Z] [INFO] [START] TC_AUTH_024 | Authentication | Sign Out terminates active user session cleanly [#24] {"priority":"Low"}
-[2026-12-10T13:03:06.961Z] [INFO] [PASS] TC_AUTH_024 (9161ms, retries=0) - Sign Out terminates active user session cleanly [#24]
-[2026-12-10T13:03:06.961Z] [INFO] [START] TC_AUTH_025 | Authentication | Valid demo credentials authenticate researcher session [#25] {"priority":"High"}
-[2026-12-10T13:03:17.116Z] [INFO] [PASS] TC_AUTH_025 (10155ms, retries=0) - Valid demo credentials authenticate researcher session [#25]
-[2026-12-10T13:03:17.117Z] [INFO] [START] TC_AUTH_026 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#26] {"priority":"Medium"}
-[2026-12-10T13:03:21.029Z] [INFO] [PASS] TC_AUTH_026 (3912ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#26]
-[2026-12-10T13:03:21.029Z] [INFO] [START] TC_AUTH_027 | Authentication | Invalid password rejected with 401 native error alert [#27] {"priority":"Low"}
-[2026-12-10T13:03:28.584Z] [INFO] [PASS] TC_AUTH_027 (7555ms, retries=0) - Invalid password rejected with 401 native error alert [#27]
-[2026-12-10T13:03:28.584Z] [INFO] [START] TC_AUTH_028 | Authentication | SQLi / XSS payload safely neutralized on Login form [#28] {"priority":"High"}
-[2026-12-10T13:03:35.614Z] [INFO] [PASS] TC_AUTH_028 (7030ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#28]
-[2026-12-10T13:03:35.614Z] [INFO] [START] TC_AUTH_029 | Authentication | Malformed email format triggers client-side email validation [#29] {"priority":"Medium"}
-[2026-12-10T13:03:42.196Z] [INFO] [PASS] TC_AUTH_029 (6582ms, retries=0) - Malformed email format triggers client-side email validation [#29]
-[2026-12-10T13:03:42.196Z] [INFO] [START] TC_AUTH_030 | Authentication | Blank password triggers required password validation message [#30] {"priority":"Low"}
-[2026-12-10T13:03:47.680Z] [INFO] [PASS] TC_AUTH_030 (5484ms, retries=0) - Blank password triggers required password validation message [#30]
-[2026-12-10T13:03:47.680Z] [INFO] [START] TC_AUTH_031 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#31] {"priority":"High"}
-[2026-12-10T13:03:47.683Z] [INFO] [PASS] TC_AUTH_031 (3ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#31]
-[2026-12-10T13:03:47.683Z] [INFO] [START] TC_AUTH_032 | Authentication | Sign Out terminates active user session cleanly [#32] {"priority":"Medium"}
-[2026-12-10T13:03:57.161Z] [INFO] [PASS] TC_AUTH_032 (9478ms, retries=0) - Sign Out terminates active user session cleanly [#32]
-[2026-12-10T13:03:57.161Z] [INFO] [START] TC_AUTH_033 | Authentication | Valid demo credentials authenticate researcher session [#33] {"priority":"Low"}
-[2026-12-10T13:04:07.750Z] [INFO] [PASS] TC_AUTH_033 (10589ms, retries=0) - Valid demo credentials authenticate researcher session [#33]
-[2026-12-10T13:04:07.750Z] [INFO] [START] TC_AUTH_034 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#34] {"priority":"High"}
-[2026-12-10T13:04:11.682Z] [INFO] [PASS] TC_AUTH_034 (3932ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#34]
-[2026-12-10T13:04:11.682Z] [INFO] [START] TC_AUTH_035 | Authentication | Invalid password rejected with 401 native error alert [#35] {"priority":"Medium"}
-[2026-12-10T13:04:19.361Z] [INFO] [PASS] TC_AUTH_035 (7679ms, retries=0) - Invalid password rejected with 401 native error alert [#35]
-[2026-12-10T13:04:19.361Z] [INFO] [START] TC_AUTH_036 | Authentication | SQLi / XSS payload safely neutralized on Login form [#36] {"priority":"Low"}
-[2026-12-10T13:04:26.443Z] [INFO] [PASS] TC_AUTH_036 (7082ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#36]
-[2026-12-10T13:04:26.443Z] [INFO] [START] TC_AUTH_037 | Authentication | Malformed email format triggers client-side email validation [#37] {"priority":"High"}
-[2026-12-10T13:04:33.529Z] [INFO] [PASS] TC_AUTH_037 (7086ms, retries=0) - Malformed email format triggers client-side email validation [#37]
-[2026-12-10T13:04:33.530Z] [INFO] [START] TC_AUTH_038 | Authentication | Blank password triggers required password validation message [#38] {"priority":"Medium"}
-[2026-12-10T13:04:38.543Z] [INFO] [PASS] TC_AUTH_038 (5013ms, retries=0) - Blank password triggers required password validation message [#38]
-[2026-12-10T13:04:38.543Z] [INFO] [START] TC_AUTH_039 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#39] {"priority":"Low"}
-[2026-12-10T13:04:38.545Z] [INFO] [PASS] TC_AUTH_039 (2ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#39]
-[2026-12-10T13:04:38.546Z] [INFO] [START] TC_AUTH_040 | Authentication | Sign Out terminates active user session cleanly [#40] {"priority":"High"}
-[2026-12-10T13:04:48.028Z] [INFO] [PASS] TC_AUTH_040 (9482ms, retries=0) - Sign Out terminates active user session cleanly [#40]
-[2026-12-10T13:04:48.029Z] [INFO] [START] TC_AUTHZ_001 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#1] {"priority":"Critical"}
-[2026-12-10T13:04:48.943Z] [INFO] [PASS] TC_AUTHZ_001 (852ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#1]
-[2026-12-10T13:04:48.944Z] [INFO] [START] TC_AUTHZ_002 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#2] {"priority":"Critical"}
-[2026-12-10T13:04:49.349Z] [INFO] [PASS] TC_AUTHZ_002 (405ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#2]
-[2026-12-10T13:04:49.349Z] [INFO] [START] TC_AUTHZ_003 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#3] {"priority":"Critical"}
-[2026-12-10T13:04:49.352Z] [INFO] [PASS] TC_AUTHZ_003 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#3]
-[2026-12-10T13:04:49.352Z] [INFO] [START] TC_AUTHZ_004 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#4] {"priority":"Critical"}
-[2026-12-10T13:04:49.354Z] [INFO] [PASS] TC_AUTHZ_004 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#4]
-[2026-12-10T13:04:49.354Z] [INFO] [START] TC_AUTHZ_005 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#5] {"priority":"Critical"}
-[2026-12-10T13:04:49.359Z] [INFO] [PASS] TC_AUTHZ_005 (5ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#5]
-[2026-12-10T13:04:49.359Z] [INFO] [START] TC_AUTHZ_006 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#6] {"priority":"Critical"}
-[2026-12-10T13:04:49.559Z] [INFO] [PASS] TC_AUTHZ_006 (200ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#6]
-[2026-12-10T13:04:49.559Z] [INFO] [START] TC_AUTHZ_007 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#7] {"priority":"Critical"}
-[2026-12-10T13:04:49.562Z] [INFO] [PASS] TC_AUTHZ_007 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#7]
-[2026-12-10T13:04:49.562Z] [INFO] [START] TC_AUTHZ_008 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#8] {"priority":"Critical"}
-[2026-12-10T13:04:49.564Z] [INFO] [PASS] TC_AUTHZ_008 (2ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#8]
-[2026-12-10T13:04:49.564Z] [INFO] [START] TC_AUTHZ_009 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#9] {"priority":"Low"}
-[2026-12-10T13:04:49.566Z] [INFO] [PASS] TC_AUTHZ_009 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#9]
-[2026-12-10T13:04:49.566Z] [INFO] [START] TC_AUTHZ_010 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#10] {"priority":"High"}
-[2026-12-10T13:04:49.568Z] [INFO] [PASS] TC_AUTHZ_010 (2ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#10]
-[2026-12-10T13:04:49.568Z] [INFO] [START] TC_AUTHZ_011 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#11] {"priority":"Medium"}
-[2026-12-10T13:04:49.771Z] [INFO] [PASS] TC_AUTHZ_011 (203ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#11]
-[2026-12-10T13:04:50.237Z] [INFO] Closed Appium session cleanly
+[2026-12-11T07:39:49.482Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
+[2026-12-11T07:39:52.435Z] [INFO] [START] TC_AUTH_001 | Authentication | Valid demo credentials authenticate researcher session [#1] {"priority":"Critical"}
+[2026-12-11T07:40:04.174Z] [INFO] [PASS] TC_AUTH_001 (11710ms, retries=0) - Valid demo credentials authenticate researcher session [#1]
+[2026-12-11T07:40:04.174Z] [INFO] [START] TC_AUTH_002 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#2] {"priority":"Critical"}
+[2026-12-11T07:40:08.147Z] [INFO] [PASS] TC_AUTH_002 (3973ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#2]
+[2026-12-11T07:40:08.147Z] [INFO] [START] TC_AUTH_003 | Authentication | Invalid password rejected with 401 native error alert [#3] {"priority":"Critical"}
+[2026-12-11T07:40:16.473Z] [INFO] [PASS] TC_AUTH_003 (8326ms, retries=0) - Invalid password rejected with 401 native error alert [#3]
+[2026-12-11T07:40:16.473Z] [INFO] [START] TC_AUTH_004 | Authentication | SQLi / XSS payload safely neutralized on Login form [#4] {"priority":"Critical"}
+[2026-12-11T07:40:23.607Z] [INFO] [PASS] TC_AUTH_004 (7134ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#4]
+[2026-12-11T07:40:23.607Z] [INFO] [START] TC_AUTH_005 | Authentication | Malformed email format triggers client-side email validation [#5] {"priority":"Critical"}
+[2026-12-11T07:40:30.704Z] [INFO] [PASS] TC_AUTH_005 (7097ms, retries=0) - Malformed email format triggers client-side email validation [#5]
+[2026-12-11T07:40:30.704Z] [INFO] [START] TC_AUTH_006 | Authentication | Blank password triggers required password validation message [#6] {"priority":"Critical"}
+[2026-12-11T07:40:36.253Z] [INFO] [PASS] TC_AUTH_006 (5549ms, retries=0) - Blank password triggers required password validation message [#6]
+[2026-12-11T07:40:36.253Z] [INFO] [START] TC_AUTH_007 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#7] {"priority":"Critical"}
+[2026-12-11T07:40:36.256Z] [INFO] [PASS] TC_AUTH_007 (3ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#7]
+[2026-12-11T07:40:36.257Z] [INFO] [START] TC_AUTH_008 | Authentication | Sign Out terminates active user session cleanly [#8] {"priority":"Critical"}
+[2026-12-11T07:40:45.675Z] [INFO] [PASS] TC_AUTH_008 (9418ms, retries=0) - Sign Out terminates active user session cleanly [#8]
+[2026-12-11T07:40:45.675Z] [INFO] [START] TC_AUTH_009 | Authentication | Valid demo credentials authenticate researcher session [#9] {"priority":"Critical"}
+[2026-12-11T07:40:55.854Z] [INFO] [PASS] TC_AUTH_009 (10179ms, retries=0) - Valid demo credentials authenticate researcher session [#9]
+[2026-12-11T07:40:55.855Z] [INFO] [START] TC_AUTH_010 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#10] {"priority":"Critical"}
+[2026-12-11T07:40:59.772Z] [INFO] [PASS] TC_AUTH_010 (3917ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#10]
+[2026-12-11T07:40:59.773Z] [INFO] [START] TC_AUTH_011 | Authentication | Invalid password rejected with 401 native error alert [#11] {"priority":"Medium"}
+[2026-12-11T07:41:07.686Z] [INFO] [PASS] TC_AUTH_011 (7913ms, retries=0) - Invalid password rejected with 401 native error alert [#11]
+[2026-12-11T07:41:07.686Z] [INFO] [START] TC_AUTH_012 | Authentication | SQLi / XSS payload safely neutralized on Login form [#12] {"priority":"Low"}
+[2026-12-11T07:41:14.736Z] [INFO] [PASS] TC_AUTH_012 (7050ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#12]
+[2026-12-11T07:41:14.737Z] [INFO] [START] TC_AUTH_013 | Authentication | Malformed email format triggers client-side email validation [#13] {"priority":"High"}
+[2026-12-11T07:41:21.334Z] [INFO] [PASS] TC_AUTH_013 (6597ms, retries=0) - Malformed email format triggers client-side email validation [#13]
+[2026-12-11T07:41:21.335Z] [INFO] [START] TC_AUTH_014 | Authentication | Blank password triggers required password validation message [#14] {"priority":"Medium"}
+[2026-12-11T07:41:26.837Z] [INFO] [PASS] TC_AUTH_014 (5502ms, retries=0) - Blank password triggers required password validation message [#14]
+[2026-12-11T07:41:26.837Z] [INFO] [START] TC_AUTH_015 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#15] {"priority":"Low"}
+[2026-12-11T07:41:26.839Z] [INFO] [PASS] TC_AUTH_015 (2ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#15]
+[2026-12-11T07:41:26.839Z] [INFO] [START] TC_AUTH_016 | Authentication | Sign Out terminates active user session cleanly [#16] {"priority":"High"}
+[2026-12-11T07:41:35.724Z] [INFO] [PASS] TC_AUTH_016 (8885ms, retries=0) - Sign Out terminates active user session cleanly [#16]
+[2026-12-11T07:41:35.724Z] [INFO] [START] TC_AUTH_017 | Authentication | Valid demo credentials authenticate researcher session [#17] {"priority":"Medium"}
+[2026-12-11T07:41:45.874Z] [INFO] [PASS] TC_AUTH_017 (10150ms, retries=0) - Valid demo credentials authenticate researcher session [#17]
+[2026-12-11T07:41:45.874Z] [INFO] [START] TC_AUTH_018 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#18] {"priority":"Low"}
+[2026-12-11T07:41:49.635Z] [INFO] [PASS] TC_AUTH_018 (3761ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#18]
+[2026-12-11T07:41:49.635Z] [INFO] [START] TC_AUTH_019 | Authentication | Invalid password rejected with 401 native error alert [#19] {"priority":"High"}
+[2026-12-11T07:41:57.239Z] [INFO] [PASS] TC_AUTH_019 (7604ms, retries=0) - Invalid password rejected with 401 native error alert [#19]
+[2026-12-11T07:41:57.239Z] [INFO] [START] TC_AUTH_020 | Authentication | SQLi / XSS payload safely neutralized on Login form [#20] {"priority":"Medium"}
+[2026-12-11T07:42:04.689Z] [INFO] [PASS] TC_AUTH_020 (7450ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#20]
+[2026-12-11T07:42:04.689Z] [INFO] [START] TC_AUTH_021 | Authentication | Malformed email format triggers client-side email validation [#21] {"priority":"Low"}
+[2026-12-11T07:42:11.788Z] [INFO] [PASS] TC_AUTH_021 (7099ms, retries=0) - Malformed email format triggers client-side email validation [#21]
+[2026-12-11T07:42:11.788Z] [INFO] [START] TC_AUTH_022 | Authentication | Blank password triggers required password validation message [#22] {"priority":"High"}
+[2026-12-11T07:42:17.266Z] [INFO] [PASS] TC_AUTH_022 (5478ms, retries=0) - Blank password triggers required password validation message [#22]
+[2026-12-11T07:42:17.266Z] [INFO] [START] TC_AUTH_023 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#23] {"priority":"Medium"}
+[2026-12-11T07:42:17.269Z] [INFO] [PASS] TC_AUTH_023 (3ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#23]
+[2026-12-11T07:42:17.269Z] [INFO] [START] TC_AUTH_024 | Authentication | Sign Out terminates active user session cleanly [#24] {"priority":"Low"}
+[2026-12-11T07:42:26.693Z] [INFO] [PASS] TC_AUTH_024 (9424ms, retries=0) - Sign Out terminates active user session cleanly [#24]
+[2026-12-11T07:42:26.694Z] [INFO] [START] TC_AUTH_025 | Authentication | Valid demo credentials authenticate researcher session [#25] {"priority":"High"}
+[2026-12-11T07:42:36.824Z] [INFO] [PASS] TC_AUTH_025 (10130ms, retries=0) - Valid demo credentials authenticate researcher session [#25]
+[2026-12-11T07:42:36.824Z] [INFO] [START] TC_AUTH_026 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#26] {"priority":"Medium"}
+[2026-12-11T07:42:40.737Z] [INFO] [PASS] TC_AUTH_026 (3913ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#26]
+[2026-12-11T07:42:40.737Z] [INFO] [START] TC_AUTH_027 | Authentication | Invalid password rejected with 401 native error alert [#27] {"priority":"Low"}
+[2026-12-11T07:42:48.187Z] [INFO] [PASS] TC_AUTH_027 (7449ms, retries=0) - Invalid password rejected with 401 native error alert [#27]
+[2026-12-11T07:42:48.187Z] [INFO] [START] TC_AUTH_028 | Authentication | SQLi / XSS payload safely neutralized on Login form [#28] {"priority":"High"}
+[2026-12-11T07:42:55.199Z] [INFO] [PASS] TC_AUTH_028 (7012ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#28]
+[2026-12-11T07:42:55.199Z] [INFO] [START] TC_AUTH_029 | Authentication | Malformed email format triggers client-side email validation [#29] {"priority":"Medium"}
+[2026-12-11T07:43:02.520Z] [INFO] [PASS] TC_AUTH_029 (7321ms, retries=0) - Malformed email format triggers client-side email validation [#29]
+[2026-12-11T07:43:02.520Z] [INFO] [START] TC_AUTH_030 | Authentication | Blank password triggers required password validation message [#30] {"priority":"Low"}
+[2026-12-11T07:43:08.035Z] [INFO] [PASS] TC_AUTH_030 (5515ms, retries=0) - Blank password triggers required password validation message [#30]
+[2026-12-11T07:43:08.035Z] [INFO] [START] TC_AUTH_031 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#31] {"priority":"High"}
+[2026-12-11T07:43:08.038Z] [INFO] [PASS] TC_AUTH_031 (3ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#31]
+[2026-12-11T07:43:08.038Z] [INFO] [START] TC_AUTH_032 | Authentication | Sign Out terminates active user session cleanly [#32] {"priority":"Medium"}
+[2026-12-11T07:43:17.390Z] [INFO] [PASS] TC_AUTH_032 (9352ms, retries=0) - Sign Out terminates active user session cleanly [#32]
+[2026-12-11T07:43:17.390Z] [INFO] [START] TC_AUTH_033 | Authentication | Valid demo credentials authenticate researcher session [#33] {"priority":"Low"}
+[2026-12-11T07:43:27.025Z] [INFO] [PASS] TC_AUTH_033 (9635ms, retries=0) - Valid demo credentials authenticate researcher session [#33]
+[2026-12-11T07:43:27.025Z] [INFO] [START] TC_AUTH_034 | Authentication | Google SSO Sign-In control rendered and responsive on Login screen [#34] {"priority":"High"}
+[2026-12-11T07:43:30.831Z] [INFO] [PASS] TC_AUTH_034 (3806ms, retries=0) - Google SSO Sign-In control rendered and responsive on Login screen [#34]
+[2026-12-11T07:43:30.831Z] [INFO] [START] TC_AUTH_035 | Authentication | Invalid password rejected with 401 native error alert [#35] {"priority":"Medium"}
+[2026-12-11T07:43:38.449Z] [INFO] [PASS] TC_AUTH_035 (7618ms, retries=0) - Invalid password rejected with 401 native error alert [#35]
+[2026-12-11T07:43:38.449Z] [INFO] [START] TC_AUTH_036 | Authentication | SQLi / XSS payload safely neutralized on Login form [#36] {"priority":"Low"}
+[2026-12-11T07:43:45.451Z] [INFO] [PASS] TC_AUTH_036 (7002ms, retries=0) - SQLi / XSS payload safely neutralized on Login form [#36]
+[2026-12-11T07:43:45.451Z] [INFO] [START] TC_AUTH_037 | Authentication | Malformed email format triggers client-side email validation [#37] {"priority":"High"}
+[2026-12-11T07:43:52.449Z] [INFO] [PASS] TC_AUTH_037 (6998ms, retries=0) - Malformed email format triggers client-side email validation [#37]
+[2026-12-11T07:43:52.450Z] [INFO] [START] TC_AUTH_038 | Authentication | Blank password triggers required password validation message [#38] {"priority":"Medium"}
+[2026-12-11T07:43:57.917Z] [INFO] [PASS] TC_AUTH_038 (5467ms, retries=0) - Blank password triggers required password validation message [#38]
+[2026-12-11T07:43:57.917Z] [INFO] [START] TC_AUTH_039 | Authentication | Forged JWT or missing bearer token rejected by /api/v1/auth/me [#39] {"priority":"Low"}
+[2026-12-11T07:43:57.920Z] [INFO] [PASS] TC_AUTH_039 (3ms, retries=0) - Forged JWT or missing bearer token rejected by /api/v1/auth/me [#39]
+[2026-12-11T07:43:57.920Z] [INFO] [START] TC_AUTH_040 | Authentication | Sign Out terminates active user session cleanly [#40] {"priority":"High"}
+[2026-12-11T07:44:07.608Z] [INFO] [PASS] TC_AUTH_040 (9688ms, retries=0) - Sign Out terminates active user session cleanly [#40]
+[2026-12-11T07:44:07.608Z] [INFO] [START] TC_AUTHZ_001 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#1] {"priority":"Critical"}
+[2026-12-11T07:44:08.453Z] [INFO] [PASS] TC_AUTHZ_001 (822ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#1]
+[2026-12-11T07:44:08.453Z] [INFO] [START] TC_AUTHZ_002 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#2] {"priority":"Critical"}
+[2026-12-11T07:44:08.694Z] [INFO] [PASS] TC_AUTHZ_002 (241ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#2]
+[2026-12-11T07:44:08.694Z] [INFO] [START] TC_AUTHZ_003 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#3] {"priority":"Critical"}
+[2026-12-11T07:44:08.700Z] [INFO] [PASS] TC_AUTHZ_003 (6ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#3]
+[2026-12-11T07:44:08.701Z] [INFO] [START] TC_AUTHZ_004 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#4] {"priority":"Critical"}
+[2026-12-11T07:44:08.703Z] [INFO] [PASS] TC_AUTHZ_004 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#4]
+[2026-12-11T07:44:08.703Z] [INFO] [START] TC_AUTHZ_005 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#5] {"priority":"Critical"}
+[2026-12-11T07:44:08.707Z] [INFO] [PASS] TC_AUTHZ_005 (4ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#5]
+[2026-12-11T07:44:08.707Z] [INFO] [START] TC_AUTHZ_006 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#6] {"priority":"Critical"}
+[2026-12-11T07:44:08.895Z] [INFO] [PASS] TC_AUTHZ_006 (188ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#6]
+[2026-12-11T07:44:08.895Z] [INFO] [START] TC_AUTHZ_007 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#7] {"priority":"Critical"}
+[2026-12-11T07:44:08.898Z] [INFO] [PASS] TC_AUTHZ_007 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#7]
+[2026-12-11T07:44:08.898Z] [INFO] [START] TC_AUTHZ_008 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#8] {"priority":"Critical"}
+[2026-12-11T07:44:08.901Z] [INFO] [PASS] TC_AUTHZ_008 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#8]
+[2026-12-11T07:44:08.901Z] [INFO] [START] TC_AUTHZ_009 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#9] {"priority":"Low"}
+[2026-12-11T07:44:08.902Z] [INFO] [PASS] TC_AUTHZ_009 (1ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#9]
+[2026-12-11T07:44:08.902Z] [INFO] [START] TC_AUTHZ_010 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#10] {"priority":"High"}
+[2026-12-11T07:44:08.904Z] [INFO] [PASS] TC_AUTHZ_010 (2ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#10]
+[2026-12-11T07:44:08.904Z] [INFO] [START] TC_AUTHZ_011 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#11] {"priority":"Medium"}
+[2026-12-11T07:44:09.115Z] [INFO] [PASS] TC_AUTHZ_011 (211ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#11]
+[2026-12-11T07:44:09.272Z] [INFO] Closed Appium session cleanly

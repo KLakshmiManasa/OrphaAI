@@ -1,114 +1,113 @@
-[2026-12-10T13:00:04.543Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
-[2026-12-10T13:00:08.155Z] [INFO] [START] TC_PERF_020 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#20] {"priority":"Medium"}
-[2026-12-10T13:00:20.787Z] [INFO] [PASS] TC_PERF_020 (12602ms, retries=0) - Native tab switch render latency < 2500ms [#20]
-[2026-12-10T13:00:20.788Z] [INFO] [START] TC_REGN_001 | Regression Suite | Regression: Security response headers present on Flask API [#1] {"priority":"Critical"}
-[2026-12-10T13:00:20.821Z] [INFO] [PASS] TC_REGN_001 (5ms, retries=0) - Regression: Security response headers present on Flask API [#1]
-[2026-12-10T13:00:20.821Z] [INFO] [START] TC_REGN_002 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#2] {"priority":"Critical"}
-[2026-12-10T13:00:20.824Z] [INFO] [PASS] TC_REGN_002 (3ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#2]
-[2026-12-10T13:00:20.824Z] [INFO] [START] TC_REGN_003 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#3] {"priority":"Critical"}
-[2026-12-10T13:00:23.105Z] [INFO] [PASS] TC_REGN_003 (2281ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#3]
-[2026-12-10T13:00:23.106Z] [INFO] [START] TC_REGN_004 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#4] {"priority":"Critical"}
-[2026-12-10T13:00:47.347Z] [WARN] Retrying TC_REGN_004 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?predict-disease-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:00:59.784Z] [ERROR] [FAIL] TC_REGN_004 (36538ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:00:59.784Z] [INFO] [START] TC_REGN_005 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#5] {"priority":"Critical"}
-[2026-12-10T13:01:13.072Z] [INFO] [PASS] TC_REGN_005 (13288ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#5]
-[2026-12-10T13:01:13.073Z] [INFO] [START] TC_REGN_006 | Regression Suite | Regression: Security response headers present on Flask API [#6] {"priority":"Critical"}
-[2026-12-10T13:01:13.077Z] [INFO] [PASS] TC_REGN_006 (4ms, retries=0) - Regression: Security response headers present on Flask API [#6]
-[2026-12-10T13:01:13.077Z] [INFO] [START] TC_REGN_007 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#7] {"priority":"Critical"}
-[2026-12-10T13:01:13.080Z] [INFO] [PASS] TC_REGN_007 (3ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#7]
-[2026-12-10T13:01:13.081Z] [INFO] [START] TC_REGN_008 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#8] {"priority":"Critical"}
-[2026-12-10T13:01:15.352Z] [INFO] [PASS] TC_REGN_008 (2271ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#8]
-[2026-12-10T13:01:15.352Z] [INFO] [START] TC_REGN_009 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#9] {"priority":"Low"}
-[2026-12-10T13:01:28.231Z] [WARN] Retrying TC_REGN_009 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:01:40.565Z] [ERROR] [FAIL] TC_REGN_009 (25112ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:01:40.565Z] [INFO] [START] TC_REGN_010 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#10] {"priority":"High"}
-[2026-12-10T13:01:42.769Z] [INFO] [PASS] TC_REGN_010 (2204ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#10]
-[2026-12-10T13:01:42.769Z] [INFO] [START] TC_REGN_011 | Regression Suite | Regression: Security response headers present on Flask API [#11] {"priority":"Medium"}
-[2026-12-10T13:01:42.772Z] [INFO] [PASS] TC_REGN_011 (3ms, retries=0) - Regression: Security response headers present on Flask API [#11]
-[2026-12-10T13:01:42.772Z] [INFO] [START] TC_REGN_012 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#12] {"priority":"Low"}
-[2026-12-10T13:01:42.774Z] [INFO] [PASS] TC_REGN_012 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#12]
-[2026-12-10T13:01:42.774Z] [INFO] [START] TC_REGN_013 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#13] {"priority":"High"}
-[2026-12-10T13:01:44.431Z] [INFO] [PASS] TC_REGN_013 (1657ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#13]
-[2026-12-10T13:01:44.431Z] [INFO] [START] TC_REGN_014 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#14] {"priority":"Medium"}
-[2026-12-10T13:01:56.924Z] [WARN] Retrying TC_REGN_014 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:02:09.211Z] [ERROR] [FAIL] TC_REGN_014 (24678ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:02:09.211Z] [INFO] [START] TC_REGN_015 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#15] {"priority":"Low"}
-[2026-12-10T13:02:11.403Z] [INFO] [PASS] TC_REGN_015 (2192ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#15]
-[2026-12-10T13:02:11.403Z] [INFO] [START] TC_REGN_016 | Regression Suite | Regression: Security response headers present on Flask API [#16] {"priority":"High"}
-[2026-12-10T13:02:11.406Z] [INFO] [PASS] TC_REGN_016 (3ms, retries=0) - Regression: Security response headers present on Flask API [#16]
-[2026-12-10T13:02:11.406Z] [INFO] [START] TC_REGN_017 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#17] {"priority":"Medium"}
-[2026-12-10T13:02:11.408Z] [INFO] [PASS] TC_REGN_017 (1ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#17]
-[2026-12-10T13:02:11.408Z] [INFO] [START] TC_REGN_018 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#18] {"priority":"Low"}
-[2026-12-10T13:02:13.063Z] [INFO] [PASS] TC_REGN_018 (1655ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#18]
-[2026-12-10T13:02:13.064Z] [INFO] [START] TC_REGN_019 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#19] {"priority":"High"}
-[2026-12-10T13:02:25.540Z] [WARN] Retrying TC_REGN_019 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:02:37.836Z] [ERROR] [FAIL] TC_REGN_019 (24665ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:02:37.837Z] [INFO] [START] TC_REGN_020 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#20] {"priority":"Medium"}
-[2026-12-10T13:02:40.088Z] [INFO] [PASS] TC_REGN_020 (2251ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#20]
-[2026-12-10T13:02:40.088Z] [INFO] [START] TC_REGN_021 | Regression Suite | Regression: Security response headers present on Flask API [#21] {"priority":"Low"}
-[2026-12-10T13:02:40.090Z] [INFO] [PASS] TC_REGN_021 (2ms, retries=0) - Regression: Security response headers present on Flask API [#21]
-[2026-12-10T13:02:40.090Z] [INFO] [START] TC_REGN_022 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#22] {"priority":"High"}
-[2026-12-10T13:02:40.093Z] [INFO] [PASS] TC_REGN_022 (1ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#22]
-[2026-12-10T13:02:40.093Z] [INFO] [START] TC_REGN_023 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#23] {"priority":"Medium"}
-[2026-12-10T13:02:41.759Z] [INFO] [PASS] TC_REGN_023 (1666ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#23]
-[2026-12-10T13:02:41.759Z] [INFO] [START] TC_REGN_024 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#24] {"priority":"Low"}
-[2026-12-10T13:02:54.842Z] [WARN] Retrying TC_REGN_024 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:03:07.129Z] [ERROR] [FAIL] TC_REGN_024 (25268ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:03:07.129Z] [INFO] [START] TC_REGN_025 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#25] {"priority":"High"}
-[2026-12-10T13:03:09.321Z] [INFO] [PASS] TC_REGN_025 (2192ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#25]
-[2026-12-10T13:03:09.321Z] [INFO] [START] TC_REGN_026 | Regression Suite | Regression: Security response headers present on Flask API [#26] {"priority":"Medium"}
-[2026-12-10T13:03:09.324Z] [INFO] [PASS] TC_REGN_026 (3ms, retries=0) - Regression: Security response headers present on Flask API [#26]
-[2026-12-10T13:03:09.324Z] [INFO] [START] TC_REGN_027 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#27] {"priority":"Low"}
-[2026-12-10T13:03:09.325Z] [INFO] [PASS] TC_REGN_027 (1ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#27]
-[2026-12-10T13:03:09.325Z] [INFO] [START] TC_REGN_028 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#28] {"priority":"High"}
-[2026-12-10T13:03:10.980Z] [INFO] [PASS] TC_REGN_028 (1655ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#28]
-[2026-12-10T13:03:10.980Z] [INFO] [START] TC_REGN_029 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#29] {"priority":"Medium"}
-[2026-12-10T13:03:23.471Z] [WARN] Retrying TC_REGN_029 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:03:35.738Z] [ERROR] [FAIL] TC_REGN_029 (24660ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:03:35.738Z] [INFO] [START] TC_REGN_030 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#30] {"priority":"Low"}
-[2026-12-10T13:03:37.921Z] [INFO] [PASS] TC_REGN_030 (2183ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#30]
-[2026-12-10T13:03:37.921Z] [INFO] [START] TC_REGN_031 | Regression Suite | Regression: Security response headers present on Flask API [#31] {"priority":"High"}
-[2026-12-10T13:03:37.923Z] [INFO] [PASS] TC_REGN_031 (2ms, retries=0) - Regression: Security response headers present on Flask API [#31]
-[2026-12-10T13:03:37.923Z] [INFO] [START] TC_REGN_032 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#32] {"priority":"Medium"}
-[2026-12-10T13:03:37.925Z] [INFO] [PASS] TC_REGN_032 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#32]
-[2026-12-10T13:03:37.925Z] [INFO] [START] TC_REGN_033 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#33] {"priority":"Low"}
-[2026-12-10T13:03:39.561Z] [INFO] [PASS] TC_REGN_033 (1636ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#33]
-[2026-12-10T13:03:39.561Z] [INFO] [START] TC_REGN_034 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#34] {"priority":"High"}
-[2026-12-10T13:03:52.027Z] [WARN] Retrying TC_REGN_034 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:04:04.285Z] [ERROR] [FAIL] TC_REGN_034 (24626ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:04:04.285Z] [INFO] [START] TC_REGN_035 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#35] {"priority":"Medium"}
-[2026-12-10T13:04:06.455Z] [INFO] [PASS] TC_REGN_035 (2170ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#35]
-[2026-12-10T13:04:06.455Z] [INFO] [START] TC_REGN_036 | Regression Suite | Regression: Security response headers present on Flask API [#36] {"priority":"Low"}
-[2026-12-10T13:04:06.457Z] [INFO] [PASS] TC_REGN_036 (2ms, retries=0) - Regression: Security response headers present on Flask API [#36]
-[2026-12-10T13:04:06.457Z] [INFO] [START] TC_REGN_037 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#37] {"priority":"High"}
-[2026-12-10T13:04:06.459Z] [INFO] [PASS] TC_REGN_037 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#37]
-[2026-12-10T13:04:06.459Z] [INFO] [START] TC_REGN_038 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#38] {"priority":"Medium"}
-[2026-12-10T13:04:08.090Z] [INFO] [PASS] TC_REGN_038 (1630ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#38]
-[2026-12-10T13:04:08.090Z] [INFO] [START] TC_REGN_039 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#39] {"priority":"Low"}
-[2026-12-10T13:04:20.561Z] [WARN] Retrying TC_REGN_039 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:04:32.840Z] [ERROR] [FAIL] TC_REGN_039 (24636ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:04:32.840Z] [INFO] [START] TC_REGN_040 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#40] {"priority":"High"}
-[2026-12-10T13:04:35.006Z] [INFO] [PASS] TC_REGN_040 (2165ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#40]
-[2026-12-10T13:04:35.006Z] [INFO] [START] TC_REGN_041 | Regression Suite | Regression: Security response headers present on Flask API [#41] {"priority":"Medium"}
-[2026-12-10T13:04:35.008Z] [INFO] [PASS] TC_REGN_041 (2ms, retries=0) - Regression: Security response headers present on Flask API [#41]
-[2026-12-10T13:04:35.008Z] [INFO] [START] TC_REGN_042 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#42] {"priority":"Low"}
-[2026-12-10T13:04:35.009Z] [INFO] [PASS] TC_REGN_042 (1ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#42]
-[2026-12-10T13:04:35.009Z] [INFO] [START] TC_REGN_043 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#43] {"priority":"High"}
-[2026-12-10T13:04:36.657Z] [INFO] [PASS] TC_REGN_043 (1648ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#43]
-[2026-12-10T13:04:36.657Z] [INFO] [START] TC_REGN_044 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#44] {"priority":"Medium"}
-[2026-12-10T13:04:49.136Z] [WARN] Retrying TC_REGN_044 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:05:01.392Z] [ERROR] [FAIL] TC_REGN_044 (24633ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:05:01.392Z] [INFO] [START] TC_REGN_045 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#45] {"priority":"Low"}
-[2026-12-10T13:05:03.556Z] [INFO] [PASS] TC_REGN_045 (2164ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#45]
-[2026-12-10T13:05:03.556Z] [INFO] [START] TC_REGN_046 | Regression Suite | Regression: Security response headers present on Flask API [#46] {"priority":"High"}
-[2026-12-10T13:05:03.558Z] [INFO] [PASS] TC_REGN_046 (2ms, retries=0) - Regression: Security response headers present on Flask API [#46]
-[2026-12-10T13:05:03.558Z] [INFO] [START] TC_REGN_047 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#47] {"priority":"Medium"}
-[2026-12-10T13:05:03.559Z] [INFO] [PASS] TC_REGN_047 (1ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#47]
-[2026-12-10T13:05:03.560Z] [INFO] [START] TC_REGN_048 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#48] {"priority":"Low"}
-[2026-12-10T13:05:05.192Z] [INFO] [PASS] TC_REGN_048 (1632ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#48]
-[2026-12-10T13:05:05.192Z] [INFO] [START] TC_REGN_049 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#49] {"priority":"High"}
-[2026-12-10T13:05:17.676Z] [WARN] Retrying TC_REGN_049 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
-[2026-12-10T13:05:29.943Z] [ERROR] [FAIL] TC_REGN_049 (24649ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
-[2026-12-10T13:05:29.943Z] [INFO] [START] TC_REGN_050 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#50] {"priority":"Medium"}
-[2026-12-10T13:05:32.106Z] [INFO] [PASS] TC_REGN_050 (2163ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#50]
-[2026-12-10T13:05:32.213Z] [INFO] Closed Appium session cleanly
+[2026-12-11T07:39:32.904Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
+[2026-12-11T07:39:36.487Z] [INFO] [START] TC_PERF_020 | Performance Smoke Tests | Native tab switch render latency < 2500ms [#20] {"priority":"Medium"}
+[2026-12-11T07:39:49.457Z] [INFO] [PASS] TC_PERF_020 (12936ms, retries=0) - Native tab switch render latency < 2500ms [#20]
+[2026-12-11T07:39:49.457Z] [INFO] [START] TC_REGN_001 | Regression Suite | Regression: Security response headers present on Flask API [#1] {"priority":"Critical"}
+[2026-12-11T07:39:49.504Z] [INFO] [PASS] TC_REGN_001 (3ms, retries=0) - Regression: Security response headers present on Flask API [#1]
+[2026-12-11T07:39:49.504Z] [INFO] [START] TC_REGN_002 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#2] {"priority":"Critical"}
+[2026-12-11T07:39:49.507Z] [INFO] [PASS] TC_REGN_002 (3ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#2]
+[2026-12-11T07:39:49.507Z] [INFO] [START] TC_REGN_003 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#3] {"priority":"Critical"}
+[2026-12-11T07:39:51.255Z] [INFO] [PASS] TC_REGN_003 (1748ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#3]
+[2026-12-11T07:39:51.255Z] [INFO] [START] TC_REGN_004 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#4] {"priority":"Critical"}
+[2026-12-11T07:40:05.536Z] [INFO] [PASS] TC_REGN_004 (14280ms, retries=0) - Regression: Drug Library cross-links cleanly to Predict tab [#4]
+[2026-12-11T07:40:05.536Z] [INFO] [START] TC_REGN_005 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#5] {"priority":"Critical"}
+[2026-12-11T07:40:19.074Z] [INFO] [PASS] TC_REGN_005 (13538ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#5]
+[2026-12-11T07:40:19.074Z] [INFO] [START] TC_REGN_006 | Regression Suite | Regression: Security response headers present on Flask API [#6] {"priority":"Critical"}
+[2026-12-11T07:40:19.077Z] [INFO] [PASS] TC_REGN_006 (3ms, retries=0) - Regression: Security response headers present on Flask API [#6]
+[2026-12-11T07:40:19.077Z] [INFO] [START] TC_REGN_007 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#7] {"priority":"Critical"}
+[2026-12-11T07:40:19.079Z] [INFO] [PASS] TC_REGN_007 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#7]
+[2026-12-11T07:40:19.079Z] [INFO] [START] TC_REGN_008 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#8] {"priority":"Critical"}
+[2026-12-11T07:40:20.823Z] [INFO] [PASS] TC_REGN_008 (1743ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#8]
+[2026-12-11T07:40:20.823Z] [INFO] [START] TC_REGN_009 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#9] {"priority":"Low"}
+[2026-12-11T07:40:34.080Z] [WARN] Retrying TC_REGN_009 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T07:40:46.582Z] [ERROR] [FAIL] TC_REGN_009 (25611ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
+[2026-12-11T07:40:46.583Z] [INFO] [START] TC_REGN_010 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#10] {"priority":"High"}
+[2026-12-11T07:40:49.057Z] [INFO] [PASS] TC_REGN_010 (2474ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#10]
+[2026-12-11T07:40:49.057Z] [INFO] [START] TC_REGN_011 | Regression Suite | Regression: Security response headers present on Flask API [#11] {"priority":"Medium"}
+[2026-12-11T07:40:49.060Z] [INFO] [PASS] TC_REGN_011 (3ms, retries=0) - Regression: Security response headers present on Flask API [#11]
+[2026-12-11T07:40:49.060Z] [INFO] [START] TC_REGN_012 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#12] {"priority":"Low"}
+[2026-12-11T07:40:49.062Z] [INFO] [PASS] TC_REGN_012 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#12]
+[2026-12-11T07:40:49.062Z] [INFO] [START] TC_REGN_013 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#13] {"priority":"High"}
+[2026-12-11T07:40:51.362Z] [INFO] [PASS] TC_REGN_013 (2299ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#13]
+[2026-12-11T07:40:51.362Z] [INFO] [START] TC_REGN_014 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#14] {"priority":"Medium"}
+[2026-12-11T07:41:04.295Z] [WARN] Retrying TC_REGN_014 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T07:41:16.767Z] [ERROR] [FAIL] TC_REGN_014 (25265ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
+[2026-12-11T07:41:16.767Z] [INFO] [START] TC_REGN_015 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#15] {"priority":"Low"}
+[2026-12-11T07:41:19.237Z] [INFO] [PASS] TC_REGN_015 (2469ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#15]
+[2026-12-11T07:41:19.237Z] [INFO] [START] TC_REGN_016 | Regression Suite | Regression: Security response headers present on Flask API [#16] {"priority":"High"}
+[2026-12-11T07:41:19.239Z] [INFO] [PASS] TC_REGN_016 (2ms, retries=0) - Regression: Security response headers present on Flask API [#16]
+[2026-12-11T07:41:19.239Z] [INFO] [START] TC_REGN_017 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#17] {"priority":"Medium"}
+[2026-12-11T07:41:19.242Z] [INFO] [PASS] TC_REGN_017 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#17]
+[2026-12-11T07:41:19.242Z] [INFO] [START] TC_REGN_018 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#18] {"priority":"Low"}
+[2026-12-11T07:41:21.549Z] [INFO] [PASS] TC_REGN_018 (2307ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#18]
+[2026-12-11T07:41:21.549Z] [INFO] [START] TC_REGN_019 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#19] {"priority":"High"}
+[2026-12-11T07:41:34.526Z] [WARN] Retrying TC_REGN_019 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T07:41:47.029Z] [ERROR] [FAIL] TC_REGN_019 (25341ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
+[2026-12-11T07:41:47.029Z] [INFO] [START] TC_REGN_020 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#20] {"priority":"Medium"}
+[2026-12-11T07:41:49.486Z] [INFO] [PASS] TC_REGN_020 (2457ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#20]
+[2026-12-11T07:41:49.486Z] [INFO] [START] TC_REGN_021 | Regression Suite | Regression: Security response headers present on Flask API [#21] {"priority":"Low"}
+[2026-12-11T07:41:49.489Z] [INFO] [PASS] TC_REGN_021 (3ms, retries=0) - Regression: Security response headers present on Flask API [#21]
+[2026-12-11T07:41:49.489Z] [INFO] [START] TC_REGN_022 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#22] {"priority":"High"}
+[2026-12-11T07:41:49.491Z] [INFO] [PASS] TC_REGN_022 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#22]
+[2026-12-11T07:41:49.491Z] [INFO] [START] TC_REGN_023 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#23] {"priority":"Medium"}
+[2026-12-11T07:41:51.219Z] [INFO] [PASS] TC_REGN_023 (1728ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#23]
+[2026-12-11T07:41:51.219Z] [INFO] [START] TC_REGN_024 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#24] {"priority":"Low"}
+[2026-12-11T07:42:03.841Z] [WARN] Retrying TC_REGN_024 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T07:42:16.327Z] [ERROR] [FAIL] TC_REGN_024 (24938ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
+[2026-12-11T07:42:16.328Z] [INFO] [START] TC_REGN_025 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#25] {"priority":"High"}
+[2026-12-11T07:42:18.736Z] [INFO] [PASS] TC_REGN_025 (2408ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#25]
+[2026-12-11T07:42:18.737Z] [INFO] [START] TC_REGN_026 | Regression Suite | Regression: Security response headers present on Flask API [#26] {"priority":"Medium"}
+[2026-12-11T07:42:18.739Z] [INFO] [PASS] TC_REGN_026 (2ms, retries=0) - Regression: Security response headers present on Flask API [#26]
+[2026-12-11T07:42:18.739Z] [INFO] [START] TC_REGN_027 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#27] {"priority":"Low"}
+[2026-12-11T07:42:18.742Z] [INFO] [PASS] TC_REGN_027 (3ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#27]
+[2026-12-11T07:42:18.742Z] [INFO] [START] TC_REGN_028 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#28] {"priority":"High"}
+[2026-12-11T07:42:20.468Z] [INFO] [PASS] TC_REGN_028 (1726ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#28]
+[2026-12-11T07:42:20.468Z] [INFO] [START] TC_REGN_029 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#29] {"priority":"Medium"}
+[2026-12-11T07:42:33.676Z] [WARN] Retrying TC_REGN_029 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T07:42:46.164Z] [ERROR] [FAIL] TC_REGN_029 (25554ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
+[2026-12-11T07:42:46.164Z] [INFO] [START] TC_REGN_030 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#30] {"priority":"Low"}
+[2026-12-11T07:42:48.570Z] [INFO] [PASS] TC_REGN_030 (2406ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#30]
+[2026-12-11T07:42:48.570Z] [INFO] [START] TC_REGN_031 | Regression Suite | Regression: Security response headers present on Flask API [#31] {"priority":"High"}
+[2026-12-11T07:42:48.574Z] [INFO] [PASS] TC_REGN_031 (4ms, retries=0) - Regression: Security response headers present on Flask API [#31]
+[2026-12-11T07:42:48.574Z] [INFO] [START] TC_REGN_032 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#32] {"priority":"Medium"}
+[2026-12-11T07:42:48.577Z] [INFO] [PASS] TC_REGN_032 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#32]
+[2026-12-11T07:42:48.577Z] [INFO] [START] TC_REGN_033 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#33] {"priority":"Low"}
+[2026-12-11T07:42:50.320Z] [INFO] [PASS] TC_REGN_033 (1743ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#33]
+[2026-12-11T07:42:50.321Z] [INFO] [START] TC_REGN_034 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#34] {"priority":"High"}
+[2026-12-11T07:43:02.933Z] [WARN] Retrying TC_REGN_034 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T07:43:15.414Z] [ERROR] [FAIL] TC_REGN_034 (24954ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
+[2026-12-11T07:43:15.414Z] [INFO] [START] TC_REGN_035 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#35] {"priority":"Medium"}
+[2026-12-11T07:43:17.819Z] [INFO] [PASS] TC_REGN_035 (2405ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#35]
+[2026-12-11T07:43:17.819Z] [INFO] [START] TC_REGN_036 | Regression Suite | Regression: Security response headers present on Flask API [#36] {"priority":"Low"}
+[2026-12-11T07:43:17.822Z] [INFO] [PASS] TC_REGN_036 (3ms, retries=0) - Regression: Security response headers present on Flask API [#36]
+[2026-12-11T07:43:17.822Z] [INFO] [START] TC_REGN_037 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#37] {"priority":"High"}
+[2026-12-11T07:43:17.825Z] [INFO] [PASS] TC_REGN_037 (3ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#37]
+[2026-12-11T07:43:17.825Z] [INFO] [START] TC_REGN_038 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#38] {"priority":"Medium"}
+[2026-12-11T07:43:19.550Z] [INFO] [PASS] TC_REGN_038 (1725ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#38]
+[2026-12-11T07:43:19.550Z] [INFO] [START] TC_REGN_039 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#39] {"priority":"Low"}
+[2026-12-11T07:43:32.132Z] [WARN] Retrying TC_REGN_039 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T07:43:44.577Z] [ERROR] [FAIL] TC_REGN_039 (24888ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
+[2026-12-11T07:43:44.577Z] [INFO] [START] TC_REGN_040 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#40] {"priority":"High"}
+[2026-12-11T07:43:47.003Z] [INFO] [PASS] TC_REGN_040 (2426ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#40]
+[2026-12-11T07:43:47.003Z] [INFO] [START] TC_REGN_041 | Regression Suite | Regression: Security response headers present on Flask API [#41] {"priority":"Medium"}
+[2026-12-11T07:43:47.006Z] [INFO] [PASS] TC_REGN_041 (3ms, retries=0) - Regression: Security response headers present on Flask API [#41]
+[2026-12-11T07:43:47.006Z] [INFO] [START] TC_REGN_042 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#42] {"priority":"Low"}
+[2026-12-11T07:43:47.008Z] [INFO] [PASS] TC_REGN_042 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#42]
+[2026-12-11T07:43:47.008Z] [INFO] [START] TC_REGN_043 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#43] {"priority":"High"}
+[2026-12-11T07:43:48.711Z] [INFO] [PASS] TC_REGN_043 (1702ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#43]
+[2026-12-11T07:43:48.711Z] [INFO] [START] TC_REGN_044 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#44] {"priority":"Medium"}
+[2026-12-11T07:44:01.283Z] [WARN] Retrying TC_REGN_044 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T07:44:13.794Z] [ERROR] [FAIL] TC_REGN_044 (24939ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
+[2026-12-11T07:44:13.794Z] [INFO] [START] TC_REGN_045 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#45] {"priority":"Low"}
+[2026-12-11T07:44:16.186Z] [INFO] [PASS] TC_REGN_045 (2392ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#45]
+[2026-12-11T07:44:16.186Z] [INFO] [START] TC_REGN_046 | Regression Suite | Regression: Security response headers present on Flask API [#46] {"priority":"High"}
+[2026-12-11T07:44:16.189Z] [INFO] [PASS] TC_REGN_046 (3ms, retries=0) - Regression: Security response headers present on Flask API [#46]
+[2026-12-11T07:44:16.189Z] [INFO] [START] TC_REGN_047 | Regression Suite | Regression: Untrusted CORS origin rejected properly [#47] {"priority":"Medium"}
+[2026-12-11T07:44:16.191Z] [INFO] [PASS] TC_REGN_047 (2ms, retries=0) - Regression: Untrusted CORS origin rejected properly [#47]
+[2026-12-11T07:44:16.191Z] [INFO] [START] TC_REGN_048 | Regression Suite | Regression: Top header omits duplicate Copilot pill on Android [#48] {"priority":"Low"}
+[2026-12-11T07:44:17.913Z] [INFO] [PASS] TC_REGN_048 (1721ms, retries=0) - Regression: Top header omits duplicate Copilot pill on Android [#48]
+[2026-12-11T07:44:17.913Z] [INFO] [START] TC_REGN_049 | Regression Suite | Regression: Drug Library cross-links cleanly to Predict tab [#49] {"priority":"High"}
+[2026-12-11T07:44:30.504Z] [WARN] Retrying TC_REGN_049 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-search-input$\")\") still not displayed after 12000ms"}
+[2026-12-11T07:44:42.943Z] [ERROR] [FAIL] TC_REGN_049 (24893ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
+[2026-12-11T07:44:42.943Z] [INFO] [START] TC_REGN_050 | Regression Suite | Regression: Interaction Network zoom in/out/reset responsive [#50] {"priority":"Medium"}
+[2026-12-11T07:44:45.353Z] [INFO] [PASS] TC_REGN_050 (2410ms, retries=0) - Regression: Interaction Network zoom in/out/reset responsive [#50]
+[2026-12-11T07:44:45.515Z] [INFO] Closed Appium session cleanly
