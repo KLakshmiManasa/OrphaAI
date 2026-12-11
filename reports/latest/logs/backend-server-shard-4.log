@@ -5,435 +5,435 @@ Database seeded with drugs and diseases.
 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on all addresses (0.0.0.0)
  * Running on http://127.0.0.1:5000
- * Running on http://10.0.135.240:5000
+ * Running on http://10.1.0.61:5000
 [33mPress CTRL+C to quit[0m
-127.0.0.1 - - [11/Dec/2026 07:38:24] "GET /api/v1/health HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:39:40] "GET /api/v1/meta/stats HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:39:51] "POST /api/v1/auth/login HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:39:52] "GET /api/v1/meta/stats HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:39:53] "GET /api/v1/diseases?per_page=100 HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:39:57] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
-[07:39:58] SMILES Parse Error: syntax error while parsing: paracetamol
-[07:39:58] SMILES Parse Error: check for mistakes around position 2:
-[07:39:58] paracetamol
-[07:39:58] ~^
-[07:39:58] SMILES Parse Error: Failed parsing SMILES 'paracetamol' for input: 'paracetamol'
-[07:39:58] SMILES Parse Error: syntax error while parsing: chloramphenicol
-[07:39:58] SMILES Parse Error: check for mistakes around position 2:
-[07:39:58] chloramphenicol
-[07:39:58] ~^
-[07:39:58] SMILES Parse Error: Failed parsing SMILES 'chloramphenicol' for input: 'chloramphenicol'
-[07:39:58] SMILES Parse Error: syntax error while parsing: chloramphenicol-palmitate
-[07:39:58] SMILES Parse Error: check for mistakes around position 2:
-[07:39:58] chloramphenicol-palmitate
-[07:39:58] ~^
-[07:39:58] SMILES Parse Error: Failed parsing SMILES 'chloramphenicol-palmitate' for input: 'chloramphenicol-palmitate'
-[07:39:58] SMILES Parse Error: syntax error while parsing: colchicine
-[07:39:58] SMILES Parse Error: check for mistakes around position 3:
-[07:39:58] colchicine
-[07:39:58] ~~^
-[07:39:58] SMILES Parse Error: Failed parsing SMILES 'colchicine' for input: 'colchicine'
-[07:39:58] SMILES Parse Error: syntax error while parsing: demeclocycline
-[07:39:58] SMILES Parse Error: check for mistakes around position 1:
-[07:39:58] demeclocycline
-[07:39:58] ^
-[07:39:58] SMILES Parse Error: Failed parsing SMILES 'demeclocycline' for input: 'demeclocycline'
-[07:39:58] SMILES Parse Error: syntax error while parsing: etilefrine
-[07:39:58] SMILES Parse Error: check for mistakes around position 1:
-[07:39:58] etilefrine
-[07:39:58] ^
-[07:39:58] SMILES Parse Error: Failed parsing SMILES 'etilefrine' for input: 'etilefrine'
-[07:39:58] SMILES Parse Error: syntax error while parsing: minocycline
-[07:39:58] SMILES Parse Error: check for mistakes around position 1:
-[07:39:58] minocycline
-[07:39:58] ^
-[07:39:58] SMILES Parse Error: Failed parsing SMILES 'minocycline' for input: 'minocycline'
-[07:39:58] SMILES Parse Error: syntax error while parsing: ofloxacin
-[07:39:58] SMILES Parse Error: check for mistakes around position 2:
-[07:39:58] ofloxacin
-[07:39:58] ~^
-[07:39:58] SMILES Parse Error: Failed parsing SMILES 'ofloxacin' for input: 'ofloxacin'
-127.0.0.1 - - [11/Dec/2026 07:39:58] "POST /api/v1/predictions/run HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:40:11] "POST /api/v1/auth/login HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:40:11] "GET /api/v1/predictions HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:40:41] "GET /api/v1/predictions HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:40:46] "GET /api/v1/predictions HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:40:50] "GET /api/v1/predictions HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:40:54] "GET /api/v1/predictions HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:40:58] "GET /api/v1/predictions HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:41:03] "GET /api/v1/predictions HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:41:07] "GET /api/v1/predictions HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:41:11] "GET /api/v1/predictions HTTP/1.1" 200 -
-[07:41:16] SMILES Parse Error: syntax error while parsing: prednisone
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] prednisone
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'prednisone' for input: 'prednisone'
-[07:41:16] SMILES Parse Error: syntax error while parsing: prednisolone-sodium-phosphate
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] prednisolone-sodium-phosphate
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'prednisolone-sodium-phosphate' for input: 'prednisolone-sodium-phosphate'
-[07:41:16] SMILES Parse Error: syntax error while parsing: demeclocycline
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] demeclocycline
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'demeclocycline' for input: 'demeclocycline'
-[07:41:16] SMILES Parse Error: syntax error while parsing: methylprednisolone
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] methylprednisolone
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone' for input: 'methylprednisolone'
-[07:41:16] SMILES Parse Error: syntax error while parsing: methylprednisolone-aceponate
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] methylprednisolone-aceponate
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone-aceponate' for input: 'methylprednisolone-aceponate'
-[07:41:16] SMILES Parse Error: syntax error while parsing: methylprednisolone-sodium-succinate
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] methylprednisolone-sodium-succinate
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone-sodium-succinate' for input: 'methylprednisolone-sodium-succinate'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cyclophosphamide
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cyclophosphamide
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cyclophosphamide' for input: 'cyclophosphamide'
-[07:41:16] SMILES Parse Error: syntax error while parsing: dexamethasone
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] dexamethasone
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'dexamethasone' for input: 'dexamethasone'
-[07:41:16] SMILES Parse Error: syntax error while parsing: dexamethasone-acetate
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] dexamethasone-acetate
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'dexamethasone-acetate' for input: 'dexamethasone-acetate'
-[07:41:16] SMILES Parse Error: syntax error while parsing: ceftriaxone
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] ceftriaxone
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'ceftriaxone' for input: 'ceftriaxone'
-[07:41:16] SMILES Parse Error: syntax error while parsing: inositol-hexanicotinate
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] inositol-hexanicotinate
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'inositol-hexanicotinate' for input: 'inositol-hexanicotinate'
-[07:41:16] SMILES Parse Error: syntax error while parsing: minocycline
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] minocycline
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'minocycline' for input: 'minocycline'
-[07:41:16] SMILES Parse Error: syntax error while parsing: L-glutamine
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] L-glutamine
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'L-glutamine' for input: 'L-glutamine'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefotaxime
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefotaxime
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefotaxime' for input: 'cefotaxime'
-[07:41:16] SMILES Parse Error: syntax error while parsing: ceftizoxim
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] ceftizoxim
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'ceftizoxim' for input: 'ceftizoxim'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cortisone-acetate
-[07:41:16] SMILES Parse Error: check for mistakes around position 3:
-[07:41:16] cortisone-acetate
-[07:41:16] ~~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cortisone-acetate' for input: 'cortisone-acetate'
-[07:41:16] SMILES Parse Error: syntax error while parsing: erythromycin
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] erythromycin
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'erythromycin' for input: 'erythromycin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: erythromycin-estolate
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] erythromycin-estolate
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'erythromycin-estolate' for input: 'erythromycin-estolate'
-[07:41:16] SMILES Parse Error: syntax error while parsing: erythromycin-ethylsuccinate
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] erythromycin-ethylsuccinate
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'erythromycin-ethylsuccinate' for input: 'erythromycin-ethylsuccinate'
-[07:41:16] SMILES Parse Error: syntax error while parsing: flucloxacillin
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] flucloxacillin
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'flucloxacillin' for input: 'flucloxacillin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: levofloxacin
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] levofloxacin
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'levofloxacin' for input: 'levofloxacin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: L-arginine
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] L-arginine
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'L-arginine' for input: 'L-arginine'
-[07:41:16] SMILES Parse Error: syntax error while parsing: carmustine
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] carmustine
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'carmustine' for input: 'carmustine'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefotetan
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefotetan
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefotetan' for input: 'cefotetan'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefpodoxime
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefpodoxime
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefpodoxime' for input: 'cefpodoxime'
-[07:41:16] SMILES Parse Error: syntax error while parsing: doxorubicin
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] doxorubicin
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'doxorubicin' for input: 'doxorubicin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: hyoscyamine
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] hyoscyamine
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'hyoscyamine' for input: 'hyoscyamine'
-[07:41:16] SMILES Parse Error: syntax error while parsing: ibuprofen
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] ibuprofen
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'ibuprofen' for input: 'ibuprofen'
-[07:41:16] SMILES Parse Error: syntax error while parsing: imatinib
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] imatinib
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'imatinib' for input: 'imatinib'
-[07:41:16] SMILES Parse Error: syntax error while parsing: imipenem
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] imipenem
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'imipenem' for input: 'imipenem'
-[07:41:16] SMILES Parse Error: syntax error while parsing: naproxen
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] naproxen
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'naproxen' for input: 'naproxen'
-[07:41:16] SMILES Parse Error: syntax error while parsing: ofloxacin
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] ofloxacin
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'ofloxacin' for input: 'ofloxacin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: amoxicillin
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] amoxicillin
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'amoxicillin' for input: 'amoxicillin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefdinir
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefdinir
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefdinir' for input: 'cefdinir'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefoxitin
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefoxitin
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefoxitin' for input: 'cefoxitin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefprozil
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefprozil
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefprozil' for input: 'cefprozil'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefradine
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefradine
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefradine' for input: 'cefradine'
-[07:41:16] SMILES Parse Error: syntax error while parsing: ceftazidime
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] ceftazidime
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'ceftazidime' for input: 'ceftazidime'
-[07:41:16] SMILES Parse Error: syntax error while parsing: chlorthalidone
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] chlorthalidone
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'chlorthalidone' for input: 'chlorthalidone'
-[07:41:16] SMILES Parse Error: syntax error while parsing: clarithromycin
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] clarithromycin
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'clarithromycin' for input: 'clarithromycin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: clindamycin
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] clindamycin
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'clindamycin' for input: 'clindamycin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: gentamycin
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] gentamycin
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'gentamycin' for input: 'gentamycin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: hydrocortisone-phosphate
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] hydrocortisone-phosphate
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'hydrocortisone-phosphate' for input: 'hydrocortisone-phosphate'
-[07:41:16] SMILES Parse Error: syntax error while parsing: hydroflumethiazide
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] hydroflumethiazide
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'hydroflumethiazide' for input: 'hydroflumethiazide'
-[07:41:16] SMILES Parse Error: syntax error while parsing: levosulpiride
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] levosulpiride
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'levosulpiride' for input: 'levosulpiride'
-[07:41:16] SMILES Parse Error: syntax error while parsing: moxalactam
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] moxalactam
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'moxalactam' for input: 'moxalactam'
-[07:41:16] SMILES Parse Error: syntax error while parsing: oxytetracycline
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] oxytetracycline
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'oxytetracycline' for input: 'oxytetracycline'
-[07:41:16] SMILES Parse Error: syntax error while parsing: polythiazide
-[07:41:16] SMILES Parse Error: check for mistakes around position 3:
-[07:41:16] polythiazide
-[07:41:16] ~~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'polythiazide' for input: 'polythiazide'
-[07:41:16] SMILES Parse Error: syntax error while parsing: tetracycline
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] tetracycline
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'tetracycline' for input: 'tetracycline'
-[07:41:16] SMILES Parse Error: syntax error while parsing: tilorone
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] tilorone
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'tilorone' for input: 'tilorone'
-[07:41:16] SMILES Parse Error: syntax error while parsing: aceclofenac
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] aceclofenac
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'aceclofenac' for input: 'aceclofenac'
-[07:41:16] SMILES Parse Error: syntax error while parsing: ampicillin
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] ampicillin
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'ampicillin' for input: 'ampicillin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: aztreonam
-[07:41:16] SMILES Parse Error: check for mistakes around position 1:
-[07:41:16] aztreonam
-[07:41:16] ^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'aztreonam' for input: 'aztreonam'
-[07:41:16] SMILES Parse Error: syntax error while parsing: benzylpenicillin
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] benzylpenicillin
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'benzylpenicillin' for input: 'benzylpenicillin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefaclor
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefaclor
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefaclor' for input: 'cefaclor'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefazolin
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefazolin
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefazolin' for input: 'cefazolin'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefetamet
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefetamet
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefetamet' for input: 'cefetamet'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cefixime
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cefixime
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cefixime' for input: 'cefixime'
-[07:41:16] SMILES Parse Error: syntax error while parsing: cimetidine
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] cimetidine
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'cimetidine' for input: 'cimetidine'
-[07:41:16] SMILES Parse Error: syntax error while parsing: citicoline
-[07:41:16] SMILES Parse Error: check for mistakes around position 2:
-[07:41:16] citicoline
-[07:41:16] ~^
-[07:41:16] SMILES Parse Error: Failed parsing SMILES 'citicoline' for input: 'citicoline'
-127.0.0.1 - - [11/Dec/2026 07:41:16] "GET /api/v1/drugs?per_page=60&q= HTTP/1.1" 200 -
-[07:41:20] SMILES Parse Error: syntax error while parsing: metformin
-[07:41:20] SMILES Parse Error: check for mistakes around position 1:
-[07:41:20] metformin
-[07:41:20] ^
-[07:41:20] SMILES Parse Error: Failed parsing SMILES 'metformin' for input: 'metformin'
-127.0.0.1 - - [11/Dec/2026 07:41:20] "GET /api/v1/drugs?per_page=60&q=Metformin HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:41:21] "GET /api/v1/diseases/types HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:41:21] "GET /api/v1/diseases?per_page=60&q= HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:41:25] "GET /api/v1/diseases?per_page=60&q=Alzheimer HTTP/1.1" 200 -
-[07:41:31] SMILES Parse Error: syntax error while parsing: riluzole
-[07:41:31] SMILES Parse Error: check for mistakes around position 1:
-[07:41:31] riluzole
-[07:41:31] ^
-[07:41:31] SMILES Parse Error: Failed parsing SMILES 'riluzole' for input: 'riluzole'
-127.0.0.1 - - [11/Dec/2026 07:41:31] "GET /api/v1/drugs?per_page=60&q=Riluzole HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:41:36] "GET /api/v1/diseases?per_page=60&q=Huntington HTTP/1.1" 200 -
-[07:41:41] SMILES Parse Error: syntax error while parsing: memantine
-[07:41:41] SMILES Parse Error: check for mistakes around position 1:
-[07:41:41] memantine
-[07:41:41] ^
-[07:41:41] SMILES Parse Error: Failed parsing SMILES 'memantine' for input: 'memantine'
-127.0.0.1 - - [11/Dec/2026 07:41:41] "GET /api/v1/drugs?per_page=60&q=Memantine HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:41:46] "GET /api/v1/diseases?per_page=60&q=Amyotrophic%20Lateral%20Sclerosis HTTP/1.1" 200 -
-[07:41:51] SMILES Parse Error: syntax error while parsing: ibuprofen
-[07:41:51] SMILES Parse Error: check for mistakes around position 1:
-[07:41:51] ibuprofen
-[07:41:51] ^
-[07:41:51] SMILES Parse Error: Failed parsing SMILES 'ibuprofen' for input: 'ibuprofen'
-[07:41:51] SMILES Parse Error: syntax error while parsing: ibuprofen-(S)
-[07:41:51] SMILES Parse Error: check for mistakes around position 1:
-[07:41:51] ibuprofen-(S)
-[07:41:51] ^
-[07:41:51] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-(S)' for input: 'ibuprofen-(S)'
-[07:41:51] SMILES Parse Error: syntax error while parsing: ibuprofen-lysine
-[07:41:51] SMILES Parse Error: check for mistakes around position 1:
-[07:41:51] ibuprofen-lysine
-[07:41:51] ^
-[07:41:51] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-lysine' for input: 'ibuprofen-lysine'
-[07:41:51] SMILES Parse Error: syntax error while parsing: ibuprofen-piconol
-[07:41:51] SMILES Parse Error: check for mistakes around position 1:
-[07:41:51] ibuprofen-piconol
-[07:41:51] ^
-[07:41:51] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-piconol' for input: 'ibuprofen-piconol'
-127.0.0.1 - - [11/Dec/2026 07:41:51] "GET /api/v1/drugs?per_page=60&q=Ibuprofen HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:41:56] "GET /api/v1/diseases?per_page=60&q=Diabetes%20Mellitus HTTP/1.1" 200 -
-[07:42:02] SMILES Parse Error: syntax error while parsing: sildenafil
-[07:42:02] SMILES Parse Error: check for mistakes around position 2:
-[07:42:02] sildenafil
-[07:42:02] ~^
-[07:42:02] SMILES Parse Error: Failed parsing SMILES 'sildenafil' for input: 'sildenafil'
-127.0.0.1 - - [11/Dec/2026 07:42:02] "GET /api/v1/drugs?per_page=60&q=Sildenafil HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:42:07] "GET /api/v1/diseases?per_page=60&q=Breast%20Cancer HTTP/1.1" 200 -
-[07:42:12] SMILES Parse Error: syntax error while parsing: metformin
-[07:42:12] SMILES Parse Error: check for mistakes around position 1:
-[07:42:12] metformin
-[07:42:12] ^
-[07:42:12] SMILES Parse Error: Failed parsing SMILES 'metformin' for input: 'metformin'
-127.0.0.1 - - [11/Dec/2026 07:42:12] "GET /api/v1/drugs?per_page=60&q=Metformin HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:42:17] "GET /api/v1/diseases?per_page=60&q=Alzheimer HTTP/1.1" 200 -
-[07:42:22] SMILES Parse Error: syntax error while parsing: riluzole
-[07:42:22] SMILES Parse Error: check for mistakes around position 1:
-[07:42:22] riluzole
-[07:42:22] ^
-[07:42:22] SMILES Parse Error: Failed parsing SMILES 'riluzole' for input: 'riluzole'
-127.0.0.1 - - [11/Dec/2026 07:42:22] "GET /api/v1/drugs?per_page=60&q=Riluzole HTTP/1.1" 200 -
-127.0.0.1 - - [11/Dec/2026 07:42:27] "GET /api/v1/diseases?per_page=60&q=Huntington HTTP/1.1" 200 -
-[07:42:32] SMILES Parse Error: syntax error while parsing: memantine
-[07:42:32] SMILES Parse Error: check for mistakes around position 1:
-[07:42:32] memantine
-[07:42:32] ^
-[07:42:32] SMILES Parse Error: Failed parsing SMILES 'memantine' for input: 'memantine'
-127.0.0.1 - - [11/Dec/2026 07:42:32] "GET /api/v1/drugs?per_page=60&q=Memantine HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:39:08] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:40:23] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:40:33] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:40:34] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:40:35] "GET /api/v1/diseases?per_page=100 HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:40:38] "GET /api/v1/diseases/autocomplete?q=Fever&limit=10 HTTP/1.1" 200 -
+[07:40:40] SMILES Parse Error: syntax error while parsing: paracetamol
+[07:40:40] SMILES Parse Error: check for mistakes around position 2:
+[07:40:40] paracetamol
+[07:40:40] ~^
+[07:40:40] SMILES Parse Error: Failed parsing SMILES 'paracetamol' for input: 'paracetamol'
+[07:40:40] SMILES Parse Error: syntax error while parsing: chloramphenicol
+[07:40:40] SMILES Parse Error: check for mistakes around position 2:
+[07:40:40] chloramphenicol
+[07:40:40] ~^
+[07:40:40] SMILES Parse Error: Failed parsing SMILES 'chloramphenicol' for input: 'chloramphenicol'
+[07:40:40] SMILES Parse Error: syntax error while parsing: chloramphenicol-palmitate
+[07:40:40] SMILES Parse Error: check for mistakes around position 2:
+[07:40:40] chloramphenicol-palmitate
+[07:40:40] ~^
+[07:40:40] SMILES Parse Error: Failed parsing SMILES 'chloramphenicol-palmitate' for input: 'chloramphenicol-palmitate'
+[07:40:40] SMILES Parse Error: syntax error while parsing: colchicine
+[07:40:40] SMILES Parse Error: check for mistakes around position 3:
+[07:40:40] colchicine
+[07:40:40] ~~^
+[07:40:40] SMILES Parse Error: Failed parsing SMILES 'colchicine' for input: 'colchicine'
+[07:40:40] SMILES Parse Error: syntax error while parsing: demeclocycline
+[07:40:40] SMILES Parse Error: check for mistakes around position 1:
+[07:40:40] demeclocycline
+[07:40:40] ^
+[07:40:40] SMILES Parse Error: Failed parsing SMILES 'demeclocycline' for input: 'demeclocycline'
+[07:40:40] SMILES Parse Error: syntax error while parsing: etilefrine
+[07:40:40] SMILES Parse Error: check for mistakes around position 1:
+[07:40:40] etilefrine
+[07:40:40] ^
+[07:40:40] SMILES Parse Error: Failed parsing SMILES 'etilefrine' for input: 'etilefrine'
+[07:40:40] SMILES Parse Error: syntax error while parsing: minocycline
+[07:40:40] SMILES Parse Error: check for mistakes around position 1:
+[07:40:40] minocycline
+[07:40:40] ^
+[07:40:40] SMILES Parse Error: Failed parsing SMILES 'minocycline' for input: 'minocycline'
+[07:40:40] SMILES Parse Error: syntax error while parsing: ofloxacin
+[07:40:40] SMILES Parse Error: check for mistakes around position 2:
+[07:40:40] ofloxacin
+[07:40:40] ~^
+[07:40:40] SMILES Parse Error: Failed parsing SMILES 'ofloxacin' for input: 'ofloxacin'
+127.0.0.1 - - [11/Dec/2026 07:40:40] "POST /api/v1/predictions/run HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:40:51] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:40:51] "GET /api/v1/predictions HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:41:21] "GET /api/v1/predictions HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:41:25] "GET /api/v1/predictions HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:41:29] "GET /api/v1/predictions HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:41:33] "GET /api/v1/predictions HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:41:37] "GET /api/v1/predictions HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:41:41] "GET /api/v1/predictions HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:41:45] "GET /api/v1/predictions HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:42:12] "GET /api/v1/predictions HTTP/1.1" 200 -
+[07:42:16] SMILES Parse Error: syntax error while parsing: prednisone
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] prednisone
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'prednisone' for input: 'prednisone'
+[07:42:16] SMILES Parse Error: syntax error while parsing: prednisolone-sodium-phosphate
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] prednisolone-sodium-phosphate
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'prednisolone-sodium-phosphate' for input: 'prednisolone-sodium-phosphate'
+[07:42:16] SMILES Parse Error: syntax error while parsing: demeclocycline
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] demeclocycline
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'demeclocycline' for input: 'demeclocycline'
+[07:42:16] SMILES Parse Error: syntax error while parsing: methylprednisolone
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] methylprednisolone
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone' for input: 'methylprednisolone'
+[07:42:16] SMILES Parse Error: syntax error while parsing: methylprednisolone-aceponate
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] methylprednisolone-aceponate
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone-aceponate' for input: 'methylprednisolone-aceponate'
+[07:42:16] SMILES Parse Error: syntax error while parsing: methylprednisolone-sodium-succinate
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] methylprednisolone-sodium-succinate
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'methylprednisolone-sodium-succinate' for input: 'methylprednisolone-sodium-succinate'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cyclophosphamide
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cyclophosphamide
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cyclophosphamide' for input: 'cyclophosphamide'
+[07:42:16] SMILES Parse Error: syntax error while parsing: dexamethasone
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] dexamethasone
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'dexamethasone' for input: 'dexamethasone'
+[07:42:16] SMILES Parse Error: syntax error while parsing: dexamethasone-acetate
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] dexamethasone-acetate
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'dexamethasone-acetate' for input: 'dexamethasone-acetate'
+[07:42:16] SMILES Parse Error: syntax error while parsing: ceftriaxone
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] ceftriaxone
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'ceftriaxone' for input: 'ceftriaxone'
+[07:42:16] SMILES Parse Error: syntax error while parsing: inositol-hexanicotinate
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] inositol-hexanicotinate
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'inositol-hexanicotinate' for input: 'inositol-hexanicotinate'
+[07:42:16] SMILES Parse Error: syntax error while parsing: minocycline
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] minocycline
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'minocycline' for input: 'minocycline'
+[07:42:16] SMILES Parse Error: syntax error while parsing: L-glutamine
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] L-glutamine
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'L-glutamine' for input: 'L-glutamine'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefotaxime
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefotaxime
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefotaxime' for input: 'cefotaxime'
+[07:42:16] SMILES Parse Error: syntax error while parsing: ceftizoxim
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] ceftizoxim
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'ceftizoxim' for input: 'ceftizoxim'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cortisone-acetate
+[07:42:16] SMILES Parse Error: check for mistakes around position 3:
+[07:42:16] cortisone-acetate
+[07:42:16] ~~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cortisone-acetate' for input: 'cortisone-acetate'
+[07:42:16] SMILES Parse Error: syntax error while parsing: erythromycin
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] erythromycin
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'erythromycin' for input: 'erythromycin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: erythromycin-estolate
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] erythromycin-estolate
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'erythromycin-estolate' for input: 'erythromycin-estolate'
+[07:42:16] SMILES Parse Error: syntax error while parsing: erythromycin-ethylsuccinate
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] erythromycin-ethylsuccinate
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'erythromycin-ethylsuccinate' for input: 'erythromycin-ethylsuccinate'
+[07:42:16] SMILES Parse Error: syntax error while parsing: flucloxacillin
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] flucloxacillin
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'flucloxacillin' for input: 'flucloxacillin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: levofloxacin
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] levofloxacin
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'levofloxacin' for input: 'levofloxacin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: L-arginine
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] L-arginine
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'L-arginine' for input: 'L-arginine'
+[07:42:16] SMILES Parse Error: syntax error while parsing: carmustine
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] carmustine
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'carmustine' for input: 'carmustine'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefotetan
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefotetan
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefotetan' for input: 'cefotetan'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefpodoxime
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefpodoxime
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefpodoxime' for input: 'cefpodoxime'
+[07:42:16] SMILES Parse Error: syntax error while parsing: doxorubicin
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] doxorubicin
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'doxorubicin' for input: 'doxorubicin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: hyoscyamine
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] hyoscyamine
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'hyoscyamine' for input: 'hyoscyamine'
+[07:42:16] SMILES Parse Error: syntax error while parsing: ibuprofen
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] ibuprofen
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'ibuprofen' for input: 'ibuprofen'
+[07:42:16] SMILES Parse Error: syntax error while parsing: imatinib
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] imatinib
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'imatinib' for input: 'imatinib'
+[07:42:16] SMILES Parse Error: syntax error while parsing: imipenem
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] imipenem
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'imipenem' for input: 'imipenem'
+[07:42:16] SMILES Parse Error: syntax error while parsing: naproxen
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] naproxen
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'naproxen' for input: 'naproxen'
+[07:42:16] SMILES Parse Error: syntax error while parsing: ofloxacin
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] ofloxacin
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'ofloxacin' for input: 'ofloxacin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: amoxicillin
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] amoxicillin
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'amoxicillin' for input: 'amoxicillin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefdinir
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefdinir
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefdinir' for input: 'cefdinir'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefoxitin
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefoxitin
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefoxitin' for input: 'cefoxitin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefprozil
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefprozil
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefprozil' for input: 'cefprozil'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefradine
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefradine
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefradine' for input: 'cefradine'
+[07:42:16] SMILES Parse Error: syntax error while parsing: ceftazidime
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] ceftazidime
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'ceftazidime' for input: 'ceftazidime'
+[07:42:16] SMILES Parse Error: syntax error while parsing: chlorthalidone
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] chlorthalidone
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'chlorthalidone' for input: 'chlorthalidone'
+[07:42:16] SMILES Parse Error: syntax error while parsing: clarithromycin
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] clarithromycin
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'clarithromycin' for input: 'clarithromycin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: clindamycin
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] clindamycin
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'clindamycin' for input: 'clindamycin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: gentamycin
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] gentamycin
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'gentamycin' for input: 'gentamycin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: hydrocortisone-phosphate
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] hydrocortisone-phosphate
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'hydrocortisone-phosphate' for input: 'hydrocortisone-phosphate'
+[07:42:16] SMILES Parse Error: syntax error while parsing: hydroflumethiazide
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] hydroflumethiazide
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'hydroflumethiazide' for input: 'hydroflumethiazide'
+[07:42:16] SMILES Parse Error: syntax error while parsing: levosulpiride
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] levosulpiride
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'levosulpiride' for input: 'levosulpiride'
+[07:42:16] SMILES Parse Error: syntax error while parsing: moxalactam
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] moxalactam
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'moxalactam' for input: 'moxalactam'
+[07:42:16] SMILES Parse Error: syntax error while parsing: oxytetracycline
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] oxytetracycline
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'oxytetracycline' for input: 'oxytetracycline'
+[07:42:16] SMILES Parse Error: syntax error while parsing: polythiazide
+[07:42:16] SMILES Parse Error: check for mistakes around position 3:
+[07:42:16] polythiazide
+[07:42:16] ~~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'polythiazide' for input: 'polythiazide'
+[07:42:16] SMILES Parse Error: syntax error while parsing: tetracycline
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] tetracycline
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'tetracycline' for input: 'tetracycline'
+[07:42:16] SMILES Parse Error: syntax error while parsing: tilorone
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] tilorone
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'tilorone' for input: 'tilorone'
+[07:42:16] SMILES Parse Error: syntax error while parsing: aceclofenac
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] aceclofenac
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'aceclofenac' for input: 'aceclofenac'
+[07:42:16] SMILES Parse Error: syntax error while parsing: ampicillin
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] ampicillin
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'ampicillin' for input: 'ampicillin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: aztreonam
+[07:42:16] SMILES Parse Error: check for mistakes around position 1:
+[07:42:16] aztreonam
+[07:42:16] ^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'aztreonam' for input: 'aztreonam'
+[07:42:16] SMILES Parse Error: syntax error while parsing: benzylpenicillin
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] benzylpenicillin
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'benzylpenicillin' for input: 'benzylpenicillin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefaclor
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefaclor
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefaclor' for input: 'cefaclor'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefazolin
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefazolin
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefazolin' for input: 'cefazolin'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefetamet
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefetamet
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefetamet' for input: 'cefetamet'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cefixime
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cefixime
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cefixime' for input: 'cefixime'
+[07:42:16] SMILES Parse Error: syntax error while parsing: cimetidine
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] cimetidine
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'cimetidine' for input: 'cimetidine'
+[07:42:16] SMILES Parse Error: syntax error while parsing: citicoline
+[07:42:16] SMILES Parse Error: check for mistakes around position 2:
+[07:42:16] citicoline
+[07:42:16] ~^
+[07:42:16] SMILES Parse Error: Failed parsing SMILES 'citicoline' for input: 'citicoline'
+127.0.0.1 - - [11/Dec/2026 07:42:16] "GET /api/v1/drugs?per_page=60&q= HTTP/1.1" 200 -
+[07:42:20] SMILES Parse Error: syntax error while parsing: metformin
+[07:42:20] SMILES Parse Error: check for mistakes around position 1:
+[07:42:20] metformin
+[07:42:20] ^
+[07:42:20] SMILES Parse Error: Failed parsing SMILES 'metformin' for input: 'metformin'
+127.0.0.1 - - [11/Dec/2026 07:42:20] "GET /api/v1/drugs?per_page=60&q=Metformin HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:42:22] "GET /api/v1/diseases/types HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:42:22] "GET /api/v1/diseases?per_page=60&q= HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:42:25] "GET /api/v1/diseases?per_page=60&q=Alzheimer HTTP/1.1" 200 -
+[07:42:30] SMILES Parse Error: syntax error while parsing: riluzole
+[07:42:30] SMILES Parse Error: check for mistakes around position 1:
+[07:42:30] riluzole
+[07:42:30] ^
+[07:42:30] SMILES Parse Error: Failed parsing SMILES 'riluzole' for input: 'riluzole'
+127.0.0.1 - - [11/Dec/2026 07:42:30] "GET /api/v1/drugs?per_page=60&q=Riluzole HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:42:35] "GET /api/v1/diseases?per_page=60&q=Huntington HTTP/1.1" 200 -
+[07:42:40] SMILES Parse Error: syntax error while parsing: memantine
+[07:42:40] SMILES Parse Error: check for mistakes around position 1:
+[07:42:40] memantine
+[07:42:40] ^
+[07:42:40] SMILES Parse Error: Failed parsing SMILES 'memantine' for input: 'memantine'
+127.0.0.1 - - [11/Dec/2026 07:42:40] "GET /api/v1/drugs?per_page=60&q=Memantine HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:42:45] "GET /api/v1/diseases?per_page=60&q=Amyotrophic%20Lateral%20Sclerosis HTTP/1.1" 200 -
+[07:42:50] SMILES Parse Error: syntax error while parsing: ibuprofen
+[07:42:50] SMILES Parse Error: check for mistakes around position 1:
+[07:42:50] ibuprofen
+[07:42:50] ^
+[07:42:50] SMILES Parse Error: Failed parsing SMILES 'ibuprofen' for input: 'ibuprofen'
+[07:42:50] SMILES Parse Error: syntax error while parsing: ibuprofen-(S)
+[07:42:50] SMILES Parse Error: check for mistakes around position 1:
+[07:42:50] ibuprofen-(S)
+[07:42:50] ^
+[07:42:50] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-(S)' for input: 'ibuprofen-(S)'
+[07:42:50] SMILES Parse Error: syntax error while parsing: ibuprofen-lysine
+[07:42:50] SMILES Parse Error: check for mistakes around position 1:
+[07:42:50] ibuprofen-lysine
+[07:42:50] ^
+[07:42:50] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-lysine' for input: 'ibuprofen-lysine'
+[07:42:50] SMILES Parse Error: syntax error while parsing: ibuprofen-piconol
+[07:42:50] SMILES Parse Error: check for mistakes around position 1:
+[07:42:50] ibuprofen-piconol
+[07:42:50] ^
+[07:42:50] SMILES Parse Error: Failed parsing SMILES 'ibuprofen-piconol' for input: 'ibuprofen-piconol'
+127.0.0.1 - - [11/Dec/2026 07:42:50] "GET /api/v1/drugs?per_page=60&q=Ibuprofen HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:42:55] "GET /api/v1/diseases?per_page=60&q=Diabetes%20Mellitus HTTP/1.1" 200 -
+[07:43:01] SMILES Parse Error: syntax error while parsing: sildenafil
+[07:43:01] SMILES Parse Error: check for mistakes around position 2:
+[07:43:01] sildenafil
+[07:43:01] ~^
+[07:43:01] SMILES Parse Error: Failed parsing SMILES 'sildenafil' for input: 'sildenafil'
+127.0.0.1 - - [11/Dec/2026 07:43:01] "GET /api/v1/drugs?per_page=60&q=Sildenafil HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:43:06] "GET /api/v1/diseases?per_page=60&q=Breast%20Cancer HTTP/1.1" 200 -
+[07:43:11] SMILES Parse Error: syntax error while parsing: metformin
+[07:43:11] SMILES Parse Error: check for mistakes around position 1:
+[07:43:11] metformin
+[07:43:11] ^
+[07:43:11] SMILES Parse Error: Failed parsing SMILES 'metformin' for input: 'metformin'
+127.0.0.1 - - [11/Dec/2026 07:43:11] "GET /api/v1/drugs?per_page=60&q=Metformin HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:43:16] "GET /api/v1/diseases?per_page=60&q=Alzheimer HTTP/1.1" 200 -
+[07:43:21] SMILES Parse Error: syntax error while parsing: riluzole
+[07:43:21] SMILES Parse Error: check for mistakes around position 1:
+[07:43:21] riluzole
+[07:43:21] ^
+[07:43:21] SMILES Parse Error: Failed parsing SMILES 'riluzole' for input: 'riluzole'
+127.0.0.1 - - [11/Dec/2026 07:43:21] "GET /api/v1/drugs?per_page=60&q=Riluzole HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 07:43:26] "GET /api/v1/diseases?per_page=60&q=Huntington HTTP/1.1" 200 -
+[07:43:31] SMILES Parse Error: syntax error while parsing: memantine
+[07:43:31] SMILES Parse Error: check for mistakes around position 1:
+[07:43:31] memantine
+[07:43:31] ^
+[07:43:31] SMILES Parse Error: Failed parsing SMILES 'memantine' for input: 'memantine'
+127.0.0.1 - - [11/Dec/2026 07:43:31] "GET /api/v1/drugs?per_page=60&q=Memantine HTTP/1.1" 200 -
