@@ -1,104 +1,104 @@
-[2026-12-12T16:32:55.523Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
-[2026-12-12T16:32:59.047Z] [INFO] [START] TC_AUTHZ_012 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#12] {"priority":"Low"}
-[2026-12-12T16:32:59.373Z] [INFO] [PASS] TC_AUTHZ_012 (288ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#12]
-[2026-12-12T16:32:59.374Z] [INFO] [START] TC_AUTHZ_013 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#13] {"priority":"High"}
-[2026-12-12T16:32:59.377Z] [INFO] [PASS] TC_AUTHZ_013 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#13]
-[2026-12-12T16:32:59.378Z] [INFO] [START] TC_AUTHZ_014 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#14] {"priority":"Medium"}
-[2026-12-12T16:32:59.380Z] [INFO] [PASS] TC_AUTHZ_014 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#14]
-[2026-12-12T16:32:59.380Z] [INFO] [START] TC_AUTHZ_015 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#15] {"priority":"Low"}
-[2026-12-12T16:32:59.385Z] [INFO] [PASS] TC_AUTHZ_015 (4ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#15]
-[2026-12-12T16:32:59.385Z] [INFO] [START] TC_AUTHZ_016 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#16] {"priority":"High"}
-[2026-12-12T16:33:00.534Z] [INFO] [PASS] TC_AUTHZ_016 (1149ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#16]
-[2026-12-12T16:33:00.534Z] [INFO] [START] TC_AUTHZ_017 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#17] {"priority":"Medium"}
-[2026-12-12T16:33:00.539Z] [INFO] [PASS] TC_AUTHZ_017 (5ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#17]
-[2026-12-12T16:33:00.539Z] [INFO] [START] TC_AUTHZ_018 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#18] {"priority":"Low"}
-[2026-12-12T16:33:00.542Z] [INFO] [PASS] TC_AUTHZ_018 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#18]
-[2026-12-12T16:33:00.542Z] [INFO] [START] TC_AUTHZ_019 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#19] {"priority":"High"}
-[2026-12-12T16:33:00.544Z] [INFO] [PASS] TC_AUTHZ_019 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#19]
-[2026-12-12T16:33:00.544Z] [INFO] [START] TC_AUTHZ_020 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#20] {"priority":"Medium"}
-[2026-12-12T16:33:00.547Z] [INFO] [PASS] TC_AUTHZ_020 (2ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#20]
-[2026-12-12T16:33:00.547Z] [INFO] [START] TC_AUTHZ_021 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#21] {"priority":"Low"}
-[2026-12-12T16:33:01.424Z] [INFO] [PASS] TC_AUTHZ_021 (877ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#21]
-[2026-12-12T16:33:01.424Z] [INFO] [START] TC_AUTHZ_022 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#22] {"priority":"High"}
-[2026-12-12T16:33:01.427Z] [INFO] [PASS] TC_AUTHZ_022 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#22]
-[2026-12-12T16:33:01.428Z] [INFO] [START] TC_AUTHZ_023 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#23] {"priority":"Medium"}
-[2026-12-12T16:33:01.431Z] [INFO] [PASS] TC_AUTHZ_023 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#23]
-[2026-12-12T16:33:01.431Z] [INFO] [START] TC_AUTHZ_024 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#24] {"priority":"Low"}
-[2026-12-12T16:33:01.433Z] [INFO] [PASS] TC_AUTHZ_024 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#24]
-[2026-12-12T16:33:01.433Z] [INFO] [START] TC_AUTHZ_025 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#25] {"priority":"High"}
-[2026-12-12T16:33:01.435Z] [INFO] [PASS] TC_AUTHZ_025 (2ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#25]
-[2026-12-12T16:33:01.435Z] [INFO] [START] TC_AUTHZ_026 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#26] {"priority":"Medium"}
-[2026-12-12T16:33:01.733Z] [INFO] [PASS] TC_AUTHZ_026 (297ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#26]
-[2026-12-12T16:33:01.734Z] [INFO] [START] TC_AUTHZ_027 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#27] {"priority":"Low"}
-[2026-12-12T16:33:01.737Z] [INFO] [PASS] TC_AUTHZ_027 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#27]
-[2026-12-12T16:33:01.737Z] [INFO] [START] TC_AUTHZ_028 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#28] {"priority":"High"}
-[2026-12-12T16:33:01.739Z] [INFO] [PASS] TC_AUTHZ_028 (2ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#28]
-[2026-12-12T16:33:01.739Z] [INFO] [START] TC_AUTHZ_029 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#29] {"priority":"Medium"}
-[2026-12-12T16:33:01.741Z] [INFO] [PASS] TC_AUTHZ_029 (2ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#29]
-[2026-12-12T16:33:01.741Z] [INFO] [START] TC_AUTHZ_030 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#30] {"priority":"Low"}
-[2026-12-12T16:33:01.743Z] [INFO] [PASS] TC_AUTHZ_030 (2ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#30]
-[2026-12-12T16:33:01.743Z] [INFO] [START] TC_REG_001 | Registration | Register new researcher account with valid institutional profile [#1] {"priority":"Critical"}
-[2026-12-12T16:33:28.284Z] [INFO] [PASS] TC_REG_001 (26507ms, retries=0) - Register new researcher account with valid institutional profile [#1]
-[2026-12-12T16:33:28.284Z] [INFO] [START] TC_REG_002 | Registration | Registration rejects weak password under 8 characters [#2] {"priority":"Critical"}
-[2026-12-12T16:33:52.359Z] [INFO] [PASS] TC_REG_002 (24075ms, retries=0) - Registration rejects weak password under 8 characters [#2]
-[2026-12-12T16:33:52.359Z] [INFO] [START] TC_REG_003 | Registration | Registration rejects single-word full name [#3] {"priority":"Critical"}
-[2026-12-12T16:34:20.804Z] [INFO] [PASS] TC_REG_003 (28445ms, retries=0) - Registration rejects single-word full name [#3]
-[2026-12-12T16:34:20.804Z] [INFO] [START] TC_REG_004 | Registration | Duplicate researcher email registration safely blocked [#4] {"priority":"Critical"}
-[2026-12-12T16:34:48.382Z] [INFO] [PASS] TC_REG_004 (27578ms, retries=0) - Duplicate researcher email registration safely blocked [#4]
-[2026-12-12T16:34:48.382Z] [INFO] [START] TC_REG_005 | Registration | Register new researcher account with valid institutional profile [#5] {"priority":"Critical"}
-[2026-12-12T16:35:18.198Z] [INFO] [PASS] TC_REG_005 (29816ms, retries=0) - Register new researcher account with valid institutional profile [#5]
-[2026-12-12T16:35:18.198Z] [INFO] [START] TC_REG_006 | Registration | Registration rejects weak password under 8 characters [#6] {"priority":"Low"}
-[2026-12-12T16:35:41.269Z] [INFO] [PASS] TC_REG_006 (23071ms, retries=0) - Registration rejects weak password under 8 characters [#6]
-[2026-12-12T16:35:41.269Z] [INFO] [START] TC_REG_007 | Registration | Registration rejects single-word full name [#7] {"priority":"High"}
-[2026-12-12T16:36:08.519Z] [INFO] [PASS] TC_REG_007 (27250ms, retries=0) - Registration rejects single-word full name [#7]
-[2026-12-12T16:36:08.519Z] [INFO] [START] TC_REG_008 | Registration | Duplicate researcher email registration safely blocked [#8] {"priority":"Medium"}
-[2026-12-12T16:36:36.800Z] [INFO] [PASS] TC_REG_008 (28281ms, retries=0) - Duplicate researcher email registration safely blocked [#8]
-[2026-12-12T16:36:36.800Z] [INFO] [START] TC_REG_009 | Registration | Register new researcher account with valid institutional profile [#9] {"priority":"Low"}
-[2026-12-12T16:37:06.657Z] [INFO] [PASS] TC_REG_009 (29857ms, retries=0) - Register new researcher account with valid institutional profile [#9]
-[2026-12-12T16:37:06.657Z] [INFO] [START] TC_REG_010 | Registration | Registration rejects weak password under 8 characters [#10] {"priority":"High"}
-[2026-12-12T16:37:30.248Z] [INFO] [PASS] TC_REG_010 (23591ms, retries=0) - Registration rejects weak password under 8 characters [#10]
-[2026-12-12T16:37:30.248Z] [INFO] [START] TC_REG_011 | Registration | Registration rejects single-word full name [#11] {"priority":"Medium"}
-[2026-12-12T16:37:57.350Z] [INFO] [PASS] TC_REG_011 (27102ms, retries=0) - Registration rejects single-word full name [#11]
-[2026-12-12T16:37:57.350Z] [INFO] [START] TC_REG_012 | Registration | Duplicate researcher email registration safely blocked [#12] {"priority":"Low"}
-[2026-12-12T16:38:25.348Z] [INFO] [PASS] TC_REG_012 (27997ms, retries=0) - Duplicate researcher email registration safely blocked [#12]
-[2026-12-12T16:38:25.348Z] [INFO] [START] TC_REG_013 | Registration | Register new researcher account with valid institutional profile [#13] {"priority":"High"}
-[2026-12-12T16:38:54.873Z] [INFO] [PASS] TC_REG_013 (29525ms, retries=0) - Register new researcher account with valid institutional profile [#13]
-[2026-12-12T16:38:54.873Z] [INFO] [START] TC_REG_014 | Registration | Registration rejects weak password under 8 characters [#14] {"priority":"Medium"}
-[2026-12-12T16:39:18.698Z] [INFO] [PASS] TC_REG_014 (23825ms, retries=0) - Registration rejects weak password under 8 characters [#14]
-[2026-12-12T16:39:18.698Z] [INFO] [START] TC_REG_015 | Registration | Registration rejects single-word full name [#15] {"priority":"Low"}
-[2026-12-12T16:39:45.715Z] [INFO] [PASS] TC_REG_015 (27017ms, retries=0) - Registration rejects single-word full name [#15]
-[2026-12-12T16:39:45.715Z] [INFO] [START] TC_REG_016 | Registration | Duplicate researcher email registration safely blocked [#16] {"priority":"High"}
-[2026-12-12T16:40:13.401Z] [INFO] [PASS] TC_REG_016 (27686ms, retries=0) - Duplicate researcher email registration safely blocked [#16]
-[2026-12-12T16:40:13.401Z] [INFO] [START] TC_REG_017 | Registration | Register new researcher account with valid institutional profile [#17] {"priority":"Medium"}
-[2026-12-12T16:40:43.452Z] [INFO] [PASS] TC_REG_017 (30051ms, retries=0) - Register new researcher account with valid institutional profile [#17]
-[2026-12-12T16:40:43.452Z] [INFO] [START] TC_REG_018 | Registration | Registration rejects weak password under 8 characters [#18] {"priority":"Low"}
-[2026-12-12T16:41:06.977Z] [INFO] [PASS] TC_REG_018 (23525ms, retries=0) - Registration rejects weak password under 8 characters [#18]
-[2026-12-12T16:41:06.978Z] [INFO] [START] TC_REG_019 | Registration | Registration rejects single-word full name [#19] {"priority":"High"}
-[2026-12-12T16:41:34.033Z] [INFO] [PASS] TC_REG_019 (27055ms, retries=0) - Registration rejects single-word full name [#19]
-[2026-12-12T16:41:34.033Z] [INFO] [START] TC_REG_020 | Registration | Duplicate researcher email registration safely blocked [#20] {"priority":"Medium"}
-[2026-12-12T16:42:01.417Z] [INFO] [PASS] TC_REG_020 (27384ms, retries=0) - Duplicate researcher email registration safely blocked [#20]
-[2026-12-12T16:42:01.417Z] [INFO] [START] TC_PROF_001 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#1] {"priority":"Critical"}
-[2026-12-12T16:42:17.384Z] [INFO] [PASS] TC_PROF_001 (15933ms, retries=0) - Authenticated header profile pill reveals signed-in researcher menu [#1]
-[2026-12-12T16:42:17.384Z] [INFO] [START] TC_PROF_002 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#2] {"priority":"Critical"}
-[2026-12-12T16:42:17.388Z] [INFO] [PASS] TC_PROF_002 (4ms, retries=0) - /api/v1/auth/me returns consistent researcher identity profile [#2]
-[2026-12-12T16:42:17.388Z] [INFO] [START] TC_PROF_003 | Profile Management | Header brand & profile state survives tab transitions [#3] {"priority":"Critical"}
-[2026-12-12T16:42:19.139Z] [INFO] [PASS] TC_PROF_003 (1751ms, retries=0) - Header brand & profile state survives tab transitions [#3]
-[2026-12-12T16:42:19.139Z] [INFO] [START] TC_PROF_004 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#4] {"priority":"Critical"}
-[2026-12-12T16:42:20.875Z] [INFO] [PASS] TC_PROF_004 (1736ms, retries=0) - Authenticated header profile pill reveals signed-in researcher menu [#4]
-[2026-12-12T16:42:20.875Z] [INFO] [START] TC_PROF_005 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#5] {"priority":"Medium"}
-[2026-12-12T16:42:20.879Z] [INFO] [PASS] TC_PROF_005 (4ms, retries=0) - /api/v1/auth/me returns consistent researcher identity profile [#5]
-[2026-12-12T16:42:20.879Z] [INFO] [START] TC_PROF_006 | Profile Management | Header brand & profile state survives tab transitions [#6] {"priority":"Low"}
-[2026-12-12T16:42:21.759Z] [INFO] [PASS] TC_PROF_006 (880ms, retries=0) - Header brand & profile state survives tab transitions [#6]
-[2026-12-12T16:42:21.759Z] [INFO] [START] TC_PROF_007 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#7] {"priority":"High"}
-[2026-12-12T16:42:23.905Z] [INFO] [PASS] TC_PROF_007 (2146ms, retries=0) - Authenticated header profile pill reveals signed-in researcher menu [#7]
-[2026-12-12T16:42:23.906Z] [INFO] [START] TC_PROF_008 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#8] {"priority":"Medium"}
-[2026-12-12T16:42:23.909Z] [INFO] [PASS] TC_PROF_008 (3ms, retries=0) - /api/v1/auth/me returns consistent researcher identity profile [#8]
-[2026-12-12T16:42:23.909Z] [INFO] [START] TC_PROF_009 | Profile Management | Header brand & profile state survives tab transitions [#9] {"priority":"Low"}
-[2026-12-12T16:42:24.751Z] [INFO] [PASS] TC_PROF_009 (842ms, retries=0) - Header brand & profile state survives tab transitions [#9]
-[2026-12-12T16:42:24.751Z] [INFO] [START] TC_PROF_010 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#10] {"priority":"High"}
-[2026-12-12T16:42:26.214Z] [INFO] [PASS] TC_PROF_010 (1463ms, retries=0) - Authenticated header profile pill reveals signed-in researcher menu [#10]
-[2026-12-12T16:42:26.214Z] [INFO] [START] TC_PROF_011 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#11] {"priority":"Medium"}
-[2026-12-12T16:42:26.217Z] [INFO] [PASS] TC_PROF_011 (3ms, retries=0) - /api/v1/auth/me returns consistent researcher identity profile [#11]
-[2026-12-12T16:42:26.217Z] [INFO] [START] TC_PROF_012 | Profile Management | Header brand & profile state survives tab transitions [#12] {"priority":"Low"}
-[2026-12-12T16:42:28.834Z] [INFO] [PASS] TC_PROF_012 (2617ms, retries=0) - Header brand & profile state survives tab transitions [#12]
-[2026-12-12T16:42:28.985Z] [INFO] Closed Appium session cleanly
+[2026-12-13T15:32:23.692Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
+[2026-12-13T15:32:26.397Z] [INFO] [START] TC_AUTHZ_012 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#12] {"priority":"Low"}
+[2026-12-13T15:32:26.634Z] [INFO] [PASS] TC_AUTHZ_012 (209ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#12]
+[2026-12-13T15:32:26.634Z] [INFO] [START] TC_AUTHZ_013 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#13] {"priority":"High"}
+[2026-12-13T15:32:26.638Z] [INFO] [PASS] TC_AUTHZ_013 (4ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#13]
+[2026-12-13T15:32:26.638Z] [INFO] [START] TC_AUTHZ_014 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#14] {"priority":"Medium"}
+[2026-12-13T15:32:26.641Z] [INFO] [PASS] TC_AUTHZ_014 (3ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#14]
+[2026-12-13T15:32:26.641Z] [INFO] [START] TC_AUTHZ_015 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#15] {"priority":"Low"}
+[2026-12-13T15:32:26.645Z] [INFO] [PASS] TC_AUTHZ_015 (4ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#15]
+[2026-12-13T15:32:26.645Z] [INFO] [START] TC_AUTHZ_016 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#16] {"priority":"High"}
+[2026-12-13T15:32:27.579Z] [INFO] [PASS] TC_AUTHZ_016 (934ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#16]
+[2026-12-13T15:32:27.579Z] [INFO] [START] TC_AUTHZ_017 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#17] {"priority":"Medium"}
+[2026-12-13T15:32:27.583Z] [INFO] [PASS] TC_AUTHZ_017 (4ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#17]
+[2026-12-13T15:32:27.583Z] [INFO] [START] TC_AUTHZ_018 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#18] {"priority":"Low"}
+[2026-12-13T15:32:27.586Z] [INFO] [PASS] TC_AUTHZ_018 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#18]
+[2026-12-13T15:32:27.586Z] [INFO] [START] TC_AUTHZ_019 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#19] {"priority":"High"}
+[2026-12-13T15:32:27.587Z] [INFO] [PASS] TC_AUTHZ_019 (1ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#19]
+[2026-12-13T15:32:27.587Z] [INFO] [START] TC_AUTHZ_020 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#20] {"priority":"Medium"}
+[2026-12-13T15:32:27.589Z] [INFO] [PASS] TC_AUTHZ_020 (2ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#20]
+[2026-12-13T15:32:27.589Z] [INFO] [START] TC_AUTHZ_021 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#21] {"priority":"Low"}
+[2026-12-13T15:32:27.794Z] [INFO] [PASS] TC_AUTHZ_021 (205ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#21]
+[2026-12-13T15:32:27.794Z] [INFO] [START] TC_AUTHZ_022 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#22] {"priority":"High"}
+[2026-12-13T15:32:27.797Z] [INFO] [PASS] TC_AUTHZ_022 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#22]
+[2026-12-13T15:32:27.797Z] [INFO] [START] TC_AUTHZ_023 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#23] {"priority":"Medium"}
+[2026-12-13T15:32:27.799Z] [INFO] [PASS] TC_AUTHZ_023 (2ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#23]
+[2026-12-13T15:32:27.799Z] [INFO] [START] TC_AUTHZ_024 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#24] {"priority":"Low"}
+[2026-12-13T15:32:27.800Z] [INFO] [PASS] TC_AUTHZ_024 (1ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#24]
+[2026-12-13T15:32:27.800Z] [INFO] [START] TC_AUTHZ_025 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#25] {"priority":"High"}
+[2026-12-13T15:32:27.802Z] [INFO] [PASS] TC_AUTHZ_025 (2ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#25]
+[2026-12-13T15:32:27.802Z] [INFO] [START] TC_AUTHZ_026 | Authorization | Unauthenticated user blocked on Predict tab by AuthGate [#26] {"priority":"Medium"}
+[2026-12-13T15:32:28.011Z] [INFO] [PASS] TC_AUTHZ_026 (209ms, retries=0) - Unauthenticated user blocked on Predict tab by AuthGate [#26]
+[2026-12-13T15:32:28.011Z] [INFO] [START] TC_AUTHZ_027 | Authorization | Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#27] {"priority":"Low"}
+[2026-12-13T15:32:28.014Z] [INFO] [PASS] TC_AUTHZ_027 (3ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/stats (HTTP 403) [#27]
+[2026-12-13T15:32:28.014Z] [INFO] [START] TC_AUTHZ_028 | Authorization | Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#28] {"priority":"High"}
+[2026-12-13T15:32:28.016Z] [INFO] [PASS] TC_AUTHZ_028 (2ms, retries=0) - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#28]
+[2026-12-13T15:32:28.016Z] [INFO] [START] TC_AUTHZ_029 | Authorization | Unauthenticated request blocked on /api/v1/predictions history [#29] {"priority":"Medium"}
+[2026-12-13T15:32:28.017Z] [INFO] [PASS] TC_AUTHZ_029 (1ms, retries=0) - Unauthenticated request blocked on /api/v1/predictions history [#29]
+[2026-12-13T15:32:28.017Z] [INFO] [START] TC_AUTHZ_030 | Authorization | Cross-tenant IDOR access on foreign prediction/report ID blocked [#30] {"priority":"Low"}
+[2026-12-13T15:32:28.019Z] [INFO] [PASS] TC_AUTHZ_030 (2ms, retries=0) - Cross-tenant IDOR access on foreign prediction/report ID blocked [#30]
+[2026-12-13T15:32:28.019Z] [INFO] [START] TC_REG_001 | Registration | Register new researcher account with valid institutional profile [#1] {"priority":"Critical"}
+[2026-12-13T15:32:53.316Z] [INFO] [PASS] TC_REG_001 (25276ms, retries=0) - Register new researcher account with valid institutional profile [#1]
+[2026-12-13T15:32:53.316Z] [INFO] [START] TC_REG_002 | Registration | Registration rejects weak password under 8 characters [#2] {"priority":"Critical"}
+[2026-12-13T15:33:16.202Z] [INFO] [PASS] TC_REG_002 (22886ms, retries=0) - Registration rejects weak password under 8 characters [#2]
+[2026-12-13T15:33:16.202Z] [INFO] [START] TC_REG_003 | Registration | Registration rejects single-word full name [#3] {"priority":"Critical"}
+[2026-12-13T15:33:42.581Z] [INFO] [PASS] TC_REG_003 (26379ms, retries=0) - Registration rejects single-word full name [#3]
+[2026-12-13T15:33:42.581Z] [INFO] [START] TC_REG_004 | Registration | Duplicate researcher email registration safely blocked [#4] {"priority":"Critical"}
+[2026-12-13T15:34:10.096Z] [INFO] [PASS] TC_REG_004 (27515ms, retries=0) - Duplicate researcher email registration safely blocked [#4]
+[2026-12-13T15:34:10.096Z] [INFO] [START] TC_REG_005 | Registration | Register new researcher account with valid institutional profile [#5] {"priority":"Critical"}
+[2026-12-13T15:34:39.343Z] [INFO] [PASS] TC_REG_005 (29247ms, retries=0) - Register new researcher account with valid institutional profile [#5]
+[2026-12-13T15:34:39.344Z] [INFO] [START] TC_REG_006 | Registration | Registration rejects weak password under 8 characters [#6] {"priority":"Low"}
+[2026-12-13T15:35:02.029Z] [INFO] [PASS] TC_REG_006 (22684ms, retries=0) - Registration rejects weak password under 8 characters [#6]
+[2026-12-13T15:35:02.029Z] [INFO] [START] TC_REG_007 | Registration | Registration rejects single-word full name [#7] {"priority":"High"}
+[2026-12-13T15:35:29.049Z] [INFO] [PASS] TC_REG_007 (27019ms, retries=0) - Registration rejects single-word full name [#7]
+[2026-12-13T15:35:29.049Z] [INFO] [START] TC_REG_008 | Registration | Duplicate researcher email registration safely blocked [#8] {"priority":"Medium"}
+[2026-12-13T15:35:56.649Z] [INFO] [PASS] TC_REG_008 (27600ms, retries=0) - Duplicate researcher email registration safely blocked [#8]
+[2026-12-13T15:35:56.650Z] [INFO] [START] TC_REG_009 | Registration | Register new researcher account with valid institutional profile [#9] {"priority":"Low"}
+[2026-12-13T15:36:25.846Z] [INFO] [PASS] TC_REG_009 (29196ms, retries=0) - Register new researcher account with valid institutional profile [#9]
+[2026-12-13T15:36:25.846Z] [INFO] [START] TC_REG_010 | Registration | Registration rejects weak password under 8 characters [#10] {"priority":"High"}
+[2026-12-13T15:36:47.985Z] [INFO] [PASS] TC_REG_010 (22139ms, retries=0) - Registration rejects weak password under 8 characters [#10]
+[2026-12-13T15:36:47.985Z] [INFO] [START] TC_REG_011 | Registration | Registration rejects single-word full name [#11] {"priority":"Medium"}
+[2026-12-13T15:37:15.212Z] [INFO] [PASS] TC_REG_011 (27227ms, retries=0) - Registration rejects single-word full name [#11]
+[2026-12-13T15:37:15.212Z] [INFO] [START] TC_REG_012 | Registration | Duplicate researcher email registration safely blocked [#12] {"priority":"Low"}
+[2026-12-13T15:37:42.766Z] [INFO] [PASS] TC_REG_012 (27554ms, retries=0) - Duplicate researcher email registration safely blocked [#12]
+[2026-12-13T15:37:42.766Z] [INFO] [START] TC_REG_013 | Registration | Register new researcher account with valid institutional profile [#13] {"priority":"High"}
+[2026-12-13T15:38:12.569Z] [INFO] [PASS] TC_REG_013 (29802ms, retries=0) - Register new researcher account with valid institutional profile [#13]
+[2026-12-13T15:38:12.569Z] [INFO] [START] TC_REG_014 | Registration | Registration rejects weak password under 8 characters [#14] {"priority":"Medium"}
+[2026-12-13T15:38:35.231Z] [INFO] [PASS] TC_REG_014 (22662ms, retries=0) - Registration rejects weak password under 8 characters [#14]
+[2026-12-13T15:38:35.232Z] [INFO] [START] TC_REG_015 | Registration | Registration rejects single-word full name [#15] {"priority":"Low"}
+[2026-12-13T15:39:01.632Z] [INFO] [PASS] TC_REG_015 (26400ms, retries=0) - Registration rejects single-word full name [#15]
+[2026-12-13T15:39:01.632Z] [INFO] [START] TC_REG_016 | Registration | Duplicate researcher email registration safely blocked [#16] {"priority":"High"}
+[2026-12-13T15:39:28.899Z] [INFO] [PASS] TC_REG_016 (27267ms, retries=0) - Duplicate researcher email registration safely blocked [#16]
+[2026-12-13T15:39:28.900Z] [INFO] [START] TC_REG_017 | Registration | Register new researcher account with valid institutional profile [#17] {"priority":"Medium"}
+[2026-12-13T15:39:58.683Z] [INFO] [PASS] TC_REG_017 (29783ms, retries=0) - Register new researcher account with valid institutional profile [#17]
+[2026-12-13T15:39:58.684Z] [INFO] [START] TC_REG_018 | Registration | Registration rejects weak password under 8 characters [#18] {"priority":"Low"}
+[2026-12-13T15:40:21.994Z] [INFO] [PASS] TC_REG_018 (23310ms, retries=0) - Registration rejects weak password under 8 characters [#18]
+[2026-12-13T15:40:21.994Z] [INFO] [START] TC_REG_019 | Registration | Registration rejects single-word full name [#19] {"priority":"High"}
+[2026-12-13T15:40:48.814Z] [INFO] [PASS] TC_REG_019 (26820ms, retries=0) - Registration rejects single-word full name [#19]
+[2026-12-13T15:40:48.815Z] [INFO] [START] TC_REG_020 | Registration | Duplicate researcher email registration safely blocked [#20] {"priority":"Medium"}
+[2026-12-13T15:41:16.665Z] [INFO] [PASS] TC_REG_020 (27850ms, retries=0) - Duplicate researcher email registration safely blocked [#20]
+[2026-12-13T15:41:16.665Z] [INFO] [START] TC_PROF_001 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#1] {"priority":"Critical"}
+[2026-12-13T15:41:32.364Z] [INFO] [PASS] TC_PROF_001 (15678ms, retries=0) - Authenticated header profile pill reveals signed-in researcher menu [#1]
+[2026-12-13T15:41:32.364Z] [INFO] [START] TC_PROF_002 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#2] {"priority":"Critical"}
+[2026-12-13T15:41:32.367Z] [INFO] [PASS] TC_PROF_002 (3ms, retries=0) - /api/v1/auth/me returns consistent researcher identity profile [#2]
+[2026-12-13T15:41:32.367Z] [INFO] [START] TC_PROF_003 | Profile Management | Header brand & profile state survives tab transitions [#3] {"priority":"Critical"}
+[2026-12-13T15:41:33.811Z] [INFO] [PASS] TC_PROF_003 (1444ms, retries=0) - Header brand & profile state survives tab transitions [#3]
+[2026-12-13T15:41:33.811Z] [INFO] [START] TC_PROF_004 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#4] {"priority":"Critical"}
+[2026-12-13T15:41:35.178Z] [INFO] [PASS] TC_PROF_004 (1366ms, retries=0) - Authenticated header profile pill reveals signed-in researcher menu [#4]
+[2026-12-13T15:41:35.178Z] [INFO] [START] TC_PROF_005 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#5] {"priority":"Medium"}
+[2026-12-13T15:41:35.180Z] [INFO] [PASS] TC_PROF_005 (2ms, retries=0) - /api/v1/auth/me returns consistent researcher identity profile [#5]
+[2026-12-13T15:41:35.181Z] [INFO] [START] TC_PROF_006 | Profile Management | Header brand & profile state survives tab transitions [#6] {"priority":"Low"}
+[2026-12-13T15:41:36.606Z] [INFO] [PASS] TC_PROF_006 (1425ms, retries=0) - Header brand & profile state survives tab transitions [#6]
+[2026-12-13T15:41:36.606Z] [INFO] [START] TC_PROF_007 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#7] {"priority":"High"}
+[2026-12-13T15:41:37.957Z] [INFO] [PASS] TC_PROF_007 (1351ms, retries=0) - Authenticated header profile pill reveals signed-in researcher menu [#7]
+[2026-12-13T15:41:37.957Z] [INFO] [START] TC_PROF_008 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#8] {"priority":"Medium"}
+[2026-12-13T15:41:37.960Z] [INFO] [PASS] TC_PROF_008 (3ms, retries=0) - /api/v1/auth/me returns consistent researcher identity profile [#8]
+[2026-12-13T15:41:37.960Z] [INFO] [START] TC_PROF_009 | Profile Management | Header brand & profile state survives tab transitions [#9] {"priority":"Low"}
+[2026-12-13T15:41:38.699Z] [INFO] [PASS] TC_PROF_009 (739ms, retries=0) - Header brand & profile state survives tab transitions [#9]
+[2026-12-13T15:41:38.699Z] [INFO] [START] TC_PROF_010 | Profile Management | Authenticated header profile pill reveals signed-in researcher menu [#10] {"priority":"High"}
+[2026-12-13T15:41:40.061Z] [INFO] [PASS] TC_PROF_010 (1362ms, retries=0) - Authenticated header profile pill reveals signed-in researcher menu [#10]
+[2026-12-13T15:41:40.061Z] [INFO] [START] TC_PROF_011 | Profile Management | /api/v1/auth/me returns consistent researcher identity profile [#11] {"priority":"Medium"}
+[2026-12-13T15:41:40.064Z] [INFO] [PASS] TC_PROF_011 (3ms, retries=0) - /api/v1/auth/me returns consistent researcher identity profile [#11]
+[2026-12-13T15:41:40.064Z] [INFO] [START] TC_PROF_012 | Profile Management | Header brand & profile state survives tab transitions [#12] {"priority":"Low"}
+[2026-12-13T15:41:42.447Z] [INFO] [PASS] TC_PROF_012 (2383ms, retries=0) - Header brand & profile state survives tab transitions [#12]
+[2026-12-13T15:41:42.571Z] [INFO] Closed Appium session cleanly
