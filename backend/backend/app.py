@@ -105,6 +105,7 @@ for origin in [
     "http://localhost",
     "http://127.0.0.1",
     "https://klakshmimanasa.github.io",
+    "https://orpha-ai.vercel.app",
 ]:
     if origin not in allowed_origins:
         allowed_origins.append(origin)
