@@ -1,4 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { makeRedirectUri } from 'expo-auth-session';
+import * as SecureStore from 'expo-secure-store';
+import * as WebBrowser from 'expo-web-browser';
 import React, {
   createContext,
   useCallback,
@@ -13,29 +16,21 @@ import { STORAGE_KEYS } from '../config/env';
 import { getStoredAccessToken, requestApi } from '../services/api';
 import { supabase } from '../services/supabaseClient';
 
+WebBrowser.maybeCompleteAuthSession();
+
 const AuthContext = createContext(null);
 
 async function setSecureToken(key, value) {
   await AsyncStorage.setItem(key, value);
   if (Platform.OS !== 'web') {
-    try {
-      const SecureStore = await import('expo-secure-store');
-      await SecureStore.setItemAsync(key, value);
-    } catch {
-      // Ignore SecureStore unavailability on unsupported runtimes
-    }
+    await SecureStore.setItemAsync(key, value).catch(() => {});
   }
 }
 
 async function removeSecureToken(key) {
   await AsyncStorage.removeItem(key).catch(() => {});
   if (Platform.OS !== 'web') {
-    try {
-      const SecureStore = await import('expo-secure-store');
-      await SecureStore.deleteItemAsync(key);
-    } catch {
-      // Ignore SecureStore unavailability on unsupported runtimes
-    }
+    await SecureStore.deleteItemAsync(key).catch(() => {});
   }
 }
 
@@ -191,7 +186,6 @@ export function AuthProvider({ children }) {
   const [error, setError] = useState('');
 
   const exchangingRef = useRef(false);
-  const handledOAuthUrlsRef = useRef(new Set());
 
   const finishFlaskLogin = useCallback(async (data) => {
     await storeFlaskSession(data);
@@ -441,67 +435,14 @@ export function AuthProvider({ children }) {
     [finishFlaskLogin, persistSupabaseSession]
   );
 
-  const completeOAuthFromUrl = useCallback(
-    async (callbackUrl) => {
-      if (!callbackUrl || typeof callbackUrl !== 'string') {
-        throw new Error('Missing Google OAuth callback URL.');
-      }
-      if (handledOAuthUrlsRef.current.has(callbackUrl)) {
-        return null;
-      }
-      handledOAuthUrlsRef.current.add(callbackUrl);
-
-      const parsedUrl = new URL(callbackUrl);
-      const hashParams = new URLSearchParams(parsedUrl.hash.replace(/^#/, ''));
-      const errDesc =
-        parsedUrl.searchParams.get('error_description') ||
-        hashParams.get('error_description') ||
-        parsedUrl.searchParams.get('error') ||
-        hashParams.get('error');
-      if (errDesc) {
-        throw new Error(errDesc);
-      }
-
-      const code = parsedUrl.searchParams.get('code');
-      const accessToken = hashParams.get('access_token') || parsedUrl.searchParams.get('access_token');
-      const refreshToken =
-        hashParams.get('refresh_token') || parsedUrl.searchParams.get('refresh_token');
-
-      if (code) {
-        const { data: exchData, error: exchErr } = await supabase.auth.exchangeCodeForSession(code);
-        if (exchErr || !exchData?.user) {
-          throw new Error(exchErr?.message || 'Failed to exchange OAuth code.');
-        }
-        return await doExchange(exchData.user, exchData.session);
-      }
-
-      if (accessToken && refreshToken) {
-        const { data: sessionData, error: setErr } = await supabase.auth.setSession({
-          access_token: accessToken,
-          refresh_token: refreshToken,
-        });
-        if (setErr || !sessionData?.user) {
-          throw new Error(setErr?.message || 'Failed to establish Supabase session.');
-        }
-        return await doExchange(sessionData.user, sessionData.session);
-      }
-
-      throw new Error('Could not complete Google OAuth flow.');
-    },
-    [doExchange]
-  );
-
   const loginWithGoogleOAuth = useCallback(async () => {
     setError('');
 
     if (Platform.OS === 'web') {
-      let redirectUrl = 'http://localhost:8081';
-      if (typeof window !== 'undefined' && window.location?.origin) {
-        redirectUrl = window.location.origin;
-      } else {
-        const Linking = await import('expo-linking');
-        redirectUrl = Linking.createURL('auth/callback');
-      }
+      const redirectUrl =
+        typeof window !== 'undefined' && window.location?.origin
+          ? window.location.origin
+          : makeRedirectUri({ path: 'auth/callback' });
 
       const { data, error: oauthErr } = await supabase.auth.signInWithOAuth({
         provider: 'google',
@@ -523,21 +464,10 @@ export function AuthProvider({ children }) {
       return { redirecting: true, url: data.url };
     }
 
-    const [ConstantsModule, Linking, WebBrowser] = await Promise.all([
-      import('expo-constants'),
-      import('expo-linking'),
-      import('expo-web-browser'),
-    ]);
-    const Constants = ConstantsModule.default || ConstantsModule;
-    const ExecutionEnvironment = ConstantsModule.ExecutionEnvironment;
-    const isExpoGo =
-      Constants?.appOwnership === 'expo' ||
-      Constants?.executionEnvironment === ExecutionEnvironment?.StoreClient;
-    const linkingUri = typeof Constants?.linkingUri === 'string' ? Constants.linkingUri : '';
-    const expoGoScheme = linkingUri.startsWith('exps://') ? 'exps' : 'exp';
-    const redirectUrl = isExpoGo
-      ? Linking.createURL('auth/callback', { scheme: expoGoScheme })
-      : Linking.createURL('auth/callback', { scheme: 'orphaai' });
+    const redirectUrl = makeRedirectUri({
+      scheme: 'orphaai',
+      path: 'auth/callback',
+    });
 
     const { data, error: oauthErr } = await supabase.auth.signInWithOAuth({
       provider: 'google',
@@ -563,8 +493,42 @@ export function AuthProvider({ children }) {
       throw new Error(msg);
     }
 
-    return await completeOAuthFromUrl(result.url);
-  }, [completeOAuthFromUrl]);
+    const parsedUrl = new URL(result.url);
+    const hashParams = new URLSearchParams(parsedUrl.hash.replace(/^#/, ''));
+    const errDesc =
+      parsedUrl.searchParams.get('error_description') ||
+      hashParams.get('error_description') ||
+      parsedUrl.searchParams.get('error') ||
+      hashParams.get('error');
+    if (errDesc) {
+      throw new Error(errDesc);
+    }
+
+    const code = parsedUrl.searchParams.get('code');
+    const accessToken = hashParams.get('access_token');
+    const refreshToken = hashParams.get('refresh_token');
+
+    if (code) {
+      const { data: exchData, error: exchErr } = await supabase.auth.exchangeCodeForSession(code);
+      if (exchErr || !exchData?.user) {
+        throw new Error(exchErr?.message || 'Failed to exchange OAuth code.');
+      }
+      return await doExchange(exchData.user, exchData.session);
+    }
+
+    if (accessToken && refreshToken) {
+      const { data: sessionData, error: setErr } = await supabase.auth.setSession({
+        access_token: accessToken,
+        refresh_token: refreshToken,
+      });
+      if (setErr || !sessionData?.user) {
+        throw new Error(setErr?.message || 'Failed to establish Supabase session.');
+      }
+      return await doExchange(sessionData.user, sessionData.session);
+    }
+
+    throw new Error('Could not complete Google OAuth flow.');
+  }, [doExchange]);
 
   const restoreSession = useCallback(async () => {
     setInitializing(true);
@@ -612,33 +576,6 @@ export function AuthProvider({ children }) {
 
   useEffect(() => {
     let active = true;
-    let linkingSub = null;
-
-    if (Platform.OS === 'web') {
-      import('expo-web-browser')
-        .then((WebBrowser) => WebBrowser.maybeCompleteAuthSession())
-        .catch(() => {});
-    } else {
-      const handleIncomingUrl = (url) => {
-        if (!active || !url || typeof url !== 'string') return;
-        const hasAuthParams =
-          url.includes('auth/callback') &&
-          (url.includes('code=') || url.includes('access_token=') || url.includes('error='));
-        if (!hasAuthParams) return;
-        completeOAuthFromUrl(url).catch((err) => {
-          if (active) setError(err?.message || 'Failed to complete Google sign-in.');
-        });
-      };
-
-      import('expo-linking')
-        .then((Linking) => {
-          if (!active) return;
-          Linking.getInitialURL().then(handleIncomingUrl).catch(() => {});
-          linkingSub = Linking.addEventListener('url', (event) => handleIncomingUrl(event?.url));
-        })
-        .catch(() => {});
-    }
-
     Promise.resolve().then(() => {
       if (active) restoreSession();
     });
@@ -654,10 +591,9 @@ export function AuthProvider({ children }) {
 
     return () => {
       active = false;
-      linkingSub?.remove?.();
       subscription?.unsubscribe();
     };
-  }, [restoreSession, doExchange, completeOAuthFromUrl]);
+  }, [restoreSession, doExchange]);
 
   const setIsLoggedIn = useCallback((val) => {
     if (!val) {
