@@ -1,8 +1,4 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "cd OrphaAI && npm ci --legacy-peer-deps",
-  "buildCommand": "cd OrphaAI && npm run build",
-  "outputDirectory": "OrphaAI/dist",
   "rewrites": [
     {
       "source": "/(.*)",
