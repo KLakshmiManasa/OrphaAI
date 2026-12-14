@@ -1,9 +1,9 @@
 # Android Appium E2E Execution Summary
 
-Build Number: 28
-Execution Date: 2026-12-14T09:58:31.316Z
-Git Commit: 28be3e5207
-Branch: main
+Build Number: 29
+Execution Date: 2026-12-14T12:44:24.960Z
+Git Commit: 1cdf1c8733
+Branch: 2/merge
 
 APK Version: 1.0.0 (code 1)
 
@@ -23,7 +23,7 @@ Pass Percentage: 95.88%
 Fail Percentage: 4.12%
 Quality Gate: PASSED (>= 95% pass, <= 5% critical failures)
 
-Execution Duration: 802.86s
+Execution Duration: 829.91s
 
 **Live HTML Report:** https://KLakshmiManasa.github.io/OrphaAI/reports/latest/execution-report.html
 
