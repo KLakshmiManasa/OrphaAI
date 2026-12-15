@@ -105,6 +105,7 @@ for origin in [
     "http://localhost",
     "http://127.0.0.1",
     "https://klakshmimanasa.github.io",
+    "https://orpha-ai.vercel.app",
 ]:
     if origin not in allowed_origins:
         allowed_origins.append(origin)
@@ -117,6 +118,7 @@ CORS(
                 *allowed_origins,
                 re.compile(r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$"),
                 re.compile(r"^https://[a-z0-9-]+\.github\.io$"),
+                re.compile(r"^https://orpha-ai(-[a-z0-9-]+)?\.vercel\.app$"),
             ]
         }
     },
