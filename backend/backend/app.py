@@ -4216,7 +4216,109 @@ def seed_database():
             db.session.add(Disease(**data))
 
     db.session.commit()
+    seed_repurposing_records()
     print("Database seeded with drugs and diseases.")
+
+
+def seed_repurposing_records():
+    """Populate RepurposingRecord on fresh/ephemeral databases if empty."""
+    if RepurposingRecord.query.first() is not None:
+        return
+
+    import sqlite3
+
+    rows = []
+    bundled_db = Path(__file__).resolve().parent / "instance" / "orphaai.db"
+    if bundled_db.exists():
+        try:
+            conn = sqlite3.connect(f"file:{bundled_db}?mode=ro", uri=True)
+            conn.row_factory = sqlite3.Row
+            db_rows = conn.execute(
+                "SELECT disease, drug_name, clinical_phase, disease_area, "
+                "mechanism_of_action, target_genes, evidence_strength, "
+                "action_type, therapeutic_direction, trial_id, failure_reason, "
+                "is_negative_control FROM repurposing_records"
+            ).fetchall()
+            conn.close()
+            rows = [
+                {
+                    "disease": r["disease"],
+                    "drug_name": r["drug_name"],
+                    "clinical_phase": r["clinical_phase"] or "Investigational",
+                    "disease_area": r["disease_area"] or "General",
+                    "mechanism_of_action": r["mechanism_of_action"] or "",
+                    "target_genes": r["target_genes"] or "",
+                    "evidence_strength": r["evidence_strength"] or "Investigational",
+                    "action_type": r["action_type"] or "Unknown",
+                    "therapeutic_direction": r["therapeutic_direction"] or "Modulation",
+                    "trial_id": r["trial_id"] or "",
+                    "failure_reason": r["failure_reason"] or "",
+                    "is_negative_control": bool(r["is_negative_control"]),
+                }
+                for r in db_rows
+            ]
+        except Exception as ex:
+            app.logger.warning(f"Could not read bundled repurposing_records: {ex}")
+
+    if not rows:
+        tsv_path = Path(__file__).resolve().parent / "data" / "repurposing_drugs.tsv"
+        if tsv_path.exists():
+            try:
+                with open(tsv_path, "r", encoding="utf-8", errors="replace") as f:
+                    valid_lines = [ln for ln in f if not ln.strip().startswith("!")]
+                for row in csv.DictReader(valid_lines, delimiter="\t"):
+                    raw_dis = row.get("indication") or row.get("disease") or ""
+                    raw_drug = (row.get("pert_iname") or row.get("drug_name") or "").strip()
+                    if not raw_dis or not raw_drug:
+                        continue
+                    phase = (row.get("clinical_phase") or "Launched").strip()
+                    area = (row.get("disease_area") or "General").strip()
+                    moa = (row.get("moa") or row.get("mechanism_of_action") or "").strip()
+                    targets = ", ".join(p.strip() for p in re.split(r"[|;,]", row.get("target") or "") if p.strip())
+                    if not moa and targets:
+                        moa = f"Modulates {targets}"
+                    p_low = phase.lower()
+                    ev = (
+                        "Approved / High Evidence"
+                        if any(k in p_low for k in ("launched", "approved", "phase 4"))
+                        else "Moderate Evidence"
+                        if any(k in p_low for k in ("phase 3", "phase 2"))
+                        else "Investigational"
+                    )
+                    m_low = moa.lower()
+                    if any(w in m_low for w in ("inhibitor", "antagonist", "blocker", "suppressor", "degrader")):
+                        act = "Channel Blocker" if "channel blocker" in m_low else ("Antagonist" if "antagonist" in m_low else "Inhibitor")
+                        direction = "Downregulation/Inhibition"
+                    elif any(w in m_low for w in ("agonist", "activator", "stimulant", "potentiator", "enhancer")):
+                        act = "Agonist" if "agonist" in m_low else "Activator"
+                        direction = "Upregulation/Activation"
+                    else:
+                        act, direction = "Unknown", "Modulation"
+                    for dis in re.split(r"[|;,]", raw_dis):
+                        dis_clean = dis.strip()
+                        if not dis_clean:
+                            continue
+                        rows.append({
+                            "disease": dis_clean.title() if dis_clean.upper() != "ALS" else "ALS",
+                            "drug_name": raw_drug,
+                            "clinical_phase": phase,
+                            "disease_area": area,
+                            "mechanism_of_action": moa,
+                            "target_genes": targets,
+                            "evidence_strength": ev,
+                            "action_type": act,
+                            "therapeutic_direction": direction,
+                            "trial_id": "",
+                            "failure_reason": "",
+                            "is_negative_control": False,
+                        })
+            except Exception as ex:
+                app.logger.warning(f"Could not parse repurposing_drugs.tsv: {ex}")
+
+    if rows:
+        db.session.bulk_insert_mappings(RepurposingRecord, rows)
+        db.session.commit()
+        print(f"Database seeded with {len(rows)} repurposing records.")
 
 
 # ═══════════════════════════════════════════════════════════════════
