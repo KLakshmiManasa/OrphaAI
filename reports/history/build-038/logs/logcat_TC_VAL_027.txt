@@ -1,0 +1,234 @@
+--------- beginning of main
+12-16 10:14:51.995   465   465 I adbd    : BlockingConnectionAdapter(host-20): destructing
+12-16 10:14:51.995   465   465 I adbd    : BlockingConnectionAdapter(host-20): already stopped
+12-16 10:14:52.003  2569  2588 V UiAutomation: Init UiAutomation@17cc8e6[id=-1, flags=0]
+--------- beginning of system
+12-16 10:14:52.006   559   559 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-16 10:14:52.007   559   652 V UiAutomationManager: UiAutomation service owner died
+12-16 10:14:52.203  1582  1593 D StrictMode: StrictMode policy violation: android.os.strictmode.SqliteObjectLeakedViolation: Finalizing a Cursor that has not been deactivated or closed. database = /data/user/0/com.android.providers.contacts/databases/contacts2.db, table = raw_contacts, query = SELECT contacts_view._id AS _id, contacts_view.display_name AS display_name, contacts_view.photo_thumb_uri AS photo_thumb_uri, data1 AS number, data2 AS type, data3 AS label, contacts_view.lookup AS lookup FROM raw_contacts JOIN view_contacts as contacts_view ON (contacts_view._id = raw_contacts.contact_id) JOIN (SELECT data_id,normalized_number FROM phone_lookup WHERE (phone_lookup.min_match = '7654321')) AS lookup ON lookup.data_id=data._id JOIN data ON data.raw_contact_id=raw_contacts._id WHERE (PHONE_NUMBERS_EQUAL(data.data1, '+15551234567', 0, 7)) ORDER BY  length(lookup.normalized_number) DESC
+12-16 10:14:52.203  1582  1593 D StrictMode: 	at android.os.StrictMode.onSqliteObjectLeaked(StrictMode.java:2186)
+12-16 10:14:52.203  1582  1593 D StrictMode: 	at android.database.sqlite.SQLiteCursor.finalize(SQLiteCursor.java:282)
+12-16 10:14:52.203  1582  1593 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:291)
+12-16 10:14:52.203  1582  1593 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:278)
+12-16 10:14:52.203  1582  1593 D StrictMode: 	at java.lang.Daemons$Daemon.run(Daemons.java:139)
+12-16 10:14:52.203  1582  1593 D StrictMode: 	at java.lang.Thread.run(Thread.java:920)
+12-16 10:14:52.205  1582  1593 D StrictMode: StrictMode policy violation: android.os.strictmode.LeakedClosableViolation: A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.os.StrictMode$AndroidCloseGuardReporter.report(StrictMode.java:1987)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at dalvik.system.CloseGuard.warnIfOpen(CloseGuard.java:345)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.database.AbstractCursor.finalize(AbstractCursor.java:531)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.database.sqlite.SQLiteCursor.finalize(SQLiteCursor.java:291)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.doFinalize(Daemons.java:291)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at java.lang.Daemons$FinalizerDaemon.runInternal(Daemons.java:278)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at java.lang.Daemons$Daemon.run(Daemons.java:139)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at java.lang.Thread.run(Thread.java:920)
+12-16 10:14:52.205  1582  1593 D StrictMode: Caused by: java.lang.Throwable: Explicit termination method 'close' not called
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:295)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at dalvik.system.CloseGuard.open(CloseGuard.java:263)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.database.AbstractCursor.<init>(AbstractCursor.java:227)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.database.AbstractWindowedCursor.<init>(AbstractWindowedCursor.java:39)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.database.sqlite.SQLiteCursor.<init>(SQLiteCursor.java:98)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.database.sqlite.SQLiteDirectCursorDriver.query(SQLiteDirectCursorDriver.java:52)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.database.sqlite.SQLiteDatabase.rawQueryWithFactory(SQLiteDatabase.java:1546)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.database.sqlite.SQLiteQueryBuilder.query(SQLiteQueryBuilder.java:592)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.doQuery(ContactsProvider2.java:7116)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryLocal(ContactsProvider2.java:6822)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryCorpLookupIfNecessary(ContactsProvider2.java:7286)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryLookupEnterprise(ContactsProvider2.java:7425)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryPhoneLookupEnterprise(ContactsProvider2.java:7396)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryLocal(ContactsProvider2.java:6745)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryDirectoryIfNecessary(ContactsProvider2.java:5534)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.queryInternal(ContactsProvider2.java:5476)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at com.android.providers.contacts.ContactsProvider2.query(ContactsProvider2.java:5426)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.content.ContentProvider.query(ContentProvider.java:1504)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:272)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.os.Binder.execTransactInternal(Binder.java:1184)
+12-16 10:14:52.205  1582  1593 D StrictMode: 	at android.os.Binder.execTransact(Binder.java:1143)
+12-16 10:14:52.507   465  2613 I adbd    : host-21: read thread spawning
+12-16 10:14:52.507   465  2614 I adbd    : host-21: write thread spawning
+12-16 10:14:52.507   465   465 I adbd    : host-21: already offline
+12-16 10:14:52.507   465   465 I adbd    : authentication not required
+12-16 10:14:52.581   559  1827 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-16 10:14:52.922  2455  2455 D LocationTracker: Got a location update from Location Manager
+12-16 10:14:52.922   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:14:53.920   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:14:54.518   192   192 I servicemanager: Notifying apexservice they have clients: 0
+--------- beginning of kernel
+12-16 10:14:54.740     0     0 I AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification apexservice has clients: 0
+12-16 10:14:54.744     0     0 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+12-16 10:14:54.525   192   192 I BpBinder: onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+12-16 10:14:54.747     0     0 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+12-16 10:14:54.751     0     0 I init    : Service 'apexd' (pid 259) exited with status 0 oneshot service took 32.844002 seconds in background
+12-16 10:14:54.754     0     0 I init    : Sending signal 9 to service 'apexd' (pid 259) process group...
+12-16 10:14:54.757     0     0 I libprocessgroup: Successfully killed process cgroup uid 0 pid 259 in 0ms
+12-16 10:14:54.919   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:14:55.045  2006  2006 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10085; state: DISABLED
+12-16 10:14:55.845   559   592 W OverlayManager: service 'idmap' died
+12-16 10:14:56.063     0     0 I init    : Sending signal 9 to service 'idmap2d' (pid 2392) process group...
+12-16 10:14:56.070     0     0 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2392 in 5ms
+12-16 10:14:56.073     0     0 I init    : Control message: Processed ctl.stop for 'idmap2d' from pid: 559 (system_server)
+12-16 10:14:56.076     0     0 I init    : Service 'idmap2d' (pid 2392) received signal 9
+12-16 10:14:55.919   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:14:56.919   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:14:57.919   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:14:58.997     0     0 I logd    : start watching /data/system/packages.list ...
+12-16 10:14:58.999     0     0 I logd    : ReadPackageList, total packages: 116
+12-16 10:14:58.919   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:14:59.329   559   559 W NotificationHistory: Attempted to add notif for locked/gone/disabled user 0
+12-16 10:14:59.331  2455  2455 D NLService: Successfully stored the newly arrived notification identified by 1
+12-16 10:14:59.334   808   808 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|io.appium.settings|1|null|10106
+12-16 10:14:59.335   808   808 D InterruptionStateProvider: No heads up: unimportant notification: 0|io.appium.settings|1|null|10106
+12-16 10:14:59.336   808   866 D PeopleSpaceWidgetMgr: Sbn doesn't contain valid PeopleTileKey: null/0/io.appium.settings
+12-16 10:14:59.371   808   926 D EGL_emulation: app_time_stats: avg=3406.90ms min=17.93ms max=9969.91ms count=3
+12-16 10:14:59.820   559   595 W ProcessStats: Tracking association SourceState{8a9cede system/1000 BTopFgs #634} whose proc state 2 is better than process ProcessState{b08e8bf io.appium.settings/10106 pkg=io.appium.settings} proc state 3 (25 skipped)
+12-16 10:14:59.920   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:00.920   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:01.920   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:02.920   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:03.920   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:04.859   559   592 I ActivityManager: Killing 2006:com.android.deskclock/u0a85 (adj 975): empty #17
+12-16 10:15:04.863   371   371 I Zygote  : Process 2006 exited due to signal 9 (Killed)
+12-16 10:15:04.864   559   652 I ActivityManager: Killing 2026:com.android.dynsystem/1000 (adj 985): empty #17
+12-16 10:15:04.867   371   371 I Zygote  : Process 2026 exited due to signal 9 (Killed)
+12-16 10:15:04.896   559   610 I libprocessgroup: Successfully killed process cgroup uid 10085 pid 2006 in 36ms
+12-16 10:15:04.896   559   610 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2026 in 0ms
+12-16 10:15:04.920   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:05.920   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:06.921   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:07.921   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:08.921   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:09.921   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:10.921   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:11.886   559   735 E WifiHealthMonitor:  Hit PackageManager exception
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: android.content.pm.PackageManager$NameNotFoundException: No module info for package: com.android.wifi
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getModuleInfo(ApplicationPackageManager.java:1079)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.getWifiStackVersion(WifiHealthMonitor.java:366)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.extractCurrentSoftwareBuildInfo(WifiHealthMonitor.java:587)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.postBootSwBuildCheck(WifiHealthMonitor.java:522)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.postBootDetectionHandler(WifiHealthMonitor.java:513)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor.access$500(WifiHealthMonitor.java:71)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at com.android.server.wifi.WifiHealthMonitor$2.onAlarm(WifiHealthMonitor.java:190)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at android.app.AlarmManager$ListenerWrapper.run(AlarmManager.java:323)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at android.os.Handler.handleCallback(Handler.java:938)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at android.os.Looper.loop(Looper.java:288)
+12-16 10:15:11.886   559   735 E WifiHealthMonitor: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-16 10:15:11.921   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:11.923   559  1475 D WifiNl80211Manager: Scan result ready event
+12-16 10:15:11.923   559  1475 D WifiNative: Scan result ready event
+12-16 10:15:12.922   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:13.922   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:14.922   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:15.922   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:16.923   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:17.923   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:18.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:19.922   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:20.923   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:21.923   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:22.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:23.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:24.226     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-16 10:15:24.923   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:25.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:26.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:27.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:28.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:29.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:30.497   808   926 D EGL_emulation: app_time_stats: avg=10375.21ms min=90.41ms max=30463.58ms count=3
+12-16 10:15:30.925   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:31.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:32.924   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:33.925   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:34.925   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:35.506   559   595 W ProcessStats: Tracking association SourceState{8a9cede system/1000 BTopFgs #659} whose proc state 2 is better than process ProcessState{b08e8bf io.appium.settings/10106 pkg=io.appium.settings} proc state 3 (23 skipped)
+12-16 10:15:35.514   813  2454 I PermissionControllerServiceImpl: Updating user sensitive for user 0
+12-16 10:15:35.925   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:36.925   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:37.925   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:38.926   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:39.926   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:40.925   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:41.926   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:42.926   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:43.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:44.296  1545  2361 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-16 10:15:44.297  1545  1545 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+12-16 10:15:44.297  1545  1545 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-16 10:15:44.298  1545  1545 I Dialer  : VvmTaskReceiver - task received
+12-16 10:15:44.298  1545  1545 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+12-16 10:15:44.298  1545  1545 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-16 10:15:44.299  1545  1545 I Dialer  : RetryPolicy - retry #1 for com.android.voicemail.impl.ActivationTask@6f782b queued, executing in 5000
+12-16 10:15:44.299  1545  1545 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@6f782b added
+12-16 10:15:44.299  1545  1545 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+12-16 10:15:44.299  1545  1545 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+12-16 10:15:44.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:45.553   559   595 W ProcessStats: Tracking association SourceState{8a9cede system/1000 BTopFgs #664} whose proc state 2 is better than process ProcessState{b08e8bf io.appium.settings/10106 pkg=io.appium.settings} proc state 3 (3 skipped)
+12-16 10:15:45.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:46.920   559  1475 D WifiNl80211Manager: Scan result ready event
+12-16 10:15:46.920   559  1475 D WifiNative: Scan result ready event
+12-16 10:15:46.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:47.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:48.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:49.339  1545  2361 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@6f782b
+12-16 10:15:49.340  1545  2361 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-16 10:15:49.351  1582  1599 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-16 10:15:49.351  1545  2361 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-16 10:15:49.352  1545  2361 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-16 10:15:49.353  1582  1599 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-16 10:15:49.363  1012  1233 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-16 10:15:49.364  1012  1233 D SmsNumberUtils: destAddr is not formatted.
+12-16 10:15:49.364  1012  1233 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-16 10:15:49.368   559   608 W BroadcastQueue: Permission Denial: broadcasting Intent { act=com.android.voicemailomtp.sms.REQUEST_SENT flg=0x10 pkg=com.android.dialer } from com.android.dialer (pid=-1, uid=10072) requires com.android.dialer.permission.DIALER_ORIGIN due to registered receiver BroadcastFilter{1901b 10072/u0 ReceiverList{9e14a2a 1545 com.android.dialer/10072/u0 remote:5c87715}}
+12-16 10:15:49.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:50.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:51.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:52.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:53.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:54.352   367  1544 D resolv  :  Calling SSL_connect with mark 0xf0064
+12-16 10:15:54.352   367  1544 D resolv  :  SSL_connect returned -1 with mark 0xf0064
+12-16 10:15:54.352   367  1544 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
+12-16 10:15:54.352   367  1544 W resolv  : TLS Handshake failed
+12-16 10:15:54.352   367  1544 D resolv  : Initialization failed.
+12-16 10:15:54.352   367  1544 D resolv  : Destructor
+12-16 10:15:54.352   367  1544 D resolv  : Destructor completed
+12-16 10:15:54.352   367  1544 D resolv  : Failing all pending queries.
+12-16 10:15:54.352   367  1544 W resolv  : query failed
+12-16 10:15:54.352   367  1544 D resolv  : Destructor
+12-16 10:15:54.352   367  1544 D resolv  : Locked destruction procedure
+12-16 10:15:54.352   367  1544 D resolv  : Destructor completed
+12-16 10:15:54.352   367  1544 W resolv  : validateDnsTlsServer returned 0 for 10.0.2.3
+12-16 10:15:54.352   367  1544 D resolv  : Sending validation failure event on netId 100 for 10.0.2.3 with hostname {}
+12-16 10:15:54.353   367  1544 W resolv  : Validation failed
+12-16 10:15:54.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:55.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:56.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:57.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:58.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:59.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:00.018   808   926 D EGL_emulation: app_time_stats: avg=29520.74ms min=29520.74ms max=29520.74ms count=1
+12-16 10:16:00.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:01.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:02.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:03.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:04.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:05.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:06.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:07.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:08.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:09.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:10.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:11.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:12.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:13.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:14.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:15.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:16.432   386   386 D goldfish-address-space: claimShared: Ask to claim region [0x3fe16e000 0x3fe236000]
+12-16 10:16:16.436   193   193 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-16 10:16:16.436  2618  2619 I Gralloc4: mapper 4.x is not supported
+12-16 10:16:16.441  2618  2619 D HostConnection: createUnique: call
+12-16 10:16:16.442  2618  2619 D HostConnection: HostConnection::get() New Host Connection established 0x727ec8925610, tid 2619
+12-16 10:16:16.443  2618  2619 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-16 10:16:16.443  2618  2619 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-16 10:16:16.452  2618  2619 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 

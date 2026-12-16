@@ -1,0 +1,183 @@
+--------- beginning of main
+12-16 10:15:49.339  1545  2361 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@6f782b
+12-16 10:15:49.340  1545  2361 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-16 10:15:49.351  1582  1599 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-16 10:15:49.351  1545  2361 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-16 10:15:49.352  1545  2361 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-16 10:15:49.353  1582  1599 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-16 10:15:49.363  1012  1233 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-16 10:15:49.364  1012  1233 D SmsNumberUtils: destAddr is not formatted.
+12-16 10:15:49.364  1012  1233 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+--------- beginning of system
+12-16 10:15:49.368   559   608 W BroadcastQueue: Permission Denial: broadcasting Intent { act=com.android.voicemailomtp.sms.REQUEST_SENT flg=0x10 pkg=com.android.dialer } from com.android.dialer (pid=-1, uid=10072) requires com.android.dialer.permission.DIALER_ORIGIN due to registered receiver BroadcastFilter{1901b 10072/u0 ReceiverList{9e14a2a 1545 com.android.dialer/10072/u0 remote:5c87715}}
+12-16 10:15:49.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:50.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:51.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:52.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:53.927   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:54.352   367  1544 D resolv  :  Calling SSL_connect with mark 0xf0064
+12-16 10:15:54.352   367  1544 D resolv  :  SSL_connect returned -1 with mark 0xf0064
+12-16 10:15:54.352   367  1544 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
+12-16 10:15:54.352   367  1544 W resolv  : TLS Handshake failed
+12-16 10:15:54.352   367  1544 D resolv  : Initialization failed.
+12-16 10:15:54.352   367  1544 D resolv  : Destructor
+12-16 10:15:54.352   367  1544 D resolv  : Destructor completed
+12-16 10:15:54.352   367  1544 D resolv  : Failing all pending queries.
+12-16 10:15:54.352   367  1544 W resolv  : query failed
+12-16 10:15:54.352   367  1544 D resolv  : Destructor
+12-16 10:15:54.352   367  1544 D resolv  : Locked destruction procedure
+12-16 10:15:54.352   367  1544 D resolv  : Destructor completed
+12-16 10:15:54.352   367  1544 W resolv  : validateDnsTlsServer returned 0 for 10.0.2.3
+12-16 10:15:54.352   367  1544 D resolv  : Sending validation failure event on netId 100 for 10.0.2.3 with hostname {}
+12-16 10:15:54.353   367  1544 W resolv  : Validation failed
+12-16 10:15:54.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:55.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:56.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:57.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:58.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:15:59.928   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:00.018   808   926 D EGL_emulation: app_time_stats: avg=29520.74ms min=29520.74ms max=29520.74ms count=1
+12-16 10:16:00.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:01.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:02.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:03.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:04.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:05.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:06.929   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:07.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:08.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:09.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:10.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:11.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:12.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:13.930   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:14.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:15.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:16.432   386   386 D goldfish-address-space: claimShared: Ask to claim region [0x3fe16e000 0x3fe236000]
+12-16 10:16:16.436   193   193 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-16 10:16:16.436  2618  2619 I Gralloc4: mapper 4.x is not supported
+12-16 10:16:16.441  2618  2619 D HostConnection: createUnique: call
+12-16 10:16:16.442  2618  2619 D HostConnection: HostConnection::get() New Host Connection established 0x727ec8925610, tid 2619
+12-16 10:16:16.443  2618  2619 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-16 10:16:16.443  2618  2619 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-16 10:16:16.452  2618  2619 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+--------- beginning of kernel
+12-16 10:16:16.720     0     0 I logd    : logdr: UID=2000 GID=2000 PID=2620 n tail=180 logMask=99 pid=0 start=0ns deadline=0ns
+12-16 10:16:16.932   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:17.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:18.931   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:19.932   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:20.932   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:21.932   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:22.932   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:23.932   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:24.226     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-16 10:16:24.932   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:25.933   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:26.932   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:27.933   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:28.933   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:29.933   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:30.934   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:31.933   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:32.934   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:33.934   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:34.933   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:35.934   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:36.935   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:37.586   398   398 E android.hardware.power.stats@1.0-service-mock: Failed to getEnergyData
+12-16 10:16:37.935   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:38.935   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:39.935   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:40.935   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:41.935   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:42.936   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:43.936   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:44.936   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:45.935   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:46.936   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:47.936   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:48.936   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:49.387  1545  2361 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT
+12-16 10:16:49.387  1545  1545 I Dialer  : RetryPolicy - discarding deferred status: configuration_state=4
+12-16 10:16:49.388  1545  1545 I Dialer  : VvmTaskExecutor - no more tasks, stopping service if no task are added in 5000 millis
+12-16 10:16:49.388   559   608 W ProcessStats: Tracking association SourceState{8a9cede system/1000 BTopFgs #668} whose proc state 2 is better than process ProcessState{b08e8bf io.appium.settings/10106 pkg=io.appium.settings} proc state 3 (1 skipped)
+12-16 10:16:49.389  1545  1545 I Dialer  : VvmTaskReceiver - task received
+12-16 10:16:49.389  1545  1545 I Dialer  : VvmTaskReceiver - TaskExecutor already running
+12-16 10:16:49.389  1545  1545 I Dialer  : Task.createTask - create task:com.android.voicemail.impl.ActivationTask
+12-16 10:16:49.389  1545  1545 I Dialer  : RetryPolicy - retry #2 for com.android.voicemail.impl.ActivationTask@e115134 queued, executing in 5000
+12-16 10:16:49.389  1545  1545 I Dialer  : VvmTaskExecutor - com.android.voicemail.impl.ActivationTask@e115134 added
+12-16 10:16:49.389  1545  1545 I Dialer  : VvmTaskExecutor - minimal wait time:5000
+12-16 10:16:49.389  1545  1545 I Dialer  : VvmTaskExecutor - sleep for 5000 millis
+12-16 10:16:49.936   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:50.937   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:51.937   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:52.937   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:53.937   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:54.395  1545  2361 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@e115134
+12-16 10:16:54.395  1545  2361 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, ***, UserHandle{0} already migrated
+12-16 10:16:54.404  1582  1599 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-16 10:16:54.406  1545  2361 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+12-16 10:16:54.406  1545  2361 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+12-16 10:16:54.408  1582  1599 I VoicemailNotifier: receivers for android.intent.action.PROVIDER_CHANGED :[]
+12-16 10:16:54.413  1012  1233 D SmsNumberUtils: enter filterDestAddr. destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-16 10:16:54.414  1012  1233 D SmsNumberUtils: destAddr is not formatted.
+12-16 10:16:54.414  1012  1233 D SmsNumberUtils: leave filterDestAddr, new destAddr="[BajqU4K5_YhSYbs-7QUn0dOwcmI]"
+12-16 10:16:54.418   559   608 W BroadcastQueue: Permission Denial: broadcasting Intent { act=com.android.voicemailomtp.sms.REQUEST_SENT flg=0x10 pkg=com.android.dialer } from com.android.dialer (pid=-1, uid=10072) requires com.android.dialer.permission.DIALER_ORIGIN due to registered receiver BroadcastFilter{88c8564 10072/u0 ReceiverList{79f12f7 1545 com.android.dialer/10072/u0 remote:b21def6}}
+12-16 10:16:54.938   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:55.937   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:56.919   559  1475 D WifiNl80211Manager: Scan result ready event
+12-16 10:16:56.920   559  1475 D WifiNative: Scan result ready event
+12-16 10:16:56.937   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:57.938   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:58.937   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:16:59.938   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:00.034   808   926 D EGL_emulation: app_time_stats: avg=30007.76ms min=478.62ms max=59536.89ms count=2
+12-16 10:17:00.938   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:01.938   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:02.939   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:03.939   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:04.939   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:05.939   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:06.939   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:07.940   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:08.939   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:09.939   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:10.939   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:11.939   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:12.940   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:13.941   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:14.940   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:15.940   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:16.940   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:17.941   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:18.940   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:19.941   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:20.941   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:21.941   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:22.941   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:23.941   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:24.226     0     0 W healthd : battery l=100 v=5000 t=25.0 h=2 st=2 c=900000 fc=300000 cc=10 chg=a
+12-16 10:17:24.943   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:25.942   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:26.941   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:27.941   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:28.943   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:29.943   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:30.942   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:31.943   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:32.943   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:33.943   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:34.943   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:35.942   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:36.943   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:37.943   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:38.944   559   595 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@4d84519
+12-16 10:17:39.374   386   386 D goldfish-address-space: claimShared: Ask to claim region [0x3fe0a6000 0x3fe16e000]
+12-16 10:17:39.378   193   193 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-16 10:17:39.378  2625  2626 I Gralloc4: mapper 4.x is not supported
+12-16 10:17:39.383  2625  2626 D HostConnection: createUnique: call
+12-16 10:17:39.383  2625  2626 D HostConnection: HostConnection::get() New Host Connection established 0x7d23e77b0690, tid 2626
+12-16 10:17:39.384  2625  2626 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-16 10:17:39.384  2625  2626 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-16 10:17:39.393  2625  2626 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 

@@ -1,9 +1,9 @@
 # Android Appium E2E Execution Summary
 
-Build Number: 37
-Execution Date: 2026-12-16T09:47:20.917Z
-Git Commit: 5653a67575
-Branch: 5/merge
+Build Number: 38
+Execution Date: 2026-12-16T10:14:41.437Z
+Git Commit: 77c1f1c369
+Branch: main
 
 APK Version: 1.0.0 (code 1)
 
@@ -12,18 +12,18 @@ Android Version: Android 12 (API 31)
 
 ## Execution Metrics
 
-Total Test Cases: 510
-Executed: 510
-Passed: 490
-Failed: 20
+Total Test Cases: 459
+Executed: 459
+Passed: 438
+Failed: 21
 Skipped: 0
 Blocked: 0
 
-Pass Percentage: 96.08%
-Fail Percentage: 3.92%
-Quality Gate: PASSED (>= 95% pass, <= 5% critical failures)
+Pass Percentage: 95.42%
+Fail Percentage: 4.58%
+Quality Gate: FAILED — Missing shard output file shard-6.json (shard 7/10 aborted or crashed).; Expected 510 test execution records across 10 shards, but merged 459.
 
-Execution Duration: 801.95s
+Execution Duration: 830.92s
 
 **Live HTML Report:** https://KLakshmiManasa.github.io/OrphaAI/reports/latest/execution-report.html
 
@@ -41,20 +41,19 @@ Execution Duration: 801.95s
 | CRUD Operations | 40 | 40 | 40 | 0 | 0 | 100% |
 | Search | 20 | 20 | 20 | 0 | 0 | 100% |
 | Filters | 20 | 20 | 19 | 1 | 0 | 95% |
-| Input Validation | 40 | 40 | 40 | 0 | 0 | 100% |
-| Error Handling | 20 | 20 | 20 | 0 | 0 | 100% |
-| Session Management | 20 | 20 | 20 | 0 | 0 | 100% |
+| Input Validation | 26 | 26 | 26 | 0 | 0 | 100% |
+| Session Management | 3 | 3 | 3 | 0 | 0 | 100% |
 | Notifications | 20 | 20 | 20 | 0 | 0 | 100% |
 | File Upload | 20 | 20 | 20 | 0 | 0 | 100% |
 | Offline Handling | 10 | 10 | 0 | 10 | 0 | 0% |
 | Accessibility | 20 | 20 | 20 | 0 | 0 | 100% |
 | Responsive UI | 10 | 10 | 10 | 0 | 0 | 100% |
 | Performance Smoke Tests | 20 | 20 | 20 | 0 | 0 | 100% |
-| Regression Suite | 50 | 50 | 41 | 9 | 0 | 82% |
+| Regression Suite | 50 | 50 | 40 | 10 | 0 | 80% |
 
 ## VALID TEST CASE SUMMARY
 
-### PASSED TESTS (490)
+### PASSED TESTS (438)
 
 ✓ TC_AUTH_001 - Valid demo credentials authenticate researcher session [#1]
 ✓ TC_AUTH_002 - Google SSO Sign-In control rendered and responsive on Login screen [#2]
@@ -116,9 +115,9 @@ Execution Duration: 801.95s
 ✓ TC_AUTHZ_018 - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#18]
 ✓ TC_AUTHZ_019 - Unauthenticated request blocked on /api/v1/predictions history [#19]
 ✓ TC_AUTHZ_020 - Cross-tenant IDOR access on foreign prediction/report ID blocked [#20]
-... and 430 more passed test cases (see Automation_Test_Report.xlsx / Passed_Test_Cases.xlsx).
+... and 378 more passed test cases (see Automation_Test_Report.xlsx / Passed_Test_Cases.xlsx).
 
-### FAILED TESTS (20)
+### FAILED TESTS (21)
 
 ✗ TC_FILT_012 - Apply "modulator" filter in Drug Library [#12]
 Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-filter-modulator$")") still not displayed after 12000ms
@@ -152,6 +151,9 @@ Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-emai
 
 ✗ TC_OFFL_010 - Unreachable API host override triggers graceful offline error & restores [#10]
 Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")") still not displayed after 12000ms
+
+✗ TC_REGN_004 - Regression: Drug Library cross-links cleanly to Predict tab [#4]
+Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
 
 ✗ TC_REGN_009 - Regression: Drug Library cross-links cleanly to Predict tab [#9]
 Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
