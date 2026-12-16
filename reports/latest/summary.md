@@ -1,7 +1,7 @@
 # Android Appium E2E Execution Summary
 
-Build Number: 38
-Execution Date: 2026-12-16T10:14:41.437Z
+Build Number: 39
+Execution Date: 2026-12-16T13:15:54.755Z
 Git Commit: 77c1f1c369
 Branch: main
 
@@ -12,18 +12,18 @@ Android Version: Android 12 (API 31)
 
 ## Execution Metrics
 
-Total Test Cases: 459
-Executed: 459
-Passed: 438
+Total Test Cases: 510
+Executed: 510
+Passed: 489
 Failed: 21
 Skipped: 0
 Blocked: 0
 
-Pass Percentage: 95.42%
-Fail Percentage: 4.58%
-Quality Gate: FAILED — Missing shard output file shard-6.json (shard 7/10 aborted or crashed).; Expected 510 test execution records across 10 shards, but merged 459.
+Pass Percentage: 95.88%
+Fail Percentage: 4.12%
+Quality Gate: PASSED (>= 95% pass, <= 5% critical failures)
 
-Execution Duration: 830.92s
+Execution Duration: 801.35s
 
 **Live HTML Report:** https://KLakshmiManasa.github.io/OrphaAI/reports/latest/execution-report.html
 
@@ -41,8 +41,9 @@ Execution Duration: 830.92s
 | CRUD Operations | 40 | 40 | 40 | 0 | 0 | 100% |
 | Search | 20 | 20 | 20 | 0 | 0 | 100% |
 | Filters | 20 | 20 | 19 | 1 | 0 | 95% |
-| Input Validation | 26 | 26 | 26 | 0 | 0 | 100% |
-| Session Management | 3 | 3 | 3 | 0 | 0 | 100% |
+| Input Validation | 40 | 40 | 40 | 0 | 0 | 100% |
+| Error Handling | 20 | 20 | 20 | 0 | 0 | 100% |
+| Session Management | 20 | 20 | 20 | 0 | 0 | 100% |
 | Notifications | 20 | 20 | 20 | 0 | 0 | 100% |
 | File Upload | 20 | 20 | 20 | 0 | 0 | 100% |
 | Offline Handling | 10 | 10 | 0 | 10 | 0 | 0% |
@@ -53,7 +54,7 @@ Execution Duration: 830.92s
 
 ## VALID TEST CASE SUMMARY
 
-### PASSED TESTS (438)
+### PASSED TESTS (489)
 
 ✓ TC_AUTH_001 - Valid demo credentials authenticate researcher session [#1]
 ✓ TC_AUTH_002 - Google SSO Sign-In control rendered and responsive on Login screen [#2]
@@ -115,7 +116,7 @@ Execution Duration: 830.92s
 ✓ TC_AUTHZ_018 - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#18]
 ✓ TC_AUTHZ_019 - Unauthenticated request blocked on /api/v1/predictions history [#19]
 ✓ TC_AUTHZ_020 - Cross-tenant IDOR access on foreign prediction/report ID blocked [#20]
-... and 378 more passed test cases (see Automation_Test_Report.xlsx / Passed_Test_Cases.xlsx).
+... and 429 more passed test cases (see Automation_Test_Report.xlsx / Passed_Test_Cases.xlsx).
 
 ### FAILED TESTS (21)
 
