@@ -204,17 +204,11 @@ export function AuthProvider({ children }) {
     return norm;
   }, []);
 
-  const persistSupabaseSession = useCallback(async (supabaseUser, supaSession, defaults = {}) => {
+  const persistSupabaseSession = useCallback(async (supabaseUser, _supaSession, defaults = {}) => {
     const norm = normaliseSupabaseUser(supabaseUser, defaults);
     if (!norm) return null;
-    const token = supaSession?.access_token || '';
-    if (token) {
-      await setSecureToken(STORAGE_KEYS.accessToken, token);
-      await AsyncStorage.setItem(STORAGE_KEYS.legacyToken, token);
-    }
-    if (supaSession?.refresh_token) {
-      await setSecureToken(STORAGE_KEYS.refreshToken, supaSession.refresh_token);
-    }
+    // Never store Supabase ES256 tokens in Flask JWT storage keys, or Flask @jwt_required(optional=True) rejects them.
+    await clearFlaskSession();
     await AsyncStorage.setItem(STORAGE_KEYS.user, JSON.stringify(norm));
     setUser(norm);
     setError('');
@@ -563,9 +557,13 @@ export function AuthProvider({ children }) {
         return;
       }
 
-      if (storedUser && existingToken) {
+      if (storedUser && existingToken && storedUser?.source !== 'supabase') {
         setUser(normaliseFlaskUser(storedUser));
         return;
+      }
+
+      if (storedUser?.source === 'supabase' && existingToken) {
+        await clearFlaskSession();
       }
 
       setUser(null);

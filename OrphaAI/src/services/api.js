@@ -127,6 +127,23 @@ export async function requestApi(path, options = {}) {
   }
 
   const payload = await response.json().catch(() => ({}));
+  if (
+    response.status === 401 &&
+    token &&
+    !options._retriedWithoutAuth &&
+    !String(path).startsWith('/auth/') &&
+    /invalid token|expired/i.test(String(payload.error || payload.message || ''))
+  ) {
+    await AsyncStorage.multiRemove([
+      STORAGE_KEYS.accessToken,
+      STORAGE_KEYS.legacyToken,
+      STORAGE_KEYS.refreshToken,
+    ]).catch(() => {});
+    const retryHeaders = { ...(options.headers || {}) };
+    delete retryHeaders.Authorization;
+    return requestApi(path, { ...options, headers: retryHeaders, _retriedWithoutAuth: true });
+  }
+
   if (!response.ok) {
     throw new ApiError(payload.error || payload.message || `Request failed (${response.status})`, {
       payload,

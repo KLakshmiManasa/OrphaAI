@@ -1338,6 +1338,19 @@ def auth_google():
 
 
 
+_SUPABASE_JWK_CLIENTS = {}
+
+
+def _get_supabase_jwk_client(supabase_url: str):
+    base = supabase_url.rstrip("/")
+    client = _SUPABASE_JWK_CLIENTS.get(base)
+    if client is None:
+        from jwt import PyJWKClient
+        client = PyJWKClient(f"{base}/auth/v1/.well-known/jwks.json", cache_keys=True)
+        _SUPABASE_JWK_CLIENTS[base] = client
+    return client
+
+
 @app.post(f"{BASE}/auth/google-supabase")
 def auth_google_supabase():
     d = request.get_json(silent=True) or {}
@@ -1357,16 +1370,37 @@ def auth_google_supabase():
     supabase_jwt_secret = os.getenv("SUPABASE_JWT_SECRET", "").strip()
 
     if supabase_url:
+        anon_key = os.getenv("SUPABASE_ANON_KEY", "").strip()
+        if anon_key:
+            try:
+                resp = http.get(
+                    f"{supabase_url.rstrip('/')}/auth/v1/user",
+                    headers={"Authorization": f"Bearer {token}", "apikey": anon_key},
+                    timeout=5,
+                )
+                if resp.ok:
+                    user_info = resp.json()
+                    email = user_info.get("email", "").lower().strip()
+                    claims = user_info.get("user_metadata", {}) or {}
+            except Exception:
+                pass
+
+    if not email and supabase_url:
         try:
-            headers = {"Authorization": f"Bearer {token}"}
-            anon_key = os.getenv("SUPABASE_ANON_KEY", "").strip()
-            if anon_key:
-                headers["apikey"] = anon_key
-            resp = http.get(f"{supabase_url.rstrip('/')}/auth/v1/user", headers=headers, timeout=5)
-            if resp.ok:
-                user_info = resp.json()
-                email = user_info.get("email", "").lower().strip()
-                claims = user_info.get("user_metadata", {}) or {}
+            import jwt as pyjwt
+            header = pyjwt.get_unverified_header(token)
+            alg = str(header.get("alg") or "").upper()
+            if alg in ("ES256", "RS256"):
+                signing_key = _get_supabase_jwk_client(supabase_url).get_signing_key_from_jwt(token)
+                decoded = pyjwt.decode(
+                    token,
+                    signing_key.key,
+                    algorithms=[alg],
+                    audience="authenticated",
+                    issuer=f"{supabase_url.rstrip('/')}/auth/v1",
+                )
+                email = decoded.get("email", "").lower().strip()
+                claims = decoded.get("user_metadata", {}) or {}
         except Exception:
             pass
 
@@ -1375,7 +1409,7 @@ def auth_google_supabase():
             import jwt as pyjwt
             decoded = pyjwt.decode(token, supabase_jwt_secret, algorithms=["HS256"], audience="authenticated")
             email = decoded.get("email", "").lower().strip()
-            claims = decoded.get("user_metadata", {})
+            claims = decoded.get("user_metadata", {}) or {}
         except Exception:
             pass
 
