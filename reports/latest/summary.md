@@ -1,7 +1,7 @@
 # Android Appium E2E Execution Summary
 
-Build Number: 39
-Execution Date: 2026-12-16T13:15:54.755Z
+Build Number: 40
+Execution Date: 2026-12-17T08:08:17.303Z
 Git Commit: 77c1f1c369
 Branch: main
 
@@ -14,16 +14,16 @@ Android Version: Android 12 (API 31)
 
 Total Test Cases: 510
 Executed: 510
-Passed: 489
-Failed: 21
+Passed: 490
+Failed: 20
 Skipped: 0
 Blocked: 0
 
-Pass Percentage: 95.88%
-Fail Percentage: 4.12%
+Pass Percentage: 96.08%
+Fail Percentage: 3.92%
 Quality Gate: PASSED (>= 95% pass, <= 5% critical failures)
 
-Execution Duration: 801.35s
+Execution Duration: 814.24s
 
 **Live HTML Report:** https://KLakshmiManasa.github.io/OrphaAI/reports/latest/execution-report.html
 
@@ -50,11 +50,11 @@ Execution Duration: 801.35s
 | Accessibility | 20 | 20 | 20 | 0 | 0 | 100% |
 | Responsive UI | 10 | 10 | 10 | 0 | 0 | 100% |
 | Performance Smoke Tests | 20 | 20 | 20 | 0 | 0 | 100% |
-| Regression Suite | 50 | 50 | 40 | 10 | 0 | 80% |
+| Regression Suite | 50 | 50 | 41 | 9 | 0 | 82% |
 
 ## VALID TEST CASE SUMMARY
 
-### PASSED TESTS (489)
+### PASSED TESTS (490)
 
 ✓ TC_AUTH_001 - Valid demo credentials authenticate researcher session [#1]
 ✓ TC_AUTH_002 - Google SSO Sign-In control rendered and responsive on Login screen [#2]
@@ -116,9 +116,9 @@ Execution Duration: 801.35s
 ✓ TC_AUTHZ_018 - Standard researcher JWT denied access to /api/v1/admin/users (HTTP 403) [#18]
 ✓ TC_AUTHZ_019 - Unauthenticated request blocked on /api/v1/predictions history [#19]
 ✓ TC_AUTHZ_020 - Cross-tenant IDOR access on foreign prediction/report ID blocked [#20]
-... and 429 more passed test cases (see Automation_Test_Report.xlsx / Passed_Test_Cases.xlsx).
+... and 430 more passed test cases (see Automation_Test_Report.xlsx / Passed_Test_Cases.xlsx).
 
-### FAILED TESTS (21)
+### FAILED TESTS (20)
 
 ✗ TC_FILT_012 - Apply "modulator" filter in Drug Library [#12]
 Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-filter-modulator$")") still not displayed after 12000ms
@@ -152,9 +152,6 @@ Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-emai
 
 ✗ TC_OFFL_010 - Unreachable API host override triggers graceful offline error & restores [#10]
 Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")") still not displayed after 12000ms
-
-✗ TC_REGN_004 - Regression: Drug Library cross-links cleanly to Predict tab [#4]
-Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
 
 ✗ TC_REGN_009 - Regression: Drug Library cross-links cleanly to Predict tab [#9]
 Reason: element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-search-input$")") still not displayed after 12000ms
