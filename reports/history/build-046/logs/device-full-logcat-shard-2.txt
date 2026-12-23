@@ -1,0 +1,189 @@
+--------- beginning of main
+12-23 08:20:33.001  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":[{"ELEMENT":"00000000-0000-0001-ffff-ffff000000d6","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0001-ffff-ffff000000d6"}]}
+12-23 08:20:33.007  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000d6/attribute/displayed
+12-23 08:20:33.007  2583  2615 I appium  : GetElementAttribute command
+12-23 08:20:33.009  2583  2615 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@39797; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-23 08:20:33.009  2583  2615 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$].
+12-23 08:20:33.011  2583  2615 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@39797; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-23 08:20:33.013  2583  2615 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@39797; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-23 08:20:33.014  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"true"}
+12-23 08:20:33.020  2583  2615 I appium  : channel read: POST /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/elements
+12-23 08:20:33.020  2583  2615 I appium  : FindElements command
+12-23 08:20:33.021  2583  2615 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?tab-home$")'
+12-23 08:20:33.021  2583  2615 I appium  : Waiting up to 10000ms for the device to idle
+12-23 08:20:33.025   366  1616 D resolv  :  Calling SSL_connect with mark 0xf0064
+12-23 08:20:33.025   366  1614 D resolv  :  Calling SSL_connect with mark 0xf0064
+12-23 08:20:33.025   366  1614 D resolv  :  SSL_connect returned -1 with mark 0xf0064
+12-23 08:20:33.025   366  1616 D resolv  :  SSL_connect returned -1 with mark 0xf0064
+12-23 08:20:33.025   366  1614 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
+12-23 08:20:33.025   366  1616 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
+12-23 08:20:33.025   366  1614 W resolv  : TLS Handshake failed
+12-23 08:20:33.026   366  1614 D resolv  : Initialization failed.
+12-23 08:20:33.026   366  1616 W resolv  : TLS Handshake failed
+12-23 08:20:33.026   366  1614 D resolv  : Destructor
+12-23 08:20:33.026   366  1616 D resolv  : Initialization failed.
+12-23 08:20:33.026   366  1614 D resolv  : Destructor completed
+12-23 08:20:33.026   366  1616 D resolv  : Destructor
+12-23 08:20:33.026   366  1616 D resolv  : Destructor completed
+12-23 08:20:33.026   366  1614 D resolv  : Failing all pending queries.
+12-23 08:20:33.026   366  1616 D resolv  : Failing all pending queries.
+12-23 08:20:33.026   366  1614 W resolv  : query failed
+12-23 08:20:33.026   366  1616 W resolv  : query failed
+12-23 08:20:33.026   366  1614 D resolv  : Destructor
+12-23 08:20:33.026   366  1616 D resolv  : Destructor
+12-23 08:20:33.026   366  1614 D resolv  : Locked destruction procedure
+12-23 08:20:33.026   366  1616 D resolv  : Locked destruction procedure
+12-23 08:20:33.026   366  1614 D resolv  : Destructor completed
+12-23 08:20:33.026   366  1616 D resolv  : Destructor completed
+12-23 08:20:33.026   366  1614 W resolv  : validateDnsTlsServer returned 0 for 10.0.2.3
+12-23 08:20:33.026   366  1616 W resolv  : validateDnsTlsServer returned 0 for 10.0.2.5
+12-23 08:20:33.026   366  1614 D resolv  : Sending validation failure event on netId 100 for 10.0.2.3 with hostname {}
+12-23 08:20:33.026   366  1614 W resolv  : Validation failed
+12-23 08:20:33.026   366  1615 D resolv  :  Calling SSL_connect with mark 0xf0064
+12-23 08:20:33.026   366  1615 D resolv  :  SSL_connect returned -1 with mark 0xf0064
+12-23 08:20:33.026   366  1615 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
+12-23 08:20:33.026   366  1615 W resolv  : TLS Handshake failed
+12-23 08:20:33.026   366  1615 D resolv  : Initialization failed.
+12-23 08:20:33.026   366  1615 D resolv  : Destructor
+12-23 08:20:33.026   366  1615 D resolv  : Destructor completed
+12-23 08:20:33.026   366  1615 D resolv  : Failing all pending queries.
+12-23 08:20:33.026   366  1615 W resolv  : query failed
+12-23 08:20:33.026   366  1615 D resolv  : Destructor
+12-23 08:20:33.026   366  1615 D resolv  : Locked destruction procedure
+12-23 08:20:33.026   366  1615 D resolv  : Destructor completed
+12-23 08:20:33.026   366  1615 W resolv  : validateDnsTlsServer returned 0 for 10.0.2.4
+12-23 08:20:33.026   366  1615 D resolv  : Sending validation failure event on netId 100 for 10.0.2.4 with hostname {}
+12-23 08:20:33.026   366  1615 W resolv  : Validation failed
+12-23 08:20:33.026   366  1616 D resolv  : Sending validation failure event on netId 100 for 10.0.2.5 with hostname {}
+12-23 08:20:33.026   366  1616 W resolv  : Validation failed
+12-23 08:20:33.050  2583  2615 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@39797; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-23 08:20:33.057  2583  2615 I appium  : Matched 1 element using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?tab-home$]
+12-23 08:20:33.057  2583  2615 I appium  : Matched 1 element including possible duplicates
+12-23 08:20:33.057  2583  2615 I appium  : 1 element(s) left after deduplication
+12-23 08:20:33.057  2583  2615 I appium  : Caching 1 found element
+12-23 08:20:33.057  2583  2615 I appium  : Cached 1 element
+12-23 08:20:33.058  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":[{"ELEMENT":"00000000-0000-0001-ffff-ffff000000d6","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0001-ffff-ffff000000d6"}]}
+12-23 08:20:33.064  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000d6/attribute/displayed
+12-23 08:20:33.064  2583  2615 I appium  : GetElementAttribute command
+12-23 08:20:33.066  2583  2615 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@39797; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-23 08:20:33.066  2583  2615 D UiObject: Waiting 0ms for UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$].
+12-23 08:20:33.067  2583  2615 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@39797; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-23 08:20:33.069  2583  2615 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@39797; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-23 08:20:33.069  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"true"}
+12-23 08:20:33.073  2583  2615 I appium  : channel read: POST /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000d6/click
+12-23 08:20:33.073  2583  2615 I appium  : Click command
+12-23 08:20:33.074  2583  2615 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@39797; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-23 08:20:33.076  2583  2615 I QueryController: Matched selector: UiSelector[INSTANCE=0, RESOURCE_ID_REGEX=(.*:id/)?tab-home$] <<==>> [android.view.accessibility.AccessibilityNodeInfo@39797; boundsInParent: Rect(0, 0 - 64, 49); boundsInScreen: Rect(0, 583 - 64, 632); packageName: com.orphaai.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: , Home; tooltipText: null; viewIdResName: tab-home; checkable: false; checked: false; focusable: true; focused: false; selected: true; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: true; visible: true; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]]
+12-23 08:20:33.104  2583  2615 I appium  : Waiting up to 10000ms for the device to idle
+12-23 08:20:33.104  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":null}
+12-23 08:20:33.109  2583  2615 I appium  : channel read: POST /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/elements
+12-23 08:20:33.109  2583  2615 I appium  : FindElements command
+12-23 08:20:33.109  2583  2615 I appium  : method: 'class name', selector: 'android.widget.TextView'
+12-23 08:20:33.109  2583  2615 I appium  : Waiting up to 10000ms for the device to idle
+12-23 08:20:33.162  2583  2615 I appium  : Caching 22 found elements
+12-23 08:20:33.163  2583  2615 I appium  : Cached 22 elements
+12-23 08:20:33.164  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":[{"ELEMENT":"00000000-0000-0001-ffff-ffff000000cc","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0001-ffff-ffff000000cc"},{"ELEMENT":"00000000-0000-0001-ffff-ffff000000ce","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-0001-fff…
+12-23 08:20:33.170  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000cc/text
+12-23 08:20:33.170  2583  2615 I appium  : GetText command
+12-23 08:20:33.172  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"OrphaAI"}
+12-23 08:20:33.176  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000ce/text
+12-23 08:20:33.176  2583  2615 I appium  : GetText command
+12-23 08:20:33.178  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"BIOMED"}
+12-23 08:20:33.181  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000d1/text
+12-23 08:20:33.182  2583  2615 I appium  : GetText command
+12-23 08:20:33.183  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"D"}
+12-23 08:20:33.186  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000d2/text
+12-23 08:20:33.187  2583  2615 I appium  : GetText command
+12-23 08:20:33.188  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":""}
+12-23 08:20:33.192  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff00000107/text
+12-23 08:20:33.192  2583  2615 I appium  : GetText command
+12-23 08:20:33.194  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"AI-Powered Drug Repurposing & Disease Analysis"}
+12-23 08:20:33.198  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff00000108/text
+12-23 08:20:33.198  2583  2615 I appium  : GetText command
+12-23 08:20:33.200  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"Accelerating biomedical discovery across 3,800+ curated repurposing records, 670+ human indications, and 2,200+ distinct compounds with CNS MPO BBB scoring and transcriptomic profile reversal."}
+12-23 08:20:33.203  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff0000010a/text
+12-23 08:20:33.203  2583  2615 I appium  : GetText command
+12-23 08:20:33.205  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"📚"}
+12-23 08:20:33.209  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff0000010b/text
+12-23 08:20:33.209  2583  2615 I appium  : GetText command
+12-23 08:20:33.210  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"3,885"}
+12-23 08:20:33.214  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff0000010c/text
+12-23 08:20:33.214  2583  2615 I appium  : GetText command
+12-23 08:20:33.216  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"REPURPOSING RECORDS"}
+12-23 08:20:33.219  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff0000010e/text
+12-23 08:20:33.219  2583  2615 I appium  : GetText command
+12-23 08:20:33.221  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"🎯"}
+12-23 08:20:33.224  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff0000010f/text
+12-23 08:20:33.225  2583  2615 I appium  : GetText command
+12-23 08:20:33.226  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"670"}
+12-23 08:20:33.230  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff00000110/text
+12-23 08:20:33.230  2583  2615 I appium  : GetText command
+12-23 08:20:33.232  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"DISEASE INDICATIONS"}
+12-23 08:20:33.235  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000d7/text
+12-23 08:20:33.235  2583  2615 I appium  : GetText command
+12-23 08:20:33.237  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":""}
+12-23 08:20:33.241  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000da/text
+12-23 08:20:33.241  2583  2615 I appium  : GetText command
+12-23 08:20:33.243  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"Home"}
+12-23 08:20:33.251  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000de/text
+12-23 08:20:33.251  2583  2615 I appium  : GetText command
+12-23 08:20:33.265  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":""}
+12-23 08:20:33.271  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000df/text
+12-23 08:20:33.272  2583  2615 I appium  : GetText command
+12-23 08:20:33.274  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"Predict"}
+12-23 08:20:33.278  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000e3/text
+12-23 08:20:33.278  2583  2615 I appium  : GetText command
+12-23 08:20:33.281  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":""}
+12-23 08:20:33.284  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000e4/text
+12-23 08:20:33.285  2583  2615 I appium  : GetText command
+12-23 08:20:33.286  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"Network"}
+12-23 08:20:33.290  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000e8/text
+12-23 08:20:33.290  2583  2615 I appium  : GetText command
+12-23 08:20:33.292  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":""}
+12-23 08:20:33.295  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000e9/text
+12-23 08:20:33.296  2583  2615 I appium  : GetText command
+12-23 08:20:33.297  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"Drugs"}
+12-23 08:20:33.301  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000ed/text
+12-23 08:20:33.302  2583  2615 I appium  : GetText command
+12-23 08:20:33.304  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":""}
+12-23 08:20:33.307  2583  2615 I appium  : channel read: GET /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021/element/00000000-0000-0001-ffff-ffff000000ee/text
+12-23 08:20:33.307  2583  2615 I appium  : GetText command
+12-23 08:20:33.309  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":"Diseases"}
+12-23 08:20:33.314  2583  2615 I appium  : channel read: DELETE /session/8ed664aa-19d0-4a05-bcfd-81edf3ea8021
+12-23 08:20:33.314  2583  2615 I appium  : DeleteSession command
+12-23 08:20:33.315  2583  2615 I appium  : AppiumResponse: {"sessionId":"8ed664aa-19d0-4a05-bcfd-81edf3ea8021","value":null}
+12-23 08:20:33.329  2583  2583 I appium  : Stopping ServerInstrumentation
+12-23 08:20:33.329  2583  2583 I appium  : Stopping MJPEG Server
+12-23 08:20:33.330  2583  2604 E appium  : Socket Server failed to open connection.
+12-23 08:20:33.330  2583  2604 E appium  : java.net.SocketException: Socket closed
+12-23 08:20:33.330  2583  2604 E appium  : 	at java.net.PlainSocketImpl.socketAccept(PlainSocketImpl.java:213)
+12-23 08:20:33.330  2583  2604 E appium  : 	at java.net.AbstractPlainSocketImpl.accept(AbstractPlainSocketImpl.java:451)
+12-23 08:20:33.330  2583  2604 E appium  : 	at java.net.ServerSocket.implAccept(ServerSocket.java:547)
+12-23 08:20:33.330  2583  2604 E appium  : 	at java.net.ServerSocket.accept(ServerSocket.java:515)
+12-23 08:20:33.330  2583  2604 E appium  : 	at io.appium.uiautomator2.server.mjpeg.MjpegScreenshotServer.run(MjpegScreenshotServer.java:72)
+12-23 08:20:33.330  2583  2583 I appium  : MJPEG Server stopped
+12-23 08:20:33.331  2583  2583 I appium  : ServerInstrumentation stopped
+12-23 08:20:33.331  2583  2600 I appium  : >>>Entry point finish<<<
+12-23 08:20:33.331  2583  2600 I TestRunner: finished: startServer(io.appium.uiautomator2.server.test.AppiumUiAutomator2Server)
+12-23 08:20:33.334  2583  2600 I TestRunner: run finished: 1 tests, 0 failed, 0 ignored
+--------- beginning of system
+12-23 08:20:33.342   561   561 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-23 08:20:33.346   561   597 I ActivityManager: Force stopping io.appium.uiautomator2.server appid=10108 user=0: finished inst
+12-23 08:20:33.347   561   597 I ActivityManager: Killing 2583:io.appium.uiautomator2.server/u0a108 (adj 0): stop io.appium.uiautomator2.server due to finished inst
+12-23 08:20:33.349   561   597 I ActivityManager: Killing 2054:com.android.dynsystem:dynsystem/1000 (adj 985): empty #17
+12-23 08:20:33.352   561   597 W ProcessStats: Tracking association SourceState{e96066 system/1000 BTopFgs #671} whose proc state 2 is better than process ProcessState{3a14fa7 io.appium.settings/10106 pkg=io.appium.settings} proc state 3 (1 skipped)
+12-23 08:20:33.352  2565  2565 I app_process: System.exit called, status: 0
+12-23 08:20:33.352  2565  2565 I AndroidRuntime: VM exiting with result code 0.
+12-23 08:20:33.356   370   370 I Zygote  : Process 2054 exited due to signal 9 (Killed)
+--------- beginning of kernel
+12-23 08:20:33.571     0     0 I binder  : undelivered transaction 198508, process died.
+12-23 08:20:33.575     0     0 I binder  : undelivered TRANSACTION_COMPLETE
+12-23 08:20:33.578     0     0 I binder  : undelivered transaction 198515, process died.
+12-23 08:20:33.374   561   597 V ActivityManager: Got obituary of 2583:io.appium.uiautomator2.server
+12-23 08:20:33.375   370   370 I Zygote  : Process 2583 exited due to signal 9 (Killed)
+12-23 08:20:33.392   561   612 I libprocessgroup: Successfully killed process cgroup uid 10108 pid 2583 in 43ms
+12-23 08:20:33.392   561   612 I libprocessgroup: Successfully killed process cgroup uid 1000 pid 2054 in 0ms
+12-23 08:20:33.397   561   949 I ActivityManager: Force stopping io.appium.uiautomator2.server appid=10108 user=0: from pid 2678
+12-23 08:20:33.399   561  1398 I ActivityManager: Force stopping io.appium.uiautomator2.server.test appid=10107 user=0: from pid 2679
+12-23 08:20:33.403  1014  1014 D CarrierSvcBindHelper: No carrier app for: 0
+12-23 08:20:33.404  1014  1014 D CarrierSvcBindHelper: No carrier app for: 0
