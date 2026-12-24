@@ -1,0 +1,105 @@
+[2026-12-24T08:20:01.048Z] [INFO] Creating Appium UiAutomator2 session {"appiumHost":"127.0.0.1","appiumPort":4723,"udid":"emulator-5554","systemPort":8200,"appPackage":"com.orphaai.app"}
+[2026-12-24T08:20:04.415Z] [INFO] [START] TC_SRCH_016 | Search | Disease Library search resolves "Amyotrophic Lateral Sclerosis" [#16] {"priority":"High"}
+[2026-12-24T08:20:20.745Z] [INFO] [PASS] TC_SRCH_016 (16300ms, retries=0) - Disease Library search resolves "Amyotrophic Lateral Sclerosis" [#16]
+[2026-12-24T08:20:20.745Z] [INFO] [START] TC_SRCH_017 | Search | Drug Library search resolves "Ibuprofen" [#17] {"priority":"Medium"}
+[2026-12-24T08:20:26.551Z] [INFO] [PASS] TC_SRCH_017 (5806ms, retries=0) - Drug Library search resolves "Ibuprofen" [#17]
+[2026-12-24T08:20:26.551Z] [INFO] [START] TC_SRCH_018 | Search | Disease Library search resolves "Diabetes Mellitus" [#18] {"priority":"Low"}
+[2026-12-24T08:20:31.823Z] [INFO] [PASS] TC_SRCH_018 (5272ms, retries=0) - Disease Library search resolves "Diabetes Mellitus" [#18]
+[2026-12-24T08:20:31.823Z] [INFO] [START] TC_SRCH_019 | Search | Drug Library search resolves "Sildenafil" [#19] {"priority":"High"}
+[2026-12-24T08:20:37.053Z] [INFO] [PASS] TC_SRCH_019 (5230ms, retries=0) - Drug Library search resolves "Sildenafil" [#19]
+[2026-12-24T08:20:37.053Z] [INFO] [START] TC_SRCH_020 | Search | Disease Library search resolves "Breast Cancer" [#20] {"priority":"Medium"}
+[2026-12-24T08:20:41.727Z] [INFO] [PASS] TC_SRCH_020 (4674ms, retries=0) - Disease Library search resolves "Breast Cancer" [#20]
+[2026-12-24T08:20:41.727Z] [INFO] [START] TC_FILT_001 | Filters | Apply "all" filter in Predictor [#1] {"priority":"Critical"}
+[2026-12-24T08:21:12.540Z] [INFO] [PASS] TC_FILT_001 (30786ms, retries=0) - Apply "all" filter in Predictor [#1]
+[2026-12-24T08:21:12.540Z] [INFO] [START] TC_FILT_002 | Filters | Apply "inhibitors" filter in Network [#2] {"priority":"Critical"}
+[2026-12-24T08:21:15.095Z] [INFO] [PASS] TC_FILT_002 (2555ms, retries=0) - Apply "inhibitors" filter in Network [#2]
+[2026-12-24T08:21:15.096Z] [INFO] [START] TC_FILT_003 | Filters | Apply "agonist" filter in Drug Library [#3] {"priority":"Critical"}
+[2026-12-24T08:21:16.596Z] [INFO] [PASS] TC_FILT_003 (1500ms, retries=0) - Apply "agonist" filter in Drug Library [#3]
+[2026-12-24T08:21:16.597Z] [INFO] [START] TC_FILT_004 | Filters | Apply "all" filter in Predictor [#4] {"priority":"High"}
+[2026-12-24T08:21:18.628Z] [INFO] [PASS] TC_FILT_004 (2031ms, retries=0) - Apply "all" filter in Predictor [#4]
+[2026-12-24T08:21:18.628Z] [INFO] [START] TC_FILT_005 | Filters | Apply "inhibitors" filter in Network [#5] {"priority":"Medium"}
+[2026-12-24T08:21:19.595Z] [INFO] [PASS] TC_FILT_005 (967ms, retries=0) - Apply "inhibitors" filter in Network [#5]
+[2026-12-24T08:21:19.595Z] [INFO] [START] TC_FILT_006 | Filters | Apply "inhibitor" filter in Drug Library [#6] {"priority":"Low"}
+[2026-12-24T08:21:20.845Z] [INFO] [PASS] TC_FILT_006 (1250ms, retries=0) - Apply "inhibitor" filter in Drug Library [#6]
+[2026-12-24T08:21:20.846Z] [INFO] [START] TC_FILT_007 | Filters | Apply "all" filter in Predictor [#7] {"priority":"High"}
+[2026-12-24T08:21:22.834Z] [INFO] [PASS] TC_FILT_007 (1988ms, retries=0) - Apply "all" filter in Predictor [#7]
+[2026-12-24T08:21:22.834Z] [INFO] [START] TC_FILT_008 | Filters | Apply "inhibitors" filter in Network [#8] {"priority":"Medium"}
+[2026-12-24T08:21:23.764Z] [INFO] [PASS] TC_FILT_008 (930ms, retries=0) - Apply "inhibitors" filter in Network [#8]
+[2026-12-24T08:21:23.765Z] [INFO] [START] TC_FILT_009 | Filters | Apply "all" filter in Drug Library [#9] {"priority":"Low"}
+[2026-12-24T08:21:24.698Z] [INFO] [PASS] TC_FILT_009 (933ms, retries=0) - Apply "all" filter in Drug Library [#9]
+[2026-12-24T08:21:24.698Z] [INFO] [START] TC_FILT_010 | Filters | Apply "all" filter in Predictor [#10] {"priority":"High"}
+[2026-12-24T08:21:26.729Z] [INFO] [PASS] TC_FILT_010 (2031ms, retries=0) - Apply "all" filter in Predictor [#10]
+[2026-12-24T08:21:26.729Z] [INFO] [START] TC_FILT_011 | Filters | Apply "inhibitors" filter in Network [#11] {"priority":"Medium"}
+[2026-12-24T08:21:27.695Z] [INFO] [PASS] TC_FILT_011 (966ms, retries=0) - Apply "inhibitors" filter in Network [#11]
+[2026-12-24T08:21:27.695Z] [INFO] [START] TC_FILT_012 | Filters | Apply "modulator" filter in Drug Library [#12] {"priority":"Low"}
+[2026-12-24T08:21:51.006Z] [WARN] Retrying TC_FILT_012 after attempt 1 failure {"attempt":1,"maxRetries":1,"error":"element (\"android=new UiSelector().resourceIdMatches(\"(.*:id/)?drugs-filter-modulator$\")\") still not displayed after 12000ms"}
+[2026-12-24T08:22:13.909Z] [ERROR] [FAIL] TC_FILT_012 (46061ms) - element ("android=new UiSelector().resourceIdMatches("(.*:id/)?drugs-filter-modulator$")") still not displayed after 12000ms
+[2026-12-24T08:22:13.909Z] [INFO] [START] TC_FILT_013 | Filters | Apply "all" filter in Predictor [#13] {"priority":"High"}
+[2026-12-24T08:22:14.778Z] [INFO] [PASS] TC_FILT_013 (869ms, retries=0) - Apply "all" filter in Predictor [#13]
+[2026-12-24T08:22:14.779Z] [INFO] [START] TC_FILT_014 | Filters | Apply "inhibitors" filter in Network [#14] {"priority":"Medium"}
+[2026-12-24T08:22:15.712Z] [INFO] [PASS] TC_FILT_014 (933ms, retries=0) - Apply "inhibitors" filter in Network [#14]
+[2026-12-24T08:22:15.712Z] [INFO] [START] TC_FILT_015 | Filters | Apply "agonist" filter in Drug Library [#15] {"priority":"Low"}
+[2026-12-24T08:22:16.612Z] [INFO] [PASS] TC_FILT_015 (900ms, retries=0) - Apply "agonist" filter in Drug Library [#15]
+[2026-12-24T08:22:16.613Z] [INFO] [START] TC_FILT_016 | Filters | Apply "all" filter in Predictor [#16] {"priority":"High"}
+[2026-12-24T08:22:18.628Z] [INFO] [PASS] TC_FILT_016 (2015ms, retries=0) - Apply "all" filter in Predictor [#16]
+[2026-12-24T08:22:18.628Z] [INFO] [START] TC_FILT_017 | Filters | Apply "inhibitors" filter in Network [#17] {"priority":"Medium"}
+[2026-12-24T08:22:19.528Z] [INFO] [PASS] TC_FILT_017 (900ms, retries=0) - Apply "inhibitors" filter in Network [#17]
+[2026-12-24T08:22:19.528Z] [INFO] [START] TC_FILT_018 | Filters | Apply "inhibitor" filter in Drug Library [#18] {"priority":"Low"}
+[2026-12-24T08:22:20.428Z] [INFO] [PASS] TC_FILT_018 (899ms, retries=0) - Apply "inhibitor" filter in Drug Library [#18]
+[2026-12-24T08:22:20.429Z] [INFO] [START] TC_FILT_019 | Filters | Apply "all" filter in Predictor [#19] {"priority":"High"}
+[2026-12-24T08:22:22.429Z] [INFO] [PASS] TC_FILT_019 (2000ms, retries=0) - Apply "all" filter in Predictor [#19]
+[2026-12-24T08:22:22.429Z] [INFO] [START] TC_FILT_020 | Filters | Apply "inhibitors" filter in Network [#20] {"priority":"Medium"}
+[2026-12-24T08:22:23.328Z] [INFO] [PASS] TC_FILT_020 (899ms, retries=0) - Apply "inhibitors" filter in Network [#20]
+[2026-12-24T08:22:23.328Z] [INFO] [START] TC_VAL_001 | Input Validation | Input validation boundary check (Email) [#1] {"priority":"Critical"}
+[2026-12-24T08:22:32.092Z] [INFO] [PASS] TC_VAL_001 (8740ms, retries=0) - Input validation boundary check (Email) [#1]
+[2026-12-24T08:22:32.092Z] [INFO] [START] TC_VAL_002 | Input Validation | Input validation boundary check (Injection) [#2] {"priority":"Critical"}
+[2026-12-24T08:22:32.098Z] [INFO] [PASS] TC_VAL_002 (6ms, retries=0) - Input validation boundary check (Injection) [#2]
+[2026-12-24T08:22:32.098Z] [INFO] [START] TC_VAL_003 | Input Validation | Input validation boundary check (Oversized) [#3] {"priority":"Critical"}
+[2026-12-24T08:22:37.431Z] [INFO] [PASS] TC_VAL_003 (5333ms, retries=0) - Input validation boundary check (Oversized) [#3]
+[2026-12-24T08:22:37.431Z] [INFO] [START] TC_VAL_004 | Input Validation | Input validation boundary check (Empty) [#4] {"priority":"Critical"}
+[2026-12-24T08:22:41.233Z] [INFO] [PASS] TC_VAL_004 (3802ms, retries=0) - Input validation boundary check (Empty) [#4]
+[2026-12-24T08:22:41.233Z] [INFO] [START] TC_VAL_005 | Input Validation | Input validation boundary check (Email) [#5] {"priority":"Critical"}
+[2026-12-24T08:22:46.480Z] [INFO] [PASS] TC_VAL_005 (5247ms, retries=0) - Input validation boundary check (Email) [#5]
+[2026-12-24T08:22:46.480Z] [INFO] [START] TC_VAL_006 | Input Validation | Input validation boundary check (Injection) [#6] {"priority":"Critical"}
+[2026-12-24T08:22:46.483Z] [INFO] [PASS] TC_VAL_006 (3ms, retries=0) - Input validation boundary check (Injection) [#6]
+[2026-12-24T08:22:46.483Z] [INFO] [START] TC_VAL_007 | Input Validation | Input validation boundary check (Oversized) [#7] {"priority":"High"}
+[2026-12-24T08:22:51.832Z] [INFO] [PASS] TC_VAL_007 (5349ms, retries=0) - Input validation boundary check (Oversized) [#7]
+[2026-12-24T08:22:51.832Z] [INFO] [START] TC_VAL_008 | Input Validation | Input validation boundary check (Empty) [#8] {"priority":"Medium"}
+[2026-12-24T08:22:55.618Z] [INFO] [PASS] TC_VAL_008 (3786ms, retries=0) - Input validation boundary check (Empty) [#8]
+[2026-12-24T08:22:55.618Z] [INFO] [START] TC_VAL_009 | Input Validation | Input validation boundary check (Email) [#9] {"priority":"Low"}
+[2026-12-24T08:23:01.649Z] [INFO] [PASS] TC_VAL_009 (6031ms, retries=0) - Input validation boundary check (Email) [#9]
+[2026-12-24T08:23:01.649Z] [INFO] [START] TC_VAL_010 | Input Validation | Input validation boundary check (Injection) [#10] {"priority":"High"}
+[2026-12-24T08:23:01.652Z] [INFO] [PASS] TC_VAL_010 (2ms, retries=0) - Input validation boundary check (Injection) [#10]
+[2026-12-24T08:23:01.652Z] [INFO] [START] TC_VAL_011 | Input Validation | Input validation boundary check (Oversized) [#11] {"priority":"Medium"}
+[2026-12-24T08:23:06.600Z] [INFO] [PASS] TC_VAL_011 (4948ms, retries=0) - Input validation boundary check (Oversized) [#11]
+[2026-12-24T08:23:06.600Z] [INFO] [START] TC_VAL_012 | Input Validation | Input validation boundary check (Empty) [#12] {"priority":"Low"}
+[2026-12-24T08:23:10.396Z] [INFO] [PASS] TC_VAL_012 (3796ms, retries=0) - Input validation boundary check (Empty) [#12]
+[2026-12-24T08:23:10.396Z] [INFO] [START] TC_VAL_013 | Input Validation | Input validation boundary check (Email) [#13] {"priority":"High"}
+[2026-12-24T08:23:15.631Z] [INFO] [PASS] TC_VAL_013 (5235ms, retries=0) - Input validation boundary check (Email) [#13]
+[2026-12-24T08:23:15.631Z] [INFO] [START] TC_VAL_014 | Input Validation | Input validation boundary check (Injection) [#14] {"priority":"Medium"}
+[2026-12-24T08:23:15.633Z] [INFO] [PASS] TC_VAL_014 (2ms, retries=0) - Input validation boundary check (Injection) [#14]
+[2026-12-24T08:23:15.633Z] [INFO] [START] TC_VAL_015 | Input Validation | Input validation boundary check (Oversized) [#15] {"priority":"Low"}
+[2026-12-24T08:23:20.981Z] [INFO] [PASS] TC_VAL_015 (5348ms, retries=0) - Input validation boundary check (Oversized) [#15]
+[2026-12-24T08:23:20.982Z] [INFO] [START] TC_VAL_016 | Input Validation | Input validation boundary check (Empty) [#16] {"priority":"High"}
+[2026-12-24T08:23:24.768Z] [INFO] [PASS] TC_VAL_016 (3786ms, retries=0) - Input validation boundary check (Empty) [#16]
+[2026-12-24T08:23:24.768Z] [INFO] [START] TC_VAL_017 | Input Validation | Input validation boundary check (Email) [#17] {"priority":"Medium"}
+[2026-12-24T08:23:30.265Z] [INFO] [PASS] TC_VAL_017 (5497ms, retries=0) - Input validation boundary check (Email) [#17]
+[2026-12-24T08:23:30.266Z] [INFO] [START] TC_VAL_018 | Input Validation | Input validation boundary check (Injection) [#18] {"priority":"Low"}
+[2026-12-24T08:23:30.268Z] [INFO] [PASS] TC_VAL_018 (2ms, retries=0) - Input validation boundary check (Injection) [#18]
+[2026-12-24T08:23:30.268Z] [INFO] [START] TC_VAL_019 | Input Validation | Input validation boundary check (Oversized) [#19] {"priority":"High"}
+[2026-12-24T08:23:35.618Z] [INFO] [PASS] TC_VAL_019 (5350ms, retries=0) - Input validation boundary check (Oversized) [#19]
+[2026-12-24T08:23:35.618Z] [INFO] [START] TC_VAL_020 | Input Validation | Input validation boundary check (Empty) [#20] {"priority":"Medium"}
+[2026-12-24T08:23:39.427Z] [INFO] [PASS] TC_VAL_020 (3809ms, retries=0) - Input validation boundary check (Empty) [#20]
+[2026-12-24T08:23:39.427Z] [INFO] [START] TC_VAL_021 | Input Validation | Input validation boundary check (Email) [#21] {"priority":"Low"}
+[2026-12-24T08:23:44.635Z] [INFO] [PASS] TC_VAL_021 (5208ms, retries=0) - Input validation boundary check (Email) [#21]
+[2026-12-24T08:23:44.635Z] [INFO] [START] TC_VAL_022 | Input Validation | Input validation boundary check (Injection) [#22] {"priority":"High"}
+[2026-12-24T08:23:44.637Z] [INFO] [PASS] TC_VAL_022 (2ms, retries=0) - Input validation boundary check (Injection) [#22]
+[2026-12-24T08:23:44.637Z] [INFO] [START] TC_VAL_023 | Input Validation | Input validation boundary check (Oversized) [#23] {"priority":"Medium"}
+[2026-12-24T08:23:50.021Z] [INFO] [PASS] TC_VAL_023 (5384ms, retries=0) - Input validation boundary check (Oversized) [#23]
+[2026-12-24T08:23:50.022Z] [INFO] [START] TC_VAL_024 | Input Validation | Input validation boundary check (Empty) [#24] {"priority":"Low"}
+[2026-12-24T08:23:53.830Z] [INFO] [PASS] TC_VAL_024 (3808ms, retries=0) - Input validation boundary check (Empty) [#24]
+[2026-12-24T08:23:53.830Z] [INFO] [START] TC_VAL_025 | Input Validation | Input validation boundary check (Email) [#25] {"priority":"High"}
+[2026-12-24T08:23:59.082Z] [INFO] [PASS] TC_VAL_025 (5252ms, retries=0) - Input validation boundary check (Email) [#25]
+[2026-12-24T08:23:59.082Z] [INFO] [START] TC_VAL_026 | Input Validation | Input validation boundary check (Injection) [#26] {"priority":"Medium"}
+[2026-12-24T08:23:59.084Z] [INFO] [PASS] TC_VAL_026 (2ms, retries=0) - Input validation boundary check (Injection) [#26]
+[2026-12-24T08:23:59.232Z] [INFO] Closed Appium session cleanly

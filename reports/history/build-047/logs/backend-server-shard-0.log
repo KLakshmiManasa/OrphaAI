@@ -1,0 +1,50 @@
+Database seeded with drugs and diseases.
+[OrphaAI Backend] Production-hardened server running on port 5000
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.1.0.165:5000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [24/Dec/2026 08:17:58] "GET /api/v1/health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:19:17] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:19:34] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:19:35] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:19:46] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:20:09] "[31m[1mGET /api/v1/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:20:15] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:20:16] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:20:27] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:20:27] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:20:38] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:20:59] "[31m[1mGET /api/v1/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:21:05] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:21:06] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:21:17] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:21:17] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:21:28] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:21:49] "[31m[1mGET /api/v1/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:21:55] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:21:56] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:22:07] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:22:07] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:22:18] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:22:39] "[31m[1mGET /api/v1/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:22:45] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:22:45] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:22:56] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:22:57] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:23:08] "[31m[1mPOST /api/v1/auth/login HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:23:29] "[31m[1mGET /api/v1/auth/me HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:23:35] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:23:35] "GET /api/v1/meta/stats HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:23:39] "POST /api/v1/auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 08:23:39] "[31m[1mGET /api/v1/admin/stats HTTP/1.1[0m" 403 -
+127.0.0.1 - - [24/Dec/2026 08:23:39] "[31m[1mGET /api/v1/admin/users HTTP/1.1[0m" 403 -
+127.0.0.1 - - [24/Dec/2026 08:23:39] "[31m[1mGET /api/v1/predictions HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:23:39] "[33mGET /api/v1/predictions/999904 HTTP/1.1[0m" 404 -
+127.0.0.1 - - [24/Dec/2026 08:23:39] "[31m[1mGET /api/v1/admin/stats HTTP/1.1[0m" 403 -
+127.0.0.1 - - [24/Dec/2026 08:23:39] "[31m[1mGET /api/v1/admin/users HTTP/1.1[0m" 403 -
+127.0.0.1 - - [24/Dec/2026 08:23:39] "[31m[1mGET /api/v1/predictions HTTP/1.1[0m" 401 -
+127.0.0.1 - - [24/Dec/2026 08:23:39] "[33mGET /api/v1/predictions/999909 HTTP/1.1[0m" 404 -
