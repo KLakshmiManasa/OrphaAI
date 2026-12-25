@@ -1,182 +1,181 @@
 --------- beginning of main
-12-24 08:29:54.843  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:55.071  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:55.071  2586  2617 I appium  : FindElements command
-12-24 08:29:55.072  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:55.072  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:55.091  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:55.091  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:55.091  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:55.091  2586  2617 I appium  : Found zero matches
-12-24 08:29:55.091  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:55.321  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:55.321  2586  2617 I appium  : FindElements command
-12-24 08:29:55.322  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:55.322  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:55.344  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:55.344  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:55.344  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:55.344  2586  2617 I appium  : Found zero matches
-12-24 08:29:55.344  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:55.405   559   664 W libprocessgroup: Failed to open /sys/fs/cgroup/./frozen/cgroup.procs: No such file or directory
-12-24 08:29:55.405   559   664 W libprocessgroup: Failed to apply Frozen process profile: No such file or directory
---------- beginning of system
-12-24 08:29:55.405   559   664 D ActivityManager: froze 1240 com.android.inputmethod.latin
-12-24 08:29:55.540   559   664 W libprocessgroup: Failed to open /sys/fs/cgroup/./frozen/cgroup.procs: No such file or directory
-12-24 08:29:55.540   559   664 W libprocessgroup: Failed to apply Frozen process profile: No such file or directory
-12-24 08:29:55.540   559   664 D ActivityManager: froze 2288 com.android.providers.calendar
-12-24 08:29:55.554   559   664 W libprocessgroup: Failed to open /sys/fs/cgroup/./frozen/cgroup.procs: No such file or directory
-12-24 08:29:55.554   559   664 W libprocessgroup: Failed to apply Frozen process profile: No such file or directory
-12-24 08:29:55.554   559   664 D ActivityManager: froze 2028 com.android.webview:webview_service
-12-24 08:29:55.571  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:55.571  2586  2617 I appium  : FindElements command
-12-24 08:29:55.572  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:55.572  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:55.590  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:55.590  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:55.590  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:55.590  2586  2617 I appium  : Found zero matches
-12-24 08:29:55.591  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:55.710   559   597 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@f999da0
-12-24 08:29:55.821  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:55.821  2586  2617 I appium  : FindElements command
-12-24 08:29:55.821  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:55.821  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:55.842  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:55.842  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:55.842  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:55.842  2586  2617 I appium  : Found zero matches
-12-24 08:29:55.842  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:56.071  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:56.071  2586  2617 I appium  : FindElements command
-12-24 08:29:56.072  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:56.072  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:56.091  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:56.091  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:56.091  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:56.091  2586  2617 I appium  : Found zero matches
-12-24 08:29:56.091  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:56.322  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:56.322  2586  2617 I appium  : FindElements command
-12-24 08:29:56.322  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:56.322  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:56.341  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:56.341  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:56.341  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:56.341  2586  2617 I appium  : Found zero matches
-12-24 08:29:56.342  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:56.572  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:56.572  2586  2617 I appium  : FindElements command
-12-24 08:29:56.572  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:56.572  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:56.589  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:56.589  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:56.589  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:56.589  2586  2617 I appium  : Found zero matches
-12-24 08:29:56.590  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:56.710   559   597 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@f999da0
-12-24 08:29:56.821  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:56.821  2586  2617 I appium  : FindElements command
-12-24 08:29:56.821  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:56.821  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:56.837  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:56.837  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:56.837  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:56.837  2586  2617 I appium  : Found zero matches
-12-24 08:29:56.837  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:57.071  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:57.071  2586  2617 I appium  : FindElements command
-12-24 08:29:57.071  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:57.071  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:57.090  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:57.090  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:57.090  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:57.090  2586  2617 I appium  : Found zero matches
-12-24 08:29:57.091  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:57.321  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:57.321  2586  2617 I appium  : FindElements command
-12-24 08:29:57.321  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:57.321  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:57.341  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:57.341  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:57.341  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:57.341  2586  2617 I appium  : Found zero matches
-12-24 08:29:57.342  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:57.571  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:57.571  2586  2617 I appium  : FindElements command
-12-24 08:29:57.572  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:57.572  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:57.591  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:57.591  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:57.591  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:57.591  2586  2617 I appium  : Found zero matches
-12-24 08:29:57.591  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:57.710   559   597 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@f999da0
-12-24 08:29:57.821  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:57.821  2586  2617 I appium  : FindElements command
-12-24 08:29:57.822  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:57.822  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:57.842  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:57.842  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:57.842  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:57.842  2586  2617 I appium  : Found zero matches
-12-24 08:29:57.842  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:58.071  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:58.071  2586  2617 I appium  : FindElements command
-12-24 08:29:58.071  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:58.071  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:58.091  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:58.091  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:58.091  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:58.091  2586  2617 I appium  : Found zero matches
-12-24 08:29:58.092  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:58.321  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:58.321  2586  2617 I appium  : FindElements command
-12-24 08:29:58.322  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:58.322  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:58.341  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:58.341  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:58.341  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:58.341  2586  2617 I appium  : Found zero matches
-12-24 08:29:58.342  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:58.571  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:58.571  2586  2617 I appium  : FindElements command
-12-24 08:29:58.571  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:58.571  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:58.591  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:58.591  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:58.591  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:58.591  2586  2617 I appium  : Found zero matches
-12-24 08:29:58.592  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:58.711   559   597 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@f999da0
-12-24 08:29:58.820  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:58.820  2586  2617 I appium  : FindElements command
-12-24 08:29:58.820  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:58.820  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:58.840  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:58.840  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:58.840  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:58.840  2586  2617 I appium  : Found zero matches
-12-24 08:29:58.840  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:59.071  2586  2617 I appium  : channel read: POST /session/ae310d5b-3b81-4905-b560-661a2534e9b2/elements
-12-24 08:29:59.071  2586  2617 I appium  : FindElements command
-12-24 08:29:59.072  2586  2617 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
-12-24 08:29:59.072  2586  2617 I appium  : Waiting up to 10000ms for the device to idle
-12-24 08:29:59.091  2586  2617 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
-12-24 08:29:59.091  2586  2617 I appium  : Matched 0 elements including possible duplicates
-12-24 08:29:59.091  2586  2617 I appium  : 0 element(s) left after deduplication
-12-24 08:29:59.091  2586  2617 I appium  : Found zero matches
-12-24 08:29:59.091  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":[]}
-12-24 08:29:59.322  2586  2617 I appium  : channel read: GET /session/ae310d5b-3b81-4905-b560-661a2534e9b2/screenshot
-12-24 08:29:59.322  2586  2617 I appium  : CaptureScreenshot command
-12-24 08:29:59.323   393   423 D goldfish-address-space: claimShared: Ask to claim region [0x3fde4e000 0x3fdf16000]
-12-24 08:29:59.330  2586  2617 I appium  : Got screenshot with resolution: 320x640
-12-24 08:29:59.340  2586  2617 I appium  : AppiumResponse: {"sessionId":"ae310d5b-3b81-4905-b560-661a2534e9b2","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnXd8FEUbx5/ZvX7pl0ZICL2I9A4iAkpRUYo0kSaoFJWmYnkRe6eqNKWDiICggIJ0kFCkCwKhExJI75drO/P+Mbt7m365EHIH8335+O7Ozs7OXe6388wzz8wgQggwGAzvhKvsCjAYDPdhAmY…
-12-24 08:29:59.390   393   423 D goldfish-address-space: claimShared: Ask to claim region [0x3fdf16000 0x3fdfde000]
-12-24 08:29:59.393   197   197 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
-12-24 08:29:59.393  2950  2951 I Gralloc4: mapper 4.x is not supported
-12-24 08:29:59.397  2950  2951 D HostConnection: createUnique: call
-12-24 08:29:59.398  2950  2951 D HostConnection: HostConnection::get() New Host Connection established 0x73745b7b1850, tid 2951
-12-24 08:29:59.398  2950  2951 D goldfish-address-space: allocate: Ask for block of size 0x100
-12-24 08:29:59.398  2950  2951 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
-12-24 08:29:59.407  2950  2951 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-25 08:44:33.092  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:33.325  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:33.325  2578  2611 I appium  : FindElements command
+12-25 08:44:33.325  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:33.325  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:33.342  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:33.342  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:33.342  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:33.342  2578  2611 I appium  : Found zero matches
+12-25 08:44:33.343  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:33.575  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:33.575  2578  2611 I appium  : FindElements command
+12-25 08:44:33.575  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:33.575  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:33.594  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:33.594  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:33.594  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:33.594  2578  2611 I appium  : Found zero matches
+12-25 08:44:33.595  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:33.826  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:33.826  2578  2611 I appium  : FindElements command
+12-25 08:44:33.826  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:33.826  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:33.842  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:33.842  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:33.842  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:33.842  2578  2611 I appium  : Found zero matches
+12-25 08:44:33.843  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:33.978   563   601 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@c95b4ac
+12-25 08:44:34.074  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:34.075  2578  2611 I appium  : FindElements command
+12-25 08:44:34.075  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:34.075  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:34.092  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:34.092  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:34.092  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:34.092  2578  2611 I appium  : Found zero matches
+12-25 08:44:34.092  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:34.325  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:34.325  2578  2611 I appium  : FindElements command
+12-25 08:44:34.325  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:34.326  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:34.340  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:34.340  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:34.340  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:34.340  2578  2611 I appium  : Found zero matches
+12-25 08:44:34.341  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:34.575  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:34.575  2578  2611 I appium  : FindElements command
+12-25 08:44:34.576  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:34.576  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:34.593  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:34.593  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:34.593  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:34.593  2578  2611 I appium  : Found zero matches
+12-25 08:44:34.593  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:34.825  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:34.826  2578  2611 I appium  : FindElements command
+12-25 08:44:34.826  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:34.826  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:34.843  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:34.843  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:34.843  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:34.843  2578  2611 I appium  : Found zero matches
+12-25 08:44:34.844  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:34.978   563   601 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@c95b4ac
+12-25 08:44:35.075  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:35.075  2578  2611 I appium  : FindElements command
+12-25 08:44:35.075  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:35.075  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:35.092  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:35.092  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:35.092  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:35.092  2578  2611 I appium  : Found zero matches
+12-25 08:44:35.092  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:35.324  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:35.324  2578  2611 I appium  : FindElements command
+12-25 08:44:35.325  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:35.325  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:35.345  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:35.345  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:35.345  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:35.345  2578  2611 I appium  : Found zero matches
+12-25 08:44:35.345  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:35.576  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:35.576  2578  2611 I appium  : FindElements command
+12-25 08:44:35.576  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:35.576  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:35.594  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:35.594  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:35.594  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:35.594  2578  2611 I appium  : Found zero matches
+12-25 08:44:35.595  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:35.825  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:35.825  2578  2611 I appium  : FindElements command
+12-25 08:44:35.825  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:35.826  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:35.843  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:35.843  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:35.843  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:35.843  2578  2611 I appium  : Found zero matches
+12-25 08:44:35.843  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:35.978   563   601 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@c95b4ac
+12-25 08:44:36.074  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:36.075  2578  2611 I appium  : FindElements command
+12-25 08:44:36.075  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:36.075  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:36.090  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:36.090  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:36.090  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:36.090  2578  2611 I appium  : Found zero matches
+12-25 08:44:36.091  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:36.324  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:36.324  2578  2611 I appium  : FindElements command
+12-25 08:44:36.325  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:36.325  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:36.340  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:36.340  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:36.340  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:36.340  2578  2611 I appium  : Found zero matches
+12-25 08:44:36.340  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:36.575  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:36.575  2578  2611 I appium  : FindElements command
+12-25 08:44:36.576  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:36.576  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:36.593  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:36.593  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:36.593  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:36.593  2578  2611 I appium  : Found zero matches
+12-25 08:44:36.594  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:36.824  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:36.825  2578  2611 I appium  : FindElements command
+12-25 08:44:36.825  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:36.825  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:36.841  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:36.841  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:36.841  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:36.841  2578  2611 I appium  : Found zero matches
+12-25 08:44:36.841  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:36.978   563   601 W AlarmManager: Unrecognized alarm listener com.android.server.location.gnss.GnssLocationProvider$$ExternalSyntheticLambda1@c95b4ac
+12-25 08:44:37.076  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:37.076  2578  2611 I appium  : FindElements command
+12-25 08:44:37.076  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:37.076  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:37.094  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:37.094  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:37.094  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:37.094  2578  2611 I appium  : Found zero matches
+12-25 08:44:37.094  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:37.325  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:37.325  2578  2611 I appium  : FindElements command
+12-25 08:44:37.325  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:37.325  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:37.339  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:37.339  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:37.339  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:37.339  2578  2611 I appium  : Found zero matches
+12-25 08:44:37.339  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:37.575  2578  2611 I appium  : channel read: POST /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/elements
+12-25 08:44:37.575  2578  2611 I appium  : FindElements command
+12-25 08:44:37.576  2578  2611 I appium  : method: '-android uiautomator', selector: 'new UiSelector().resourceIdMatches("(.*:id/)?auth-email-input$")'
+12-25 08:44:37.576  2578  2611 I appium  : Waiting up to 10000ms for the device to idle
+12-25 08:44:37.593  2578  2611 I appium  : Matched 0 elements using selector UiSelector[RESOURCE_ID_REGEX=(.*:id/)?auth-email-input$]
+12-25 08:44:37.593  2578  2611 I appium  : Matched 0 elements including possible duplicates
+12-25 08:44:37.593  2578  2611 I appium  : 0 element(s) left after deduplication
+12-25 08:44:37.593  2578  2611 I appium  : Found zero matches
+12-25 08:44:37.594  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":[]}
+12-25 08:44:37.825  2578  2611 I appium  : channel read: GET /session/b4cb539c-8c02-4ad5-9fd9-52434f69958d/screenshot
+12-25 08:44:37.825  2578  2611 I appium  : CaptureScreenshot command
+12-25 08:44:37.827   382   437 D goldfish-address-space: claimShared: Ask to claim region [0x3fd99e000 0x3fda66000]
+12-25 08:44:37.833  2578  2611 I appium  : Got screenshot with resolution: 320x640
+12-25 08:44:37.843  2578  2611 I appium  : AppiumResponse: {"sessionId":"b4cb539c-8c02-4ad5-9fd9-52434f69958d","value":"iVBORw0KGgoAAAANSUhEUgAAAUAAAAKACAIAAABi8jbUAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAAIABJREFUeJzsnXd8FMX7x5/ZvZa79EsjpNAhIL2DqIBSVJQiTZQiqDSl/RQbIjZsVJUmvYgICgp8BekgVUpo0ksICZDk0nPJlZ35/TG7e5t+uRByB/P+8vK7Ozs7O3e5zz4zzzwzgwghwGAwPBOusivAYDB…
+12-25 08:44:37.889   382   437 D goldfish-address-space: claimShared: Ask to claim region [0x3fda66000 0x3fdb2e000]
+12-25 08:44:37.893   194   194 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-25 08:44:37.893  2935  2936 I Gralloc4: mapper 4.x is not supported
+12-25 08:44:37.897  2935  2936 D HostConnection: createUnique: call
+12-25 08:44:37.897  2935  2936 D HostConnection: HostConnection::get() New Host Connection established 0x7004ba0b9e10, tid 2936
+12-25 08:44:37.898  2935  2936 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-25 08:44:37.898  2935  2936 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-25 08:44:37.904  2935  2936 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
